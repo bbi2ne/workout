@@ -415,6 +415,36 @@ body.duelbg #view .rkcard{background:radial-gradient(circle at 50% 30%,color-mix
 body.duelbg #view .rkbig,body.duelbg #view .rkfind{animation:none}
 body.duelbg .cnback,body.duelbg .cnpill{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(36,34,32,.94)}
 @media (prefers-reduced-motion:reduce){#pal *{animation:none!important}}
+.duarena{display:flex!important;flex-direction:column;align-items:stretch!important;text-align:left;gap:12px;padding:18px 16px;border:1px solid rgba(255,214,10,.28);background:radial-gradient(120% 60% at 50% 0,rgba(255,214,10,.13),transparent 60%),linear-gradient(180deg,rgba(30,26,22,.92),rgba(16,14,12,.92))!important;cursor:default;overflow:hidden;position:relative}
+.arhd{display:flex;align-items:center;justify-content:space-between}.arex{font-weight:800;font-size:15px}
+.duarena.rk .dutag{background:rgba(255,214,10,.18);color:#ffd60a}
+.arclk{position:relative;width:118px;height:118px;margin:0 auto}.arclk svg{width:100%;height:100%;transform:rotate(-90deg)}
+.arrg0{fill:none;stroke:rgba(255,255,255,.08);stroke-width:6}.arrg{fill:none;stroke:url(#none);stroke:#ffb340;stroke-width:6;stroke-linecap:round;transition:stroke-dashoffset 1s linear}
+.arclt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.arclt span{font-size:11px}.arclt b{font-size:19px;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.arvs{display:flex;align-items:stretch;gap:6px}
+.arf{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:16px 6px 12px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);transition:border-color .5s,background .5s,transform .5s cubic-bezier(.22,1.4,.36,1)}
+.arf.me{background:linear-gradient(180deg,rgba(100,210,255,.12),rgba(255,255,255,.02))}.arf.op{background:linear-gradient(180deg,rgba(255,55,95,.12),rgba(255,255,255,.02))}
+.arf.lead{border-color:rgba(255,214,10,.65);transform:scale(1.03)}
+.arcr{position:absolute;top:-12px;font-size:20px;opacity:0;transform:translateY(6px) scale(.6);transition:opacity .4s,transform .5s cubic-bezier(.22,1.6,.36,1)}.arf.lead .arcr{opacity:1;transform:none;animation:arcr 2.4s 1s ease-in-out infinite}@keyframes arcr{50%{transform:translateY(-3px)}}
+.arem{position:relative}.arrk{position:absolute;right:-12px;bottom:-6px}
+.arnk{font-size:15px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:4px}.artt{font-size:11px;max-width:100%;overflow:hidden;white-space:nowrap}
+.arpc{font-size:34px;font-weight:900;line-height:1;margin-top:4px;font-variant-numeric:tabular-nums}.arpc small{font-size:15px;opacity:.7;margin-left:1px}
+.arf.me .arpc{color:#7fd8ff}.arf.op .arpc{color:#ff7a90}.arvl{font-size:12px;opacity:.65}
+.arvx{display:flex;align-items:center;justify-content:center;width:34px}.arvx span{font-size:22px;font-weight:900;font-style:italic;color:#ffd60a;text-shadow:0 0 14px rgba(255,170,0,.6);animation:arvx 1.8s ease-in-out infinite}
+@keyframes arvx{0%,100%{transform:scale(1)}50%{transform:scale(1.18) rotate(-4deg)}}
+.artug{position:relative;height:14px;border-radius:99px;background:linear-gradient(90deg,#ff9f0a,#ff375f);overflow:visible;margin:4px 2px}
+.artm{height:100%;border-radius:99px 0 0 99px;background:linear-gradient(90deg,#5e5ce6,#64d2ff);transition:width 1s cubic-bezier(.22,1,.36,1)}
+.arsp{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:radial-gradient(circle,#fff 0 18%,rgba(255,236,160,.9) 30%,rgba(255,190,60,.4) 55%,transparent 70%);transition:left 1s cubic-bezier(.22,1,.36,1);animation:arsp .9s ease-in-out infinite}
+@keyframes arsp{50%{transform:scale(1.35);opacity:.8}}
+.armsg{text-align:center;font-size:14px;line-height:1.45;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.05)}.armsg b{color:#ffd60a}
+.arstk{display:flex;justify-content:center;gap:6px}.arstk span{font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}.arstk .up{background:rgba(48,209,88,.16);color:#30d158}.arstk .dn{background:rgba(255,69,58,.14);color:#ff6961}.arstk .pl{background:rgba(100,210,255,.15);color:#64d2ff}
+.argo{width:100%;padding:15px!important;font-size:16px!important;border-radius:18px!important;background:linear-gradient(135deg,#ff9f0a,#ff375f)!important;box-shadow:0 8px 24px rgba(255,90,60,.3)}
+.duonly .duarena{flex:1;justify-content:space-between}
+.rkbsw{display:flex}.rkbsw .btn{flex:1;font-weight:800}
+.rkre{display:flex;align-items:center;justify-content:center;width:40px;filter:drop-shadow(0 0 4px var(--rg))}
+.rkp{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1}.rkp b{font-size:18px;font-weight:900}.rkp small{font-size:11px;opacity:.75;font-weight:700}
+.rktx{font-weight:800}
+.rkchip{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:color-mix(in srgb,var(--rg) 16%,transparent);border:1px solid color-mix(in srgb,var(--rg) 45%,transparent);color:var(--ink)}.rkchip b{color:var(--rg);font-weight:900}
 .dutest{width:100%;margin-top:8px;border:1px dashed rgba(255,214,10,.5);color:#ffd60a;background:rgba(255,214,10,.08)}
 .chip.rkc{background:rgba(255,214,10,.16);color:#ffd60a}
 nav{transition:transform .42s cubic-bezier(.22,1,.36,1),opacity .3s}
@@ -1949,8 +1979,8 @@ document.addEventListener('click',e=>{
 window.addEventListener('resize',()=>{if(TU)tutFrame(true)});
 }catch(e){}
 /* ---------- 업데이트 안내 (사이트 버전) ---------- */
-const APP_VER='2026.11.28c';
-const APP_NEWS=['⚡ 경쟁전 화면이 버벅이던 문제를 고쳤어요 (궁전 배경을 가볍게 바꿨어요)'];
+const APP_VER='2026.11.29a';
+const APP_NEWS=['⚔️ 경쟁 중 화면이 새로워졌어요 · 남은 시간 링, 줄다리기 바, 역전까지 남은 개수','🏆 랭킹에 ⚔️ 경쟁전 랭킹이 생겼어요','🔤 작은 경쟁전 배지 글씨를 더 잘 보이게 바꾸고, 프로필에 경쟁전 티어를 글로도 보여줘요'];
 /* 새 버전 자동 확인: 서버의 최신 파일과 버전 번호를 비교해요 (사이트 버전) */
 let VC_BUSY=0,VC_LAST=0,VC_SEEN='';
 async function verRemote(force){
@@ -2923,7 +2953,7 @@ function lbDoc(){const ld=levelData(),ov=overallTier(ld),parts={},pk={};LVP.forE
   const top=SKN.filter(x=>lv[x.id].lv>=2).sort((a,c)=>lv[c.id].lv-lv[a.id].lv||SKN.indexOf(c)-SKN.indexOf(a)).slice(0,4).map(x=>({id:x.id,l:lv[x.id].lv}));
   const bw=[...S.body].sort((a,c)=>a.date.localeCompare(c.date)).pop();
   return Object.assign(pfLb(),{nick:cnick(),s:ov.s,sum:ov.sum,parts,pk,streak:si.cur,best:si.best,days:si.total,rec:b,sk,top,bio:String((S.comm&&S.comm.bio)||'').slice(0,60),lvm:Object.fromEntries(SKN.filter(x=>lv[x.id].lv>0).map(x=>[x.id,lv[x.id].lv])),since:(S.sessions.map(x=>x.date).sort()[0])||'',wd:[...si.done].sort().pop()||'',nopk:pkB().all?1:0,pkb:pkB().ids.slice(0,50),dmm:(S.dmMute||[]).slice(0,100),rds:Array.from({length:15},(_,i)=>addDays(today(),i-1)).filter(isRestDay),upd:Date.now()})}
-function pfLb(){let o={};try{const c=pfCtx(),h=hmLocal();o={hm:h.hm,hs:h.hs,bd:earnedBadges(c),pin:myPin(c),fr:myFrame(c),dr:S.duRec||{w:0,l:0,d:0},tt:myTitle(),rp:rkMe().p,rkn:rkMe().n}}catch(e){}try{const w=wcWeek();o.wc={w:w.mon,id:w.ch.id,v:wcProg()}}catch(e){}return o}
+function pfLb(){let o={};try{const c=pfCtx(),h=hmLocal();o={hm:h.hm,hs:h.hs,bd:earnedBadges(c),pin:myPin(c),fr:myFrame(c),dr:S.duRec||{w:0,l:0,d:0},tt:myTitle(),rp:rkMe().p,rkn:rkMe().n,rkw:rkMe().w,rkl:rkMe().l}}catch(e){}try{const w=wcWeek();o.wc={w:w.mon,id:w.ch.id,v:wcProg()}}catch(e){}return o}
 function pfSync(){if(S.comm&&S.comm.on){try{commSync(true)}catch(e){}}}
 const PROF_EX=['푸쉬업','풀업','딥스','스쿼트','핸드스탠드 푸쉬업 (현재 단계)','플란체 린','프로그 스탠드','턱 플란체','풀 엘싯','머슬업','벽 핸드스탠드 홀드','피스톨 스쿼트'];
 let LBT=null,LBSIG='';
@@ -2947,6 +2977,13 @@ function lbStat(x){const t=today(),on=lbOnline(x),me=x.id===store.uid,wd=me?([..
   const b=[];if(on)b.push(on==='wk'?'<span class="lbs wk">🏋️ 운동 중</span>':'<span class="lbs on">● 접속 중</span>');
   if(wd===t)b.push('<span class="lbs done">✅ 오늘 운동 완료</span>');else if(rest)b.push('<span class="lbs rest">😴 휴식일</span>');else if(me||x.wd!=null)b.push('<span class="lbs todo">아직 운동 전</span>');
   return b.length?`<span class="lbst">${b.join('')}</span>`:''}
+function rkBoardHtml(){const me=store.uid,L=C.lb.filter(x=>x.nick).map(x=>x.id===me?Object.assign({},x,{rp:rkMe().p,rkn:rkMe().n,rkw:rkMe().w,rkl:rkMe().l}):x);
+  const pl=L.filter(x=>rkPl(x.rkn)).sort((a,b)=>(+b.rp||0)-(+a.rp||0)||((b.rkw|0)-(a.rkw|0))),un=L.filter(x=>!rkPl(x.rkn)).sort((a,b)=>(b.rkn|0)-(a.rkn|0));
+  const row=(x,i)=>{const m=x.id===me,pd=rkPl(x.rkn),c=rkCol(x.rp,x.rkn),w=x.rkw|0,l=x.rkl|0;return `<div class="lbr rkr ${m?'me':''}" data-act="cm-prof" data-u="${esc(x.id)}"><span class="lbn">${pd?(['🥇','🥈','🥉'][i]||i+1):'–'}</span><span class="lbe rkre" style="--rg:${c}">${rkB(x.rp,x.rkn,34)}</span><span class="lbm"><b>${ttTag(x.tt)}${esc(String(x.nick).slice(0,12))}${m?' <span class="chip">나</span>':''}</b><span class="muted sm">${pd?`${w}승 ${l}패${w+l?` · 승률 ${Math.round(w/(w+l)*100)}%`:''}`:`배치 경기 ${x.rkn|0}/3`}</span></span><span class="lbp rkp" style="color:${c}">${pd?`<b>${RK[rkTi(x.rp)]}</b><small>${x.rp|0}점</small>`:'배치 전'}</span></div>`};
+  return `<div class="row between" style="margin-bottom:10px"><b style="font-size:18px">⚔️ 경쟁전 랭킹</b><span class="muted sm">${pl.length}명 배치 완료</span></div>
+  ${pl.map(row).join('')||'<div class="muted sm c" style="padding:14px 0">아직 배치를 마친 사람이 없어요 · 랭크전 3판을 하면 순위에 올라가요!</div>'}
+  ${un.length?`<div class="pfh" style="margin-top:12px">배치 전 · ${un.length}명</div>${un.map(row).join('')}`:''}
+  <button class="rkgo" style="margin-top:12px" data-act="rk-go">⚔️ 랭크전 하러 가기</button>`}
 function lbRow(x,n,part){
   const me=x.id===store.uid,medal=['🥇','🥈','🥉'][n]||n+1,tk=part==='종합'?stTier(Math.max(0,Math.min(37,x.s|0))):{i:Math.min(9,((x.parts||{})[part]||0)),div:''},
     nm=part==='종합'?stName(Math.max(0,Math.min(37,x.s|0))):TIERS[tk.i].n,sub=(x.pk?'':'<span class="chip" style="font-size:10px;padding:1px 6px;margin-right:4px">구버전</span>')+(part==='종합'?`달성 ${x.sum|0}/${ACH_N} · 🔥 ${x.streak|0}일`:`${part} ${x.pk?((x.pk[part]|0)+'/'+ACH_P+'개'):TIERS[Math.min(9,(x.parts||{})[part]|0)].n} · ${stName(Math.max(0,Math.min(37,x.s|0)))}`);
@@ -3392,6 +3429,7 @@ function profHtml(m){
   return `<div class="c"><div class="pfemw">${frameWrap(x.fr||'none',halo(tk.i,s,84))}<span class="pfrk" style="--rg:${rkCol(x.rp,x.rkn)}" title="경쟁전 ${rkNm(x.rp,x.rkn)}">${rkB(x.rp,x.rkn,44)}</span></div></div>
   <h3 class="c" style="margin:0">${esc(String(x.nick||(m.self?'나':'?')).slice(0,12))}${me&&!m.page?' <span class="chip">나</span>':''}</h3>${x.tt&&TT_BY[x.tt]?`<div class="c">${ttTag(x.tt).replace('class="ttl"','class="ttl big"')}</div>`:''}
   <div class="c" style="font-weight:800;color:${TIERS[tk.i].c};margin-top:4px">${stName(s)}${rank?` · <span class="muted" style="font-weight:600">${rank}위 / ${list.length}명</span>`:''}</div>
+  <div class="c" style="margin-top:6px"><span class="rkchip" style="--rg:${rkCol(x.rp,x.rkn)}">⚔️ 경쟁전 <b>${rkNm(x.rp,x.rkn)}</b>${rkPl(x.rkn)?` · ${x.rp|0}점`:''}</span></div>
   ${x.bio?`<div class="c muted sm" style="margin-top:6px">“${esc(x.bio)}”</div>`:''}
   ${me&&m.page?`<div class="pfedit"><button class="btn sm" data-act="pf-frame">✨ 티어 효과</button><button class="btn sm" data-act="tt-open">🏷️ 칭호 ${myTitle()?'바꾸기':'달기'}</button></div>`:''}
   ${pinHtml(x.pin,me&&m.page)}
@@ -3549,15 +3587,38 @@ function duReqHtml(m){const x=C.lb.find(y=>y.id===m.u)||{},ex=duEx(m.ex),g=duGoa
 const duLeft=ms=>{ms=Math.max(0,ms);const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);return d?`${d}일 ${h}시간`:h?`${h}시간 ${m}분`:`${m}:${String(s).padStart(2,'0')}`};
 function duSide(u,nick,v,g,lead,me){const ex=duEx((S.duCur||{}).ex),p=g?v/g:0;return `<div class="duside${me?' me':''}${lead?' lead':''}"><div class="row" style="gap:8px;align-items:center"><span class="lbe">${emblem(duTi(u),24)}</span><b class="dunk">${ttTag(u===store.uid?myTitle():(C.lb.find(y=>y.id===u)||{}).tt)}${esc(nick)}${me?' <span class="chip">나</span>':''}</b>${lead?'<span class="dulead">👑 앞서는 중</span>':''}<span class="dupct">${Math.round(p*100)}%</span></div>
   <div class="dubar"><i style="width:${Math.min(100,p*100).toFixed(1)}%"></i></div><div class="muted sm">${duFmt(ex,v)} / 목표 ${duFmt(ex,g)}</div></div>`}
+/* ⚔️ 경쟁 중 화면 (아레나) */
+const duClock=ms=>{ms=Math.max(0,ms);const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`};
+function duArenaHtml(c){const ex=duEx(c.ex),v=duMyV(c),pa=c.myG?v/c.myG:0,pb=c.opG?c.opV/c.opG:0,now=Date.now(),live=now<c.end;
+  const tot=Math.max(1,c.end-(c.t0||c.end-864e5)),fr=Math.max(0,Math.min(1,(c.end-now)/tot)),R=46,L=2*Math.PI*R;
+  const sh=(pa+pb)>0?pa/(pa+pb):.5,sp=Math.round(Math.max(.06,Math.min(.94,sh))*100);
+  const lead=pa>pb?'me':pb>pa?'op':'tie',need=Math.max(0,Math.floor(pb*c.myG)+1-v),gap=Math.abs(Math.round(pa*100)-Math.round(pb*100));
+  const msg=!live?'⏳ 결과를 정리하고 있어요…':lead==='me'?`👑 내가 앞서는 중! <b>${gap}%p</b> 차이 · 계속 밀어붙여요`:lead==='op'?`🔥 <b>${duFmt(ex,need)}</b>만 더 하면 역전이에요!`:v>0?'⚖️ 막상막하! 한 개만 더 하면 앞서요':'🚀 먼저 시작하는 사람이 기선 제압!';
+  let stake='';if(c.rk){try{const M=rkMe(),pp=rkPts(rkTi(M.p),M.st,M.n);stake=`<div class="arstk"><span class="up">승리 +${pp.w}</span><span class="dn">${pp.l?`패배 −${pp.l}`:'패배 0'}</span>${M.n<3?'<span class="pl">배치</span>':''}</div>`}catch(e){}}
+  const side=(u,nk,val,g,p,me)=>{const t=u===store.uid?myTitle():(C.lb.find(y=>y.id===u)||{}).tt,lb=C.lb.find(y=>y.id===u)||{},rp=me?rkMe().p:lb.rp,rn=me?rkMe().n:lb.rkn;
+    return `<div class="arf ${me?'me':'op'}${(me?lead==='me':lead==='op')?' lead':''}" data-k="${me?'fm':'fo'}"><div class="arcr">👑</div><div class="arem"><span class="lbe">${emblem(duTi(u),54)}</span><span class="arrk">${rkB(rp,rn,22)}</span></div><b class="arnk">${esc(String(nk).slice(0,10))}</b>${t?`<span class="artt">${ttTag(t)}</span>`:''}<div class="arpc" data-k="${me?'pm':'po'}">${Math.round(p*100)}<small>%</small></div><div class="arvl" data-k="${me?'vm':'vo'}">${duFmt(ex,val)} / ${duFmt(ex,g)}</div></div>`};
+  return `<div class="card ducard on duarena${c.rk?' rk':''}" id="ducard" data-sig="${c.id}|${live?1:0}">
+  <div class="arhd"><span class="dutag">${c.rk?'🏅 랭크전':'🤝 친선전'}</span><span class="arex">${ex.e} ${ex.n}</span></div>
+  <div class="arclk"><svg viewBox="0 0 108 108"><circle cx="54" cy="54" r="${R}" class="arrg0"/><circle cx="54" cy="54" r="${R}" class="arrg" data-k="ring" style="stroke-dasharray:${L.toFixed(1)};stroke-dashoffset:${(L*(1-fr)).toFixed(1)}"/></svg><div class="arclt"><span class="muted">남은 시간</span><b data-k="time">${duClock(c.end-now)}</b></div></div>
+  <div class="arvs">${side(store.uid,cnick()||'나',v,c.myG,pa,1)}<div class="arvx"><span>VS</span></div>${side(c.opp,c.nick,c.opV,c.opG,pb,0)}</div>
+  <div class="artug"><div class="artm" data-k="tug" style="width:${sp}%"></div><i class="arsp" data-k="spk" style="left:${sp}%"></i></div>
+  <div class="armsg" data-k="msg">${msg}</div>${stake}
+  ${live?'<button class="btn pri gobtn argo" data-act="go-du">💪 운동하러 가기</button>':''}${!window.FB_MODE&&live?'<button class="btn sm dutest" data-act="du-testwin">🧪 테스트: 바로 이기기</button>':''}
+  <div class="muted sm c" style="margin-top:8px">각자 평소 기록으로 정한 목표의 달성률이 높은 사람이 이겨요</div></div>`}
+function duArenaSync(el,n){el.querySelectorAll('[data-k]').forEach(a=>{const b=n.querySelector(`[data-k="${a.dataset.k}"]`);if(!b)return;
+  if(a.className!==b.className)a.className=b.className;const st=b.getAttribute('style');if(st!==a.getAttribute('style')&&st!=null)a.setAttribute('style',st);
+  if(!a.children.length||a.dataset.k==='msg'||a.dataset.k==='pm'||a.dataset.k==='po'){if(a.innerHTML!==b.innerHTML)a.innerHTML=b.innerHTML}})}
+setInterval(()=>{const el=document.querySelector('#ducard.duarena');if(!el||document.hidden)return;const c=S.duCur;if(!c)return;const t=el.querySelector('[data-k="time"]');if(t)t.textContent=duClock(c.end-Date.now());
+  const r=el.querySelector('[data-k="ring"]');if(r){const tot=Math.max(1,c.end-(c.t0||c.end-864e5)),L=2*Math.PI*46;r.style.strokeDashoffset=(L*(1-Math.max(0,Math.min(1,(c.end-Date.now())/tot)))).toFixed(1)}},1000);
 function duCardHtml(){if(!store.uid||!DU.sub)return '';const s=duState(),c=S.duCur;
-  if(c&&Date.now()<c.end+3000){const ex=duEx(c.ex),v=duMyV(c),pa=v/c.myG,pb=c.opV/c.opG;
+  if(c&&Date.now()<c.end+3000){return duArenaHtml(c);const ex=duEx(c.ex),v=duMyV(c),pa=v/c.myG,pb=c.opV/c.opG;
     return `<div class="card ducard on" id="ducard"><div class="row between"><span class="dutag">${c.rk?'🏅 랭크전':'🤝 친선전'} · ${ex.e} ${ex.n}</span><span class="dutime">⏱ ${duLeft(c.end-Date.now())}</span></div>
     ${duSide(store.uid,cnick()||'나',v,c.myG,pa>pb&&v>0,1)}<div class="duvs">VS</div>${duSide(c.opp,c.nick,c.opV,c.opG,pb>pa&&c.opV>0,0)}
     <div class="muted sm" style="margin-top:8px">ℹ️ 각자 평소 기록으로 정한 목표의 달성률이 높은 사람이 이겨요 · ${duDkN(c.dk)}</div>${Date.now()<c.end?'<button class="btn pri gobtn" data-act="go-du">💪 운동하러 가기</button>':''}${!window.FB_MODE&&Date.now()<c.end?'<button class="btn sm dutest" data-act="du-testwin">🧪 테스트: 바로 이기기</button>':''}</div>`}
   if(s&&s.st==='wait'){const ex=duEx(s.ex);return `<div class="card ducard" id="ducard"><div class="row between"><span class="dutag">${s.rk?'🏅 랭크전 신청함':'⚔️ 도전장 보냄'}</span><span class="muted sm">${duDkN(s.dk)}</span></div><div class="duwait"><span class="dusw">⏳</span><span><b>${esc(duNick(s.opp))}</b>님의 수락을 기다리는 중 · ${ex.e} ${ex.n}<br><span class="muted sm">24시간 안에 수락하지 않으면 사라져요</span></span></div><button class="btn sm" style="width:100%;margin-top:10px" data-act="du-cancel">신청 취소</button></div>`}
   const inc=!s&&duIncoming()[0];if(inc){const ex=duEx(inc.ex);return `<div class="card ducard inc" id="ducard"><div class="row between"><span class="dutag">${inc.rk?'🏅 랭크전 매칭!':'⚔️ 도전장 도착!'}</span><span class="muted sm">${duDkN(inc.dk)}</span></div><div class="duwait"><span class="lbe">${emblem(duTi(inc.from),28)}</span><span><b>${esc(duNick(inc.from))}</b>님이 ${ex.e} ${ex.n} ${inc.rk?'랭크전':'친선전'}을 신청했어요</span></div><div class="row" style="gap:8px;margin-top:10px"><button class="btn sm" style="flex:1" data-act="du-no" data-u="${esc(inc.from)}" data-v="${esc(inc.id)}">거절</button><button class="btn sm pri" style="flex:1.6" data-act="du-ok" data-u="${esc(inc.from)}" data-v="${esc(inc.id)}">⚔️ 수락</button></div></div>`}
   return ''}
-function duPaint(){try{cnavRender()}catch(e){}const el=$('#ducard');if(U.tab!=='comm'||(U.cs||'rank')!=='duel')return;{const st=duState(),m=(S.duCur||(st&&st.st!=='no'))?1:0;if(m!==DU.pm){renderView(false);return}}const h=duCardHtml();if(el){if(!h){el.remove();return}const t=document.createElement('div');t.innerHTML=h;const n=t.firstElementChild;if(n){if(el.className!==n.className)el.className=n.className;if(el.innerHTML!==n.innerHTML)el.innerHTML=n.innerHTML}}else if(h)renderView(false)}
+function duPaint(){try{cnavRender()}catch(e){}const el=$('#ducard');if(U.tab!=='comm'||(U.cs||'rank')!=='duel')return;{const st=duState(),m=(S.duCur||(st&&st.st!=='no'))?1:0;if(m!==DU.pm){renderView(false);return}}const h=duCardHtml();if(el){if(!h){el.remove();return}const t=document.createElement('div');t.innerHTML=h;const n=t.firstElementChild;if(n){if(el.classList.contains('duarena')&&n.classList.contains('duarena')&&el.dataset.sig===n.dataset.sig){duArenaSync(el,n);return}if(el.className!==n.className)el.className=n.className;if(n.dataset.sig)el.dataset.sig=n.dataset.sig;else delete el.dataset.sig;if(el.innerHTML!==n.innerHTML)el.innerHTML=n.innerHTML}}else if(h)renderView(false)}
 function duOv(html,cls){duOvClose(true);const o=document.createElement('div');o.id='duov';o.className=cls||'';o.innerHTML=html;document.body.appendChild(o);return o}
 function duOvClose(now){const o=$('#duov');if(!o)return;if(now){o.remove();return}o.classList.add('out');setTimeout(()=>o.remove(),350)}
 function duReqPop(inc){const ex=duEx(inc.ex),g=duGoal(inc.ex,inc.dk),b=duBase(ex);try{sfx('poke');navigator.vibrate&&navigator.vibrate([60,60,60])}catch(e){}
@@ -3705,7 +3766,7 @@ function rkModal(){const R=rkMe(),pl=rkPl(R.n),ti=rkTi(R.p),c=rkCol(R.p,R.n),pp=
 function rkHomeHtml(){const R=rkMe(),pl=rkPl(R.n),ti=rkTi(R.p),c=rkCol(R.p,R.n);
   return `<div class="rank rkhome" data-act="rk-tog"><span class="rk-e rkhe" style="--rg:${c}">${rkB(R.p,R.n,32)}</span><div class="rk-m"><div class="rk-t"><b style="color:${c}">경쟁전 ${rkNm(R.p,R.n)}</b><span>${pl?(ti<19?`${RK[ti+1]}까지 ${100-R.p%100}점`:`${R.p}점 · 최고 티어!`):`배치 경기 ${R.n|0}/3`}</span></div><div class="bar"><div style="width:${pl?(ti>=19?100:Math.max(4,R.p%100)):Math.max(4,(R.n|0)/3*100)}%;background:${c}"></div></div></div><span class="muted">›</span></div>`}
 function rkBadge(p,sz,ti){const unk=ti==='?',i=unk?0:ti!=null?ti:rkTi(p),[c1,c2]=unk?['#e5e5ea','#636366']:RK_C(i),t=unk?'?':RK[i],id='rk'+(++RKN),m=t.replace(/[+-]/,''),sg=t.length>1&&/[+-]$/.test(t)?t.slice(-1):'',x=i===19;
-  const fs=m.length>1?19:25;
+  const sm=sz<56,fs=m.length>1?(sm?22:19):(sm?30:25),fl=sm?c1:`url(#${id}c)`;
   return `<svg class="rkb${x?' rkx':''}" viewBox="0 0 48 54" style="width:${sz}px;height:${(sz*54/48).toFixed(0)}px;--rg:${c1}"><defs>
   <linearGradient id="${id}a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="${c1}"/><stop offset=".7" stop-color="${c2}"/><stop offset="1" stop-color="${c1}"/></linearGradient>
   <linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2c30"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient>
@@ -3714,8 +3775,8 @@ function rkBadge(p,sz,ti){const unk=ti==='?',i=unk?0:ti!=null?ti:rkTi(p),[c1,c2]
   <path d="M7.5 7.5H40.5V34.3L24 46.6L7.5 34.3Z" fill="url(#${id}b)" stroke="rgba(0,0,0,.55)" stroke-width="1"/>
   <path d="M7.5 7.5H40.5V18C30 15 18 15 7.5 18Z" fill="${c1}" opacity=".08"/>
   <path d="M5 5H43" stroke="rgba(255,255,255,.7)" stroke-width=".8"/>
-  <text x="${sg?21.5:24}" y="${m.length>1?32:34}" text-anchor="middle" font-family="'Arial Black',system-ui,sans-serif" font-weight="900" style="font-size:${fs}px;letter-spacing:-1px;fill:url(#${id}c)" stroke="rgba(0,0,0,.6)" stroke-width=".8" paint-order="stroke">${m}</text>
-  ${sg?`<text x="34.5" y="22" text-anchor="middle" font-family="'Arial Black',system-ui,sans-serif" font-weight="900" style="font-size:13px;fill:${c1}" stroke="rgba(0,0,0,.6)" stroke-width=".7" paint-order="stroke">${sg==='-'?'−':'+'}</text>`:''}
+  <text x="${sg?(sm?21:21.5):24}" y="${m.length>1?(sm?33:32):(sm?36:34)}" text-anchor="middle" font-family="'Arial Black',system-ui,sans-serif" font-weight="900" style="font-size:${fs}px;letter-spacing:-1px;fill:${fl}" stroke="rgba(0,0,0,.75)" stroke-width="${sm?1.4:.8}" paint-order="stroke">${m}</text>
+  ${sg?`<text x="${sm?35.5:34.5}" y="${sm?21:22}" text-anchor="middle" font-family="'Arial Black',system-ui,sans-serif" font-weight="900" style="font-size:${sm?17:13}px;fill:${sm?'#fff':c1}" stroke="rgba(0,0,0,.6)" stroke-width=".7" paint-order="stroke">${sg==='-'?'−':'+'}</text>`:''}
   </svg>`}
 function rkPts(ti,st,n){const plc=n<3;let w=Math.round(60-2*ti)+Math.min(15,5*(st|0)),l=ti<2?0:Math.round(1.3*ti);if(plc){w=Math.round(w*1.5);l=Math.round(l/2)}return {w,l}}
 function rkApply(r,pct){const R=rkMe(),a=rkTi(R.p),pp=rkPts(a,R.st,R.n);let d=r==='w'?pp.w:r==='l'?-pp.l:5;if(pct>=1)d+=5;
@@ -3751,7 +3812,7 @@ function rkHistHtml(){const R=rkMe(),h=S.duHist||[];
 function duPageHtml(joined){const me=store.uid,st=duState(),act=!!(S.duCur||(st&&st.st!=='no'));DU.pm=act?1:0;
   if(act)return `<div class="duonly">${duCardHtml()}<div class="muted sm c" style="margin-top:2px">경쟁전은 한 번에 하나만 할 수 있어요 · 끝나면 다시 상대를 찾을 수 있어요</div></div>`;
   const fr=C.lb.filter(x=>x.id!==me&&x.nick).sort((a,b)=>(+b.upd||0)-(+a.upd||0)).slice(0,40);
-  const list=fr.map(x=>{const b=duBusy(x.id),ti=duTi(x.id);return `<div class="dufr"><span class="lbe" data-act="cm-prof" data-u="${esc(x.id)}">${emblem(ti,26)}</span><span class="dufn" data-act="cm-prof" data-u="${esc(x.id)}"><b>${ttTag(x.tt)}${esc(String(x.nick).slice(0,12))}</b><span class="muted sm">${esc(TIERS[ti].n)} · 랭크 ${rkNm(x.rp,x.rkn)}</span></span>${b?'<span class="chip off">경쟁 중</span>':`<button class="btn sm" data-act="du-new" data-u="${esc(x.id)}">🤝 친선전</button>`}</div>`}).join('');
+  const list=fr.map(x=>{const b=duBusy(x.id),ti=duTi(x.id);return `<div class="dufr"><span class="lbe" data-act="cm-prof" data-u="${esc(x.id)}">${emblem(ti,26)}</span><span class="dufn" data-act="cm-prof" data-u="${esc(x.id)}"><b>${ttTag(x.tt)}${esc(String(x.nick).slice(0,12))}</b><span class="muted sm">${esc(TIERS[ti].n)} · <b class="rktx" style="color:${rkCol(x.rp,x.rkn)}">경쟁전 ${rkNm(x.rp,x.rkn)}</b></span></span>${b?'<span class="chip off">경쟁 중</span>':`<button class="btn sm" data-act="du-new" data-u="${esc(x.id)}">🤝 친선전</button>`}</div>`}).join('');
   const R=rkMe(),pp=rkPts(rkTi(R.p),R.st,R.n);
   return `${duCardHtml()}${rkCardHtml()}
   <div class="cssec">🏅 랭크전</div>
@@ -3815,9 +3876,9 @@ function commView(){
   const cs=U.cs||'rank',wcH=wcCard(joined);
   return `<div class="cmtop"><h1>${CS_T[cs]}</h1>${store.uid&&joined?`<button class="dmbtn" data-act="dm-open" aria-label="메시지"><svg viewBox="0 0 24 24"><path d="M21.5 3.5 2.8 10.4c-.6.2-.6 1 0 1.3l7.3 2.6 2.6 7.3c.2.6 1.1.6 1.3 0l6.9-18.7c.2-.5-.3-1-.9-.8Z"/><path d="m10.1 14.3 5.2-5.2"/></svg><b class="dmbadge"${dmn?'':' style="display:none"'}>${dmn>9?'9+':dmn}</b></button>`:''}</div><p class="sub">${{rank:'친구들과 티어를 비교해요',team:'다 같이 힘을 모아 이번 주 목표를 채워요',duel:CS_SUB_DU,feed:'운동 기록을 나누고 응원해요'}[cs]}${C.admin?' · <span class="chip">관리자</span>':''}</p><div class="cspage cs-${cs}">
   ${cs==='team'?wcH+teamHowHtml():''}${cs==='duel'?duPageHtml(joined):''}${cs==='rank'?`${join}
-  <div class="card cmrank"><div class="row between" style="margin-bottom:10px"><b style="font-size:18px">🏆 랭킹</b><span class="muted sm">${list.length}명 참여</span></div>
+  <div class="card cmrank"><div class="seg rkbsw" style="margin-bottom:12px"><button class="btn ${U.rkb!=='duel'?'on':''}" data-act="rkb" data-v="tier">🏆 티어 랭킹</button><button class="btn ${U.rkb==='duel'?'on':''}" data-act="rkb" data-v="duel">⚔️ 경쟁전 랭킹</button></div>${U.rkb==='duel'?rkBoardHtml():`<div class="row between" style="margin-bottom:10px"><b style="font-size:18px">🏆 랭킹</b><span class="muted sm">${list.length}명 참여</span></div>
   <div class="seg" style="margin-bottom:8px;overflow-x:auto;flex-wrap:nowrap">${parts.map(p=>`<button class="btn ${C.part===p?'on':''}" data-act="cm-part" data-v="${p}">${p}</button>`).join('')}</div>
-  ${top||(C.got.lb?`<div class="muted sm c" style="padding:14px 0">아직 참여한 사람이 없어요. 첫 번째가 되어 보세요!</div>`:'')}${status}</div>`:''}${cs==='feed'?`${join}
+  ${top||(C.got.lb?`<div class="muted sm c" style="padding:14px 0">아직 참여한 사람이 없어요. 첫 번째가 되어 보세요!</div>`:'')}${status}`}</div>`:''}${cs==='feed'?`${join}
   <div class="row between" style="margin:4px 2px 10px"><h2 style="margin:0">최근 기록</h2>${joined?`<span class="row" style="gap:6px"><button class="btn sm" data-act="cm-write">✏️ 글쓰기</button><button class="btn sm pri" data-act="cm-share">＋ 내 운동 공유</button></span>`:''}</div>
   ${feed||`<div class="card empty">${C.got.feed?'공유된 운동 기록이 없어요.':'불러오는 중…'}</div>`}`:''}</div>`;
 }
@@ -5377,6 +5438,7 @@ document.addEventListener('click',e=>{
     case 'du-cancel':duWrite({out:null}).then(()=>{toast('도전장을 취소했어요');renderView(false)});break;
     case 'du-close':RKF=null;duOvClose();break;
     case 'rk-find':rkFind();break;
+    case 'rkb':if(U.rkb!==d.v){U.rkb=d.v;sfx('tap');renderView(false)}break;
     case 'rk-tog':try{sfx('whoosh')}catch(e){}openModal({type:'rkm'});break;
     case 'rk-go':if(U.tab!=='comm')U.prevTab=U.tab;U.tab='comm';U.cs='duel';U.routineId=null;closeModal();render(true);window.scrollTo(0,0);break;
     case 'du-testwin':{if(window.FB_MODE)break;const c=S.duCur;if(!c)break;const og=Math.round(c.opG*.4),od=DU.docs[c.opp];if(od&&od.p&&od.p.id===c.id)od.p.v=og;c.opV=og;c.v0=(+c.v0||0)-Math.ceil(c.myG*1.2);c.end=Date.now()-3000;save();duTick();break}
