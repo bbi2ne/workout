@@ -390,7 +390,7 @@ nav button.on svg{transform:translateY(-1px) scale(1.14)}
 .rkmglow{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--rg) 40%,transparent) 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%);animation:rkspin 14s linear infinite;opacity:.8}
 @keyframes rkspin{to{transform:rotate(360deg)}}
 .rkrule{display:flex;flex-direction:column;gap:8px}.rkrule>div{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:14px;background:rgba(255,255,255,.05)}.rkrule b{min-width:92px;font-size:15px}.rkrule span{font-size:12.5px;opacity:.7}
-.rkgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.rkgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .rkg{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 2px 8px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);animation:cnin .45s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--k)*.03s)}
 .rkg>span:first-child{filter:drop-shadow(0 0 5px var(--rg))}.rkg b{font-size:15px;font-weight:900}.rkg .muted{font-size:10.5px}
 .rkg.got{opacity:.85}.rkg.cur{border-color:var(--rg);background:color-mix(in srgb,var(--rg) 16%,transparent);box-shadow:0 0 18px color-mix(in srgb,var(--rg) 40%,transparent)}
@@ -445,6 +445,14 @@ body.duelbg .cnback,body.duelbg .cnpill{-webkit-backdrop-filter:none;backdrop-fi
 .rkp{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1}.rkp b{font-size:18px;font-weight:900}.rkp small{font-size:11px;opacity:.75;font-weight:700}
 .rktx{font-weight:800}
 .rkchip{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:color-mix(in srgb,var(--rg) 16%,transparent);border:1px solid color-mix(in srgb,var(--rg) 45%,transparent);color:var(--ink)}.rkchip b{color:var(--rg);font-weight:900}
+.htmic{min-width:52px;font-size:20px;padding:0 12px}.htmic.on{background:rgba(255,55,95,.2);border-color:rgba(255,55,95,.6);box-shadow:0 0 0 0 rgba(255,55,95,.5);animation:htmic 1.6s ease-out infinite}
+@keyframes htmic{0%{box-shadow:0 0 0 0 rgba(255,55,95,.45)}100%{box-shadow:0 0 0 12px rgba(255,55,95,0)}}
+.htmh{flex-basis:100%;text-align:center;font-size:13px;color:#ff8fa3;display:flex;align-items:center;justify-content:center;gap:6px}.htmh i{width:7px;height:7px;border-radius:50%;background:#ff375f;animation:pgl 1.2s ease-in-out infinite}
+.rksh{flex:0 0 52px;padding:11px 0}.rksh2{flex:0 0 auto;width:auto;padding:12px 16px;margin-top:8px}
+.dush{border:0;background:rgba(255,255,255,.08);border-radius:10px;padding:6px 8px;margin-left:6px;font-size:14px;cursor:pointer;color:var(--ink)}.dush:active{transform:scale(.9)}
+.rkpost{display:flex;align-items:center;gap:14px;padding:14px;border-radius:18px;background:radial-gradient(circle at 15% 50%,color-mix(in srgb,var(--rg,#ffd60a) 22%,transparent),rgba(255,255,255,.04) 70%);border:1px solid color-mix(in srgb,var(--rg,#ffd60a) 35%,transparent);margin-top:8px}
+.rkpb{filter:drop-shadow(0 0 8px var(--rg,#ffd60a))}.rkpi{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.rkpi>b{font-size:20px;font-weight:900}.rkpi>b small{font-size:13px;opacity:.7}
+.rkpost.m{--rg:#64d2ff}.rkpost.m.w{--rg:#ffd60a}.rkpost.m.l{--rg:#ff6961}.rkpr{display:flex;flex-direction:column;align-items:center;font-size:30px;line-height:1.1}.rkpr b{font-size:13px;font-weight:900;color:var(--rg)}.rkpa{color:var(--rg)}
 .dutest{width:100%;margin-top:8px;border:1px dashed rgba(255,214,10,.5);color:#ffd60a;background:rgba(255,214,10,.08)}
 .chip.rkc{background:rgba(255,214,10,.16);color:#ffd60a}
 nav{transition:transform .42s cubic-bezier(.22,1,.36,1),opacity .3s}
@@ -1713,6 +1721,9 @@ function exKey(n){let k=String(n||'').toLowerCase().replace(/[\s()·\-_.,]/g,'')
   .replace(/푸시업|푸쉬엄|프쉬업|푸쉬 업/g,'푸쉬업').replace(/스캠풀라|스캐풀러|스카풀라|스캐퓰라|스캡풀라|스카퓰라/g,'스캐풀라').replace(/풀엎/g,'풀업').replace(/딥스|딮스|딥/g,'딥스').replace(/엘씻|엘시트|엘싯트|l씻/g,'엘싯').replace(/플랜체|플랑체/g,'플란체').replace(/핸드스텐드|핸스/g,'핸드스탠드').replace(/플랭/g,'플랭').replace(/브릿지|브리지/g,'브릿지').replace(/런닝/g,'러닝').replace(/디클라인|디클라잉/g,'디클라인').replace(/인클라인|인크라인/g,'인클라인').replace(/행잉/g,'행잉');
   k=k.replace(/딥스스/g,'딥스');return EX_ALIAS[k]||k}
 const blank=()=>({v:2,updated:0,rest:60,vol:50,restDays:[],restDates:[],skillDone:{},skLv:{},tutDone:0,goal:'planche',sound:true,seeded:false,exercises:BUILTIN.map(x=>({...x})),routines:[],sessions:[],body:[],sugg:[],sugDone:[],cmdDone:[],comm:{on:false,nick:''},bgm:true,bgmv:45});
+/* 경쟁전 티어 개편(+/− 없앰): 예전 점수를 새 10단계 점수로 바꿔요 */
+function rkConv(p){p=Math.max(0,+p||0);const t=Math.min(19,Math.floor(p/100)),w=p%100;if(t===19)return 900+(p-1900);
+  const M=[0,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6,7,8,9],G=[0,1,2,2,2,5,5,5,8,8,8,11,11,11,14,14,14,17,18,19],gl=(t>=2&&t<=16)?3:1;return M[t]*100+Math.floor(((t-G[t])*100+w)/gl)}
 function norm(o){
   const b=blank();if(!o||typeof o!=='object')return b;
   const routines=Array.isArray(o.routines)?o.routines:[],sessions=Array.isArray(o.sessions)?o.sessions:[];
@@ -1732,7 +1743,7 @@ function norm(o){
    if(Object.keys(map).length){const fix=id=>{let k=0;while(map[id]&&k++<5)id=map[id];return id};
      b.exercises=b.exercises.filter(x=>!map[x.id]);[...routines,...sessions].forEach(r=>(r.items||[]).forEach(i=>{i.exId=fix(i.exId)}))}}
   b.routines=routines;b.sessions=sessions;b.body=Array.isArray(o.body)?o.body:[];
-  b.rk=o.rk&&typeof o.rk==='object'?o.rk:{p:0,w:0,l:0,d:0,n:0,st:0};b.updated=o.updated||0;b.rest=o.rest>0?Math.round(o.rest):60;b.vol=typeof o.vol==='number'&&o.vol>=0&&o.vol<=100?Math.round(o.vol):50;b.restDays=Array.isArray(o.restDays)?o.restDays:[];b.restDates=Array.isArray(o.restDates)?o.restDates:[];b.skillDone=o.skillDone&&typeof o.skillDone==='object'?o.skillDone:{};b.tutDone=o.tutDone?1:0;b.brk={pl:o.brk&&(o.brk.pl==='f'||o.brk.pl==='c')?o.brk.pl:'s'};b.skMode=o.skMode==='easy'?'easy':'basic';b.bm=Array.isArray(o.bm)?o.bm.filter(x=>typeof x==='string').slice(0,200):[];b.pin=typeof o.pin==='string'?o.pin.slice(0,40):'';b.wcDone=typeof o.wcDone==='string'?o.wcDone:'';b.wcSeen=typeof o.wcSeen==='string'?o.wcSeen:'';b.wcWinSeen=typeof o.wcWinSeen==='string'?o.wcWinSeen:'';b.titles=o.titles&&typeof o.titles==='object'&&!Array.isArray(o.titles)?o.titles:{};b.title=typeof o.title==='string'?o.title:'';b.wcAt=o.wcAt&&o.wcAt.w?o.wcAt:null;b.duRec=o.duRec&&typeof o.duRec==='object'?{w:o.duRec.w|0,l:o.duRec.l|0,d:o.duRec.d|0}:{w:0,l:0,d:0};b.duHist=Array.isArray(o.duHist)?o.duHist.slice(0,30):[];b.duCur=o.duCur&&o.duCur.id?o.duCur:null;b.wcN=Math.max(0,o.wcN|0);b.frame=typeof o.frame==='string'?o.frame.slice(0,12):'none';b.dmMute=Array.isArray(o.dmMute)?o.dmMute.filter(x=>typeof x==='string').slice(-100):[];b.dmHide=Array.isArray(o.dmHide)?o.dmHide.filter(x=>typeof x==='string').slice(-100):[];b.pkBlock={all:!!(o.pkBlock&&o.pkBlock.all),ids:o.pkBlock&&Array.isArray(o.pkBlock.ids)?o.pkBlock.ids.filter(x=>typeof x==='string').slice(0,50):[]};b.asym=o.asym&&typeof o.asym==='object'?{side:['L','R'].includes(o.asym.side)?o.asym.side:'',c:Array.isArray(o.asym.c)?o.asym.c.filter(x=>typeof x==='string').slice(0,8):[],m:o.asym.m==='s'?'s':'f'}:{};b.prof=o.prof&&typeof o.prof==='object'&&!Array.isArray(o.prof)?{exp:String(o.prof.exp||''),age:+o.prof.age||'',h:+o.prof.h||''}:{};b.skLv=o.skLv&&typeof o.skLv==='object'&&!Array.isArray(o.skLv)?o.skLv:{};b.goal=o.goal||'planche';b.sound=o.sound!==false;b.seeded=!!o.seeded;b.bgm=o.bgm!==false;b.bgmv=typeof o.bgmv==='number'&&o.bgmv>=0&&o.bgmv<=100?Math.round(o.bgmv):45;b.comm=o.comm&&typeof o.comm==='object'?{on:!!o.comm.on,nick:String(o.comm.nick||'').slice(0,12),bio:String(o.comm.bio||'').slice(0,60)}:{on:false,nick:'',bio:''};b.cmdDone=Array.isArray(o.cmdDone)?o.cmdDone.slice(-200):[];b.sugDone=Array.isArray(o.sugDone)?o.sugDone.slice(-300):[];b.sugg=(Array.isArray(o.sugg)?o.sugg:[]).filter(x=>x&&x.id&&x.ex&&!b.sugDone.includes(x.id));
+  b.rk=o.rk&&typeof o.rk==='object'?o.rk:{p:0,w:0,l:0,d:0,n:0,st:0,v2:1};if(!b.rk.v2){b.rk.p=rkConv(b.rk.p);b.rk.v2=1;(Array.isArray(o.duHist)?o.duHist:[]).forEach(h=>{if(h&&h.rk&&h.rpp!=null){h.rpp=rkConv(h.rpp);h.ra=Math.floor(rkConv(h.ra*100)/100);h.rb=Math.floor(rkConv(h.rb*100)/100)}})}b.updated=o.updated||0;b.rest=o.rest>0?Math.round(o.rest):60;b.vol=typeof o.vol==='number'&&o.vol>=0&&o.vol<=100?Math.round(o.vol):50;b.restDays=Array.isArray(o.restDays)?o.restDays:[];b.restDates=Array.isArray(o.restDates)?o.restDates:[];b.skillDone=o.skillDone&&typeof o.skillDone==='object'?o.skillDone:{};b.tutDone=o.tutDone?1:0;b.brk={pl:o.brk&&(o.brk.pl==='f'||o.brk.pl==='c')?o.brk.pl:'s'};b.skMode=o.skMode==='easy'?'easy':'basic';b.bm=Array.isArray(o.bm)?o.bm.filter(x=>typeof x==='string').slice(0,200):[];b.pin=typeof o.pin==='string'?o.pin.slice(0,40):'';b.wcDone=typeof o.wcDone==='string'?o.wcDone:'';b.wcSeen=typeof o.wcSeen==='string'?o.wcSeen:'';b.wcWinSeen=typeof o.wcWinSeen==='string'?o.wcWinSeen:'';b.titles=o.titles&&typeof o.titles==='object'&&!Array.isArray(o.titles)?o.titles:{};b.title=typeof o.title==='string'?o.title:'';b.wcAt=o.wcAt&&o.wcAt.w?o.wcAt:null;b.duRec=o.duRec&&typeof o.duRec==='object'?{w:o.duRec.w|0,l:o.duRec.l|0,d:o.duRec.d|0}:{w:0,l:0,d:0};b.duHist=Array.isArray(o.duHist)?o.duHist.slice(0,30):[];b.duCur=o.duCur&&o.duCur.id?o.duCur:null;b.wcN=Math.max(0,o.wcN|0);b.frame=typeof o.frame==='string'?o.frame.slice(0,12):'none';b.dmMute=Array.isArray(o.dmMute)?o.dmMute.filter(x=>typeof x==='string').slice(-100):[];b.dmHide=Array.isArray(o.dmHide)?o.dmHide.filter(x=>typeof x==='string').slice(-100):[];b.pkBlock={all:!!(o.pkBlock&&o.pkBlock.all),ids:o.pkBlock&&Array.isArray(o.pkBlock.ids)?o.pkBlock.ids.filter(x=>typeof x==='string').slice(0,50):[]};b.asym=o.asym&&typeof o.asym==='object'?{side:['L','R'].includes(o.asym.side)?o.asym.side:'',c:Array.isArray(o.asym.c)?o.asym.c.filter(x=>typeof x==='string').slice(0,8):[],m:o.asym.m==='s'?'s':'f'}:{};b.prof=o.prof&&typeof o.prof==='object'&&!Array.isArray(o.prof)?{exp:String(o.prof.exp||''),age:+o.prof.age||'',h:+o.prof.h||''}:{};b.skLv=o.skLv&&typeof o.skLv==='object'&&!Array.isArray(o.skLv)?o.skLv:{};b.goal=o.goal||'planche';b.sound=o.sound!==false;b.seeded=!!o.seeded;b.bgm=o.bgm!==false;b.bgmv=typeof o.bgmv==='number'&&o.bgmv>=0&&o.bgmv<=100?Math.round(o.bgmv):45;b.comm=o.comm&&typeof o.comm==='object'?{on:!!o.comm.on,nick:String(o.comm.nick||'').slice(0,12),bio:String(o.comm.bio||'').slice(0,60)}:{on:false,nick:'',bio:''};b.cmdDone=Array.isArray(o.cmdDone)?o.cmdDone.slice(-200):[];b.sugDone=Array.isArray(o.sugDone)?o.sugDone.slice(-300):[];b.sugg=(Array.isArray(o.sugg)?o.sugg:[]).filter(x=>x&&x.id&&x.ex&&!b.sugDone.includes(x.id));
   return b;
 }
 let S=blank();
@@ -1979,8 +1990,8 @@ document.addEventListener('click',e=>{
 window.addEventListener('resize',()=>{if(TU)tutFrame(true)});
 }catch(e){}
 /* ---------- 업데이트 안내 (사이트 버전) ---------- */
-const APP_VER='2026.11.29a';
-const APP_NEWS=['⚔️ 경쟁 중 화면이 새로워졌어요 · 남은 시간 링, 줄다리기 바, 역전까지 남은 개수','🏆 랭킹에 ⚔️ 경쟁전 랭킹이 생겼어요','🔤 작은 경쟁전 배지 글씨를 더 잘 보이게 바꾸고, 프로필에 경쟁전 티어를 글로도 보여줘요'];
+const APP_VER='2026.11.30a';
+const APP_NEWS=['🎙️ 버티기 타이머 옆 마이크 버튼을 켜고 "시작!" 하면 바로 시작, "그만!" 하면 기록돼요','📤 경쟁전 티어와 최근 전적(5개)을 피드에 공유할 수 있어요','🔤 경쟁전 티어가 F·E·D·C·B·A·S·SS·U·X 10단계로 바뀌었어요 (+/− 없음 · 점수는 자동으로 옮겨져요)'];
 /* 새 버전 자동 확인: 서버의 최신 파일과 버전 번호를 비교해요 (사이트 버전) */
 let VC_BUSY=0,VC_LAST=0,VC_SEEN='';
 async function verRemote(force){
@@ -2943,7 +2954,7 @@ const commAvail=()=>!!(store.db&&store.uid);
 function commStart(){
   if(C.subbed||!store.db)return;C.subbed=true;
   const un=(name,fn)=>{try{store.db.collection(name).onSnapshot(s=>{try{fn(s.docs.map(d=>Object.assign({id:d.id},d.data()||{})))}catch(e){}C.got[name]=true;C.err='';commRefresh()},e=>{C.err=(e&&e.code)||'err';commRefresh()})}catch(e){C.err='err'}};
-  un('lb',a=>{C.lb=botMerge(a);try{if(DM.subs)dmSubAll()}catch(e){}});un('feed',a=>{C.feed=a});un('cmts',a=>{C.cmts=a});un('likes',a=>{C.likes={};a.forEach(x=>{C.likes[x.id]=Array.isArray(x.ids)?x.ids:[]})});un('pk',pkSnap);un('du',duSnap);try{dmStart()}catch(e){}try{if(!PRES.st){PRES.st=1;presStart()}}catch(e){}try{puLoad()}catch(e){}
+  un('lb',a=>{a.forEach(x=>{if(x&&x.rp!=null&&x.rkv!==2){x.rp=rkConv(x.rp);x.rkv=2}});C.lb=botMerge(a);try{if(DM.subs)dmSubAll()}catch(e){}});un('feed',a=>{C.feed=a});un('cmts',a=>{C.cmts=a});un('likes',a=>{C.likes={};a.forEach(x=>{C.likes[x.id]=Array.isArray(x.ids)?x.ids:[]})});un('pk',pkSnap);un('du',duSnap);try{dmStart()}catch(e){}try{if(!PRES.st){PRES.st=1;presStart()}}catch(e){}try{puLoad()}catch(e){}
   setTimeout(()=>{if(!C.got.lb){C.late=true;commRefresh()}},10000);
 }
 function commRefresh(force){if(U.tab!=='comm')return;const a=document.activeElement;if(!force&&a&&a.tagName==='INPUT'&&$('#view').contains(a))return;const y=window.scrollY;renderView(false);window.scrollTo(0,y)}
@@ -2953,7 +2964,7 @@ function lbDoc(){const ld=levelData(),ov=overallTier(ld),parts={},pk={};LVP.forE
   const top=SKN.filter(x=>lv[x.id].lv>=2).sort((a,c)=>lv[c.id].lv-lv[a.id].lv||SKN.indexOf(c)-SKN.indexOf(a)).slice(0,4).map(x=>({id:x.id,l:lv[x.id].lv}));
   const bw=[...S.body].sort((a,c)=>a.date.localeCompare(c.date)).pop();
   return Object.assign(pfLb(),{nick:cnick(),s:ov.s,sum:ov.sum,parts,pk,streak:si.cur,best:si.best,days:si.total,rec:b,sk,top,bio:String((S.comm&&S.comm.bio)||'').slice(0,60),lvm:Object.fromEntries(SKN.filter(x=>lv[x.id].lv>0).map(x=>[x.id,lv[x.id].lv])),since:(S.sessions.map(x=>x.date).sort()[0])||'',wd:[...si.done].sort().pop()||'',nopk:pkB().all?1:0,pkb:pkB().ids.slice(0,50),dmm:(S.dmMute||[]).slice(0,100),rds:Array.from({length:15},(_,i)=>addDays(today(),i-1)).filter(isRestDay),upd:Date.now()})}
-function pfLb(){let o={};try{const c=pfCtx(),h=hmLocal();o={hm:h.hm,hs:h.hs,bd:earnedBadges(c),pin:myPin(c),fr:myFrame(c),dr:S.duRec||{w:0,l:0,d:0},tt:myTitle(),rp:rkMe().p,rkn:rkMe().n,rkw:rkMe().w,rkl:rkMe().l}}catch(e){}try{const w=wcWeek();o.wc={w:w.mon,id:w.ch.id,v:wcProg()}}catch(e){}return o}
+function pfLb(){let o={};try{const c=pfCtx(),h=hmLocal();o={hm:h.hm,hs:h.hs,bd:earnedBadges(c),pin:myPin(c),fr:myFrame(c),dr:S.duRec||{w:0,l:0,d:0},tt:myTitle(),rp:rkMe().p,rkn:rkMe().n,rkw:rkMe().w,rkl:rkMe().l,rkv:2}}catch(e){}try{const w=wcWeek();o.wc={w:w.mon,id:w.ch.id,v:wcProg()}}catch(e){}return o}
 function pfSync(){if(S.comm&&S.comm.on){try{commSync(true)}catch(e){}}}
 const PROF_EX=['푸쉬업','풀업','딥스','스쿼트','핸드스탠드 푸쉬업 (현재 단계)','플란체 린','프로그 스탠드','턱 플란체','풀 엘싯','머슬업','벽 핸드스탠드 홀드','피스톨 스쿼트'];
 let LBT=null,LBSIG='';
@@ -3643,7 +3654,7 @@ function duRecHtml(rec,me,u){rec=rec||{};const w=rec.w|0,l=rec.l|0,d=rec.d|0,n=w
   const hist=(S.duHist||[]).filter(h=>me||h.opp===u),hw=hist.filter(h=>h.r==='w').length,hl=hist.filter(h=>h.r==='l').length;
   return `<div class="pfh">⚔️ 경쟁전 전적</div><div class="durec"><div><b>${w}</b><span>승</span></div><div><b>${l}</b><span>패</span></div><div><b>${d}</b><span>무</span></div><div><b>${n?Math.round(w/n*100):0}%</b><span>승률</span></div></div>
   ${!me&&u&&hist.length?`<div class="muted sm" style="margin-top:6px">나와의 전적 ${hw}승 ${hl}패</div>`:''}
-  ${me&&hist.length?`<div class="duhist">${hist.slice(0,5).map(h=>{const ex=duEx(h.ex);return `<div class="duh ${h.r}"><span class="durb">${h.r==='w'?'승':h.r==='d'?'무':'패'}</span><span style="flex:1;min-width:0">vs <b>${esc(h.nick)}</b> · ${ex.e} ${ex.n}</span><span class="muted sm">${Math.round(h.me/h.mg*100)}% : ${Math.round(h.op/h.og*100)}%</span></div>`}).join('')}</div>`:''}
+  ${me&&hist.length?`<div class="duhist">${hist.slice(0,5).map(h=>{const ex=duEx(h.ex);return `<div class="duh ${h.r}"><span class="durb">${h.r==='w'?'승':h.r==='d'?'무':'패'}</span><span style="flex:1;min-width:0">vs <b>${esc(h.nick)}</b> · ${ex.e} ${ex.n}</span><span class="muted sm">${Math.round(h.me/h.mg*100)}% : ${Math.round(h.op/h.og*100)}%</span><button class="dush" data-act="rk-sh" data-v="${esc(h.id)}" aria-label="공유">📤</button></div>`}).join('')}</div>`:''}
   ${me&&!n?'<div class="muted sm" style="margin-top:6px">아직 경쟁전 기록이 없어요. 커뮤니티 → 경쟁전에서 상대를 찾아보세요!</div>':''}`}
 /* 이번 주 첫 커뮤니티 방문 때 뜨는 챌린지 안내 창 */
 /* ---------- 🎆 축하 이펙트: 불꽃놀이 · 빛줄기 · 섬광 · 색종이 ---------- */
@@ -3743,9 +3754,9 @@ function cnavRender(){try{palUpdate()}catch(e){}let c=$('#cnav');const on=U.tab=
   if(!c.children.length)c.innerHTML=`<button class="cnback" data-act="cs-back" aria-label="뒤로"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="cnpill">${CS.map(([k,n,ic],i)=>`<button style="--i:${i}" data-act="cs" data-v="${k}"><svg viewBox="0 0 24 24">${ic}</svg>${n}<i class="navdm" style="left:calc(50% + 10px);display:none"></i></button>`).join('')}</div>`;
   const bd=duBadge();c.querySelectorAll('.cnpill button').forEach(x=>{x.classList.toggle('on',x.dataset.v===U.cs);if(x.dataset.v==='duel')x.querySelector('.navdm').style.display=bd?'':'none'})}
 /* ---------- 🏅 랭크전: 랜덤 상대 · 24시간 · 목표 달성률 승부 · 이길수록 티어가 올라가요 ---------- */
-const RK=['F','E','D-','D','D+','C-','C','C+','B-','B','B+','A-','A','A+','S-','S','S+','SS','U','X'];
-const RK_C=i=>i<1?['#a1a1a6','#4a4a4e']:i<2?['#c49a6c','#6b4f30']:i<5?['#5fe3a8','#1c7a52']:i<8?['#f0c4ae','#8c5e4c']:i<11?['#f2f2f7','#8e8e93']:i<14?['#ffe14d','#b88600']:i<17?['#dcaaff','#8a3ffc']:i<18?['#ff7a95','#c2183f']:i<19?['#8ef0ff','#1584c4']:['#fff6c2','#ff9f0a'];
-const rkTi=p=>Math.max(0,Math.min(19,Math.floor((+p||0)/100)));
+const RK=['F','E','D','C','B','A','S','SS','U','X'],RKX=RK.length-1;
+const RK_C=i=>[['#a1a1a6','#4a4a4e'],['#c49a6c','#6b4f30'],['#5fe3a8','#1c7a52'],['#f0c4ae','#8c5e4c'],['#f2f2f7','#8e8e93'],['#ffe14d','#b88600'],['#dcaaff','#8a3ffc'],['#ff7a95','#c2183f'],['#8ef0ff','#1584c4'],['#fff6c2','#ff9f0a']][Math.max(0,Math.min(RKX,i|0))];
+const rkTi=p=>Math.max(0,Math.min(RKX,Math.floor((+p||0)/100)));
 const rkMe=()=>Object.assign({p:0,w:0,l:0,d:0,n:0,st:0},S.rk||{});
 let RKN=0;
 const rkPl=n=>(n|0)>=3;
@@ -3753,19 +3764,19 @@ const rkB=(p,n,sz)=>rkBadge(+p||0,sz,rkPl(n)?null:'?');
 const rkNm=(p,n)=>rkPl(n)?RK[rkTi(p)]:'배치 전';
 const rkCol=(p,n)=>rkPl(n)?RK_C(rkTi(p))[0]:'#c7c7cc';
 function rkModal(){const R=rkMe(),pl=rkPl(R.n),ti=rkTi(R.p),c=rkCol(R.p,R.n),pp=rkPts(ti,R.st,R.n);
-  const grid=RK.map((t,i)=>{const cur=pl&&i===ti,lo=i*100;return `<div class="rkg${cur?' cur':''}${pl&&i<ti?' got':''}" style="--rg:${RK_C(i)[0]};--k:${i}"><span>${rkBadge(0,46,i)}</span><b style="color:${RK_C(i)[0]}">${t}</b><span class="muted">${i<19?`${lo}~${lo+99}`:`${lo}점~`}</span>${cur?'<i>지금</i>':''}</div>`}).join('');
+  const grid=RK.map((t,i)=>{const cur=pl&&i===ti,lo=i*100;return `<div class="rkg${cur?' cur':''}${pl&&i<ti?' got':''}" style="--rg:${RK_C(i)[0]};--k:${i}"><span>${rkBadge(0,46,i)}</span><b style="color:${RK_C(i)[0]}">${t}</b><span class="muted">${i<RKX?`${lo}~${lo+99}`:`${lo}점~`}</span>${cur?'<i>지금</i>':''}</div>`}).join('');
   return `<h3 class="c">경쟁전 티어</h3><div class="rkmhero" style="--rg:${c}"><div class="rkmglow"></div>${rkB(R.p,R.n,104)}</div>
   <div class="c" style="font-size:24px;font-weight:900;color:${c}">${pl?RK[ti]:'배치 전'}${pl?` <span class="muted" style="font-size:14px;font-weight:700">${R.p}점</span>`:''}</div>
-  <div class="rkbar" style="margin:8px auto 4px;--rc:${c}"><i style="width:${pl?(ti>=19?100:R.p%100):(R.n|0)/3*100}%"></i></div>
-  <div class="muted sm c">${pl?(ti<19?`${RK[ti+1]}까지 ${100-R.p%100}점`:'최고 티어예요 👑'):`배치 경기 ${R.n|0}/3 · 3판을 마치면 티어가 공개돼요`} · ${R.w}승 ${R.l}패${R.st>1?` · 🔥 ${R.st}연승`:''}</div>
-  <button class="rkgo" data-act="rk-go">⚔️ 경쟁전 바로가기</button>
+  <div class="rkbar" style="margin:8px auto 4px;--rc:${c}"><i style="width:${pl?(ti>=RKX?100:R.p%100):(R.n|0)/3*100}%"></i></div>
+  <div class="muted sm c">${pl?(ti<RKX?`${RK[ti+1]}까지 ${100-R.p%100}점`:'최고 티어예요 👑'):`배치 경기 ${R.n|0}/3 · 3판을 마치면 티어가 공개돼요`} · ${R.w}승 ${R.l}패${R.st>1?` · 🔥 ${R.st}연승`:''}</div>
+  <div class="row" style="gap:8px"><button class="rkgo" style="flex:1" data-act="rk-go">⚔️ 경쟁전 바로가기</button><button class="rkgo rksh2" data-act="rk-sh" data-v="tier">📤 공유</button></div>
   <div class="pfh">점수는 이렇게 받아요</div>
   <div class="rkrule"><div><b class="rkup">이기면 +${pp.w}</b><span>지금 티어 기준 · 높은 티어일수록 조금씩 줄어요</span></div><div><b class="rkdn">${pp.l?`지면 −${pp.l}`:'지면 0'}</b><span>${pp.l?'높은 티어일수록 조금 더 깎여요':'F·E 티어는 져도 안 깎여요'}</span></div><div><b style="color:#ffd60a">+5 ~ +15</b><span>연승 보너스 · 목표 100% 달성하면 +5</span></div><div><b style="color:#64d2ff">배치 ×1.5</b><span>처음 3판은 이기면 1.5배, 지면 절반만</span></div></div>
   <div class="pfh">모든 티어</div><div class="rkgrid">${grid}</div>
   <div class="row" style="justify-content:center;margin-top:14px"><button class="btn" style="min-width:120px" data-act="modal-close">닫기</button></div>`}
 function rkHomeHtml(){const R=rkMe(),pl=rkPl(R.n),ti=rkTi(R.p),c=rkCol(R.p,R.n);
-  return `<div class="rank rkhome" data-act="rk-tog"><span class="rk-e rkhe" style="--rg:${c}">${rkB(R.p,R.n,32)}</span><div class="rk-m"><div class="rk-t"><b style="color:${c}">경쟁전 ${rkNm(R.p,R.n)}</b><span>${pl?(ti<19?`${RK[ti+1]}까지 ${100-R.p%100}점`:`${R.p}점 · 최고 티어!`):`배치 경기 ${R.n|0}/3`}</span></div><div class="bar"><div style="width:${pl?(ti>=19?100:Math.max(4,R.p%100)):Math.max(4,(R.n|0)/3*100)}%;background:${c}"></div></div></div><span class="muted">›</span></div>`}
-function rkBadge(p,sz,ti){const unk=ti==='?',i=unk?0:ti!=null?ti:rkTi(p),[c1,c2]=unk?['#e5e5ea','#636366']:RK_C(i),t=unk?'?':RK[i],id='rk'+(++RKN),m=t.replace(/[+-]/,''),sg=t.length>1&&/[+-]$/.test(t)?t.slice(-1):'',x=i===19;
+  return `<div class="rank rkhome" data-act="rk-tog"><span class="rk-e rkhe" style="--rg:${c}">${rkB(R.p,R.n,32)}</span><div class="rk-m"><div class="rk-t"><b style="color:${c}">경쟁전 ${rkNm(R.p,R.n)}</b><span>${pl?(ti<RKX?`${RK[ti+1]}까지 ${100-R.p%100}점`:`${R.p}점 · 최고 티어!`):`배치 경기 ${R.n|0}/3`}</span></div><div class="bar"><div style="width:${pl?(ti>=RKX?100:Math.max(4,R.p%100)):Math.max(4,(R.n|0)/3*100)}%;background:${c}"></div></div></div><span class="muted">›</span></div>`}
+function rkBadge(p,sz,ti){const unk=ti==='?',i=unk?0:ti!=null?ti:rkTi(p),[c1,c2]=unk?['#e5e5ea','#636366']:RK_C(i),t=unk?'?':RK[i],id='rk'+(++RKN),m=t.replace(/[+-]/,''),sg=t.length>1&&/[+-]$/.test(t)?t.slice(-1):'',x=i===RKX;
   const sm=sz<56,fs=m.length>1?(sm?22:19):(sm?30:25),fl=sm?c1:`url(#${id}c)`;
   return `<svg class="rkb${x?' rkx':''}" viewBox="0 0 48 54" style="width:${sz}px;height:${(sz*54/48).toFixed(0)}px;--rg:${c1}"><defs>
   <linearGradient id="${id}a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="${c1}"/><stop offset=".7" stop-color="${c2}"/><stop offset="1" stop-color="${c1}"/></linearGradient>
@@ -3778,7 +3789,7 @@ function rkBadge(p,sz,ti){const unk=ti==='?',i=unk?0:ti!=null?ti:rkTi(p),[c1,c2]
   <text x="${sg?(sm?21:21.5):24}" y="${m.length>1?(sm?33:32):(sm?36:34)}" text-anchor="middle" font-family="'Arial Black',system-ui,sans-serif" font-weight="900" style="font-size:${fs}px;letter-spacing:-1px;fill:${fl}" stroke="rgba(0,0,0,.75)" stroke-width="${sm?1.4:.8}" paint-order="stroke">${m}</text>
   ${sg?`<text x="${sm?35.5:34.5}" y="${sm?21:22}" text-anchor="middle" font-family="'Arial Black',system-ui,sans-serif" font-weight="900" style="font-size:${sm?17:13}px;fill:${sm?'#fff':c1}" stroke="rgba(0,0,0,.6)" stroke-width=".7" paint-order="stroke">${sg==='-'?'−':'+'}</text>`:''}
   </svg>`}
-function rkPts(ti,st,n){const plc=n<3;let w=Math.round(60-2*ti)+Math.min(15,5*(st|0)),l=ti<2?0:Math.round(1.3*ti);if(plc){w=Math.round(w*1.5);l=Math.round(l/2)}return {w,l}}
+function rkPts(ti,st,n){const plc=n<3;let w=Math.round(60-4*ti)+Math.min(15,5*(st|0)),l=ti<2?0:Math.round(2.6*ti);if(plc){w=Math.round(w*1.5);l=Math.round(l/2)}return {w,l}}
 function rkApply(r,pct){const R=rkMe(),a=rkTi(R.p),pp=rkPts(a,R.st,R.n);let d=r==='w'?pp.w:r==='l'?-pp.l:5;if(pct>=1)d+=5;
   R.p=Math.max(0,R.p+d);R.n++;R[r]=(R[r]|0)+1;R.st=r==='w'?(R.st|0)+1:0;S.rk=R;save();return {d,a,b:rkTi(R.p),p:R.p,bo:pct>=1}}
 let RKF=null;
@@ -3803,11 +3814,11 @@ async function rkSend(){const f=RKF;if(!f||DU.busy)return;if(duState()||S.duCur)
 function rkCardHtml(){const R=rkMe(),ti=rkTi(R.p),pl=rkPl(R.n),c1=rkCol(R.p,R.n),pr=R.p%100,n=R.w+R.l+R.d;
   return `<div class="card rkcard" style="--rc:${c1}"><div class="rkhd">내 티어</div><div class="rkbig">${rkB(R.p,R.n,92)}</div>
   <div class="rknm" style="color:${c1}">${pl?`${RK[ti]} <span>${R.p}점</span>`:'배치 전'}</div>
-  <div class="rkbar"><i style="width:${pl?(ti>=19?100:pr):(R.n|0)/3*100}%"></i></div><div class="muted sm">${pl?(ti<19?`${RK[ti+1]}까지 ${100-pr}점`:'최고 티어예요 👑'):`배치 경기 ${R.n|0}/3 · 3판을 마치면 티어가 공개돼요`}</div>
-  <button class="rkpill" data-act="rk-hist">📜 전적 ${R.w}승 ${R.l}패${R.d?` ${R.d}무`:''}${R.st>1?` · 🔥 ${R.st}연승`:''}</button></div>`}
+  <div class="rkbar"><i style="width:${pl?(ti>=RKX?100:pr):(R.n|0)/3*100}%"></i></div><div class="muted sm">${pl?(ti<RKX?`${RK[ti+1]}까지 ${100-pr}점`:'최고 티어예요 👑'):`배치 경기 ${R.n|0}/3 · 3판을 마치면 티어가 공개돼요`}</div>
+  <div class="row" style="gap:8px;width:100%;margin-top:6px"><button class="rkpill" style="margin:0;flex:1" data-act="rk-hist">📜 전적 ${R.w}승 ${R.l}패${R.d?` ${R.d}무`:''}${R.st>1?` · 🔥 ${R.st}연승`:''}</button><button class="rkpill rksh" style="margin:0" data-act="rk-sh" data-v="tier" aria-label="티어 공유">📤</button></div></div>`}
 function rkHistHtml(){const R=rkMe(),h=S.duHist||[];
   return `<h3 class="c" style="margin:0 0 4px">📜 경쟁전 전적</h3><div class="muted sm c">랭크전 ${R.w}승 ${R.l}패 ${R.d}무 · 전체 ${(S.duRec||{}).w|0}승 ${(S.duRec||{}).l|0}패</div>
-  ${h.length?`<div class="duhist" style="max-height:52vh;overflow:auto">${h.map(x=>{const ex=duEx(x.ex);return `<div class="duh ${x.r}"><span class="durb">${x.r==='w'?'승':x.r==='d'?'무':'패'}</span><span style="flex:1;min-width:0"><span class="chip ${x.rk?'rkc':''}">${x.rk?'랭크':'친선'}</span> vs <b>${esc(x.nick)}</b> · ${ex.e} ${ex.n}<br><span class="muted sm">${Math.round(x.me/x.mg*100)}% : ${Math.round(x.op/x.og*100)}%</span></span>${x.rk&&x.rp!=null?`<b class="${x.rp>=0?'rkup':'rkdn'}">${x.rp>=0?'+':''}${x.rp}</b>`:''}</div>`}).join('')}</div>`:'<div class="muted c" style="padding:20px 0">아직 경쟁전 기록이 없어요</div>'}
+  ${h.length?`<div class="muted sm" style="margin:10px 2px 4px">최근 5개 · 📤를 누르면 피드에 공유돼요</div><div class="duhist">${h.slice(0,5).map(x=>{const ex=duEx(x.ex);return `<div class="duh ${x.r}"><span class="durb">${x.r==='w'?'승':x.r==='d'?'무':'패'}</span><span style="flex:1;min-width:0"><span class="chip ${x.rk?'rkc':''}">${x.rk?'랭크':'친선'}</span> vs <b>${esc(x.nick)}</b> · ${ex.e} ${ex.n}<br><span class="muted sm">${Math.round(x.me/x.mg*100)}% : ${Math.round(x.op/x.og*100)}%</span></span>${x.rk&&x.rp!=null?`<b class="${x.rp>=0?'rkup':'rkdn'}">${x.rp>=0?'+':''}${x.rp}</b>`:''}<button class="dush" data-act="rk-sh" data-v="${esc(x.id)}" aria-label="공유">📤</button></div>`}).join('')}</div>`:'<div class="muted c" style="padding:20px 0">아직 경쟁전 기록이 없어요</div>'}
   <div class="row" style="justify-content:center;margin-top:12px"><button class="btn" style="min-width:120px" data-act="modal-close">닫기</button></div>`}
 function duPageHtml(joined){const me=store.uid,st=duState(),act=!!(S.duCur||(st&&st.st!=='no'));DU.pm=act?1:0;
   if(act)return `<div class="duonly">${duCardHtml()}<div class="muted sm c" style="margin-top:2px">경쟁전은 한 번에 하나만 할 수 있어요 · 끝나면 다시 상대를 찾을 수 있어요</div></div>`;
@@ -3871,7 +3882,7 @@ function commView(){
       likes=Object.values(C.likes).filter(a=>a.includes(key)).length,liked=(C.likes[store.uid]||[]).includes(key);
     const rt=p.kind==='routine';
     const its=(Array.isArray(p.items)?p.items:[]).slice(0,14).map(it=>{const rr=(Array.isArray(it.r)?it.r:[]).slice(0,12);return `<div class="cmit"><span>${esc(String(it.n||'').replace('스캠풀라','스캐풀라').slice(0,30))}</span><span class="muted">${rt?`${rr.length}세트 × ${(+rr[0]||0)}${it.t?'초':'회'}`:rr.map(v=>(+v||0)+(it.t?'초':'')).join(' · ')}</span></div>`}).join('');
-    return `<div class="card cmpost"><div class="row between"><div class="row" style="gap:8px">${tkn!=null?`<span class="lbe">${emblem(tkn,26)}</span>`:''}<b data-act="cm-prof" data-u="${esc(uid)}" style="cursor:pointer">${ttTag(lbx&&lbx.tt)}${esc(String(nick).slice(0,12))}</b><span class="muted sm">${p.date?shortDate(p.date):''}${p.dur?` · ${Math.max(1,Math.round(p.dur/60))}분`:''}</span></div>${uid===store.uid?`<button class="x" data-act="cm-del" data-p="${esc(p.id)}">✕</button>`:(C.admin?`<button class="btn sm bad" data-act="cm-adel" data-u="${esc(uid)}" data-p="${esc(p.id)}">관리자 삭제</button>`:'')}</div>${p.kind==='text'?'':`<div style="margin:8px 0 4px;font-weight:700">${rt?'<span class="chip aitag">루틴</span> ':p.kind==='tier'?'<span class="chip tiertag">티어표</span> ':''}${esc(p.kind==='tier'?String(nick).slice(0,12)+'의 티어표':String(p.title||'운동').slice(0,40))}</div>`}${p.txt?`<div class="cmtxt${p.kind==='text'?' big':''}">${esc(String(p.txt).slice(0,140))}</div>`:''}${p.kind==='tier'?tierPostHtml(p):its}${rt?(S.routines.some(r=>r.src===key)?`<button class="btn big cmimp done" disabled>✓ 내 루틴에 불러왔어요</button>`:`<button class="btn big cmimp" data-act="cm-copy" data-k="${esc(key)}">📥 루틴 불러오기</button>`):''}${p.memo?`<div class="cmmemo">${esc(String(p.memo).slice(0,200))}</div>`:''}<div class="row" style="margin-top:10px"><button class="btn sm ${liked?'on':''}" data-act="cm-like" data-k="${esc(key)}">${liked?'❤️':'🤍'} ${likes||''}</button><button class="btn sm ${C.open[key]?'on':''}" data-act="cmt-open" data-k="${esc(key)}">💬 ${cmtsFor(key).length||''}</button></div>${cmtHtml(key)}</div>`}).join('');
+    return `<div class="card cmpost"><div class="row between"><div class="row" style="gap:8px">${tkn!=null?`<span class="lbe">${emblem(tkn,26)}</span>`:''}<b data-act="cm-prof" data-u="${esc(uid)}" style="cursor:pointer">${ttTag(lbx&&lbx.tt)}${esc(String(nick).slice(0,12))}</b><span class="muted sm">${p.date?shortDate(p.date):''}${p.dur?` · ${Math.max(1,Math.round(p.dur/60))}분`:''}</span></div>${uid===store.uid?`<button class="x" data-act="cm-del" data-p="${esc(p.id)}">✕</button>`:(C.admin?`<button class="btn sm bad" data-act="cm-adel" data-u="${esc(uid)}" data-p="${esc(p.id)}">관리자 삭제</button>`:'')}</div>${p.kind==='text'?'':`<div style="margin:8px 0 4px;font-weight:700">${rt?'<span class="chip aitag">루틴</span> ':p.kind==='tier'?'<span class="chip tiertag">티어표</span> ':''}${esc(p.kind==='tier'?String(nick).slice(0,12)+'의 티어표':p.kind==='rkt'?String(nick).slice(0,12)+'의 경쟁전 티어':p.kind==='rkm'?'경쟁전 결과':String(p.title||'운동').slice(0,40))}</div>`}${p.txt?`<div class="cmtxt${p.kind==='text'?' big':''}">${esc(String(p.txt).slice(0,140))}</div>`:''}${p.kind==='tier'?tierPostHtml(p):p.kind==='rkt'||p.kind==='rkm'?rkPostHtml(p):its}${rt?(S.routines.some(r=>r.src===key)?`<button class="btn big cmimp done" disabled>✓ 내 루틴에 불러왔어요</button>`:`<button class="btn big cmimp" data-act="cm-copy" data-k="${esc(key)}">📥 루틴 불러오기</button>`):''}${p.memo?`<div class="cmmemo">${esc(String(p.memo).slice(0,200))}</div>`:''}<div class="row" style="margin-top:10px"><button class="btn sm ${liked?'on':''}" data-act="cm-like" data-k="${esc(key)}">${liked?'❤️':'🤍'} ${likes||''}</button><button class="btn sm ${C.open[key]?'on':''}" data-act="cmt-open" data-k="${esc(key)}">💬 ${cmtsFor(key).length||''}</button></div>${cmtHtml(key)}</div>`}).join('');
   const dmn=store.uid&&joined?dmUnread():0;
   const cs=U.cs||'rank',wcH=wcCard(joined);
   return `<div class="cmtop"><h1>${CS_T[cs]}</h1>${store.uid&&joined?`<button class="dmbtn" data-act="dm-open" aria-label="메시지"><svg viewBox="0 0 24 24"><path d="M21.5 3.5 2.8 10.4c-.6.2-.6 1 0 1.3l7.3 2.6 2.6 7.3c.2.6 1.1.6 1.3 0l6.9-18.7c.2-.5-.3-1-.9-.8Z"/><path d="m10.1 14.3 5.2-5.2"/></svg><b class="dmbadge"${dmn?'':' style="display:none"'}>${dmn>9?'9+':dmn}</b></button>`:''}</div><p class="sub">${{rank:'친구들과 티어를 비교해요',team:'다 같이 힘을 모아 이번 주 목표를 채워요',duel:CS_SUB_DU,feed:'운동 기록을 나누고 응원해요'}[cs]}${C.admin?' · <span class="chip">관리자</span>':''}</p><div class="cspage cs-${cs}">
@@ -3905,15 +3916,24 @@ async function shareRoutineGo(rid,txt){
     try{await feedWrite(old=>[Object.assign({id:uid(),kind:'routine',rid,title:String(r.name||'루틴').slice(0,40),items,ts:Date.now()},txt?{txt:String(txt).slice(0,140)}:{}),...old.filter(p=>!(p.kind==='routine'&&p.rid===rid))]);closeModal();toast('루틴을 공유했어요');sfx('success')}catch(e){commErr(e)}
   }
 }
+/* 📤 경쟁전 공유 (티어표 · 최근 전적) */
+function rkShareSnap(){const R=rkMe();return {rp:R.p,rkn:R.n,w:R.w,l:R.l,d:R.d,st:R.st}}
+function rkMatchSnap(id){const h=(S.duHist||[]).slice(0,5).find(x=>x.id===id);if(!h)return null;return {hid:h.id,r:h.r,rk:h.rk?1:0,ex:h.ex,dk:h.dk,opp:h.opp,on:String(h.nick||'').slice(0,12),me:+h.me||0,mg:+h.mg||1,op:+h.op||0,og:+h.og||1,rp:h.rp!=null?h.rp:null,rpp:h.rpp!=null?h.rpp:null,pl:h.pl!=null?h.pl:null,hts:h.ts||0}}
+function rkPostHtml(p){if(p.kind==='rkt'){const c=rkCol(p.rp,p.rkn),pl=rkPl(p.rkn),ti=rkTi(p.rp),w=p.w|0,l=p.l|0;
+    return `<div class="rkpost" style="--rg:${c}"><div class="rkpb">${rkB(p.rp,p.rkn,70)}</div><div class="rkpi"><span class="muted sm">⚔️ 경쟁전 티어</span><b style="color:${c}">${pl?RK[ti]:'배치 전'}${pl?` <small>${p.rp|0}점</small>`:''}</b><span>${w}승 ${l}패${w+l?` · 승률 ${Math.round(w/(w+l)*100)}%`:''}${(p.st|0)>1?` · 🔥 ${p.st}연승`:''}</span></div></div>`}
+  const ex=duEx(p.ex),r=p.r,lab=r==='w'?'승리':r==='d'?'무승부':'패배',pa=Math.round(p.me/p.mg*100),pb=Math.round(p.op/p.og*100);
+  return `<div class="rkpost m ${r}"><div class="rkpr">${r==='w'?'🏆':r==='d'?'🤝':'💀'}<b>${lab}</b></div><div class="rkpi"><span class="muted sm">${p.rk?'🏅 랭크전':'🤝 친선전'} · ${ex.e} ${ex.n}</span><b>vs ${esc(p.on)}</b><span><b class="rkpa">${pa}%</b> : ${pb}%${p.rk&&p.rp!=null?` · <b class="${p.rp>=0?'rkup':'rkdn'}">${p.rp>=0?'+':''}${p.rp}점</b>`:''}</span></div>${p.rk&&p.rpp!=null?`<div class="rkpb sm">${rkB(p.rpp,p.pl==null?9:p.pl,40)}</div>`:''}</div>`}
 /* ---------- 공유 글쓰기 (한마디 + 부위별 티어) ---------- */
 function tierSnap(){const ld=levelData(),ov=overallTier(ld);return {s:ov.s,parts:LVP.map(p=>({p,i:ld[p].t.i,k:ld[p].k}))}}
 function tierPostHtml(p){const parts=(Array.isArray(p.parts)?p.parts:[]).filter(x=>LVP.includes(x.p)).slice(0,8),s=Math.max(0,Math.min(30,+p.s||0)),oi=stTier(s).i;
   return `<div class="tpost"><div class="tpov">${emblem(oi,46)}<div><div class="muted sm">종합</div><b style="color:${TIERS[oi].c}">${esc(stName(s))}</b></div></div><div class="tpgrid">${parts.map(x=>{const i=Math.max(0,Math.min(TIERS.length-1,+x.i||0));return `<div class="tpc">${emblem(i,30)}<span>${esc(pname(x.p))}</span><b style="color:${TIERS[i].c}">${TIERS[i].n}</b></div>`}).join('')}</div></div>`}
 function cmcHtml(m){
-  const K=m.kind,ph={sess:'오늘 운동 어땠나요? (예: 드디어 풀업 10개!)',routine:'이 루틴 소개 한마디 (예: 초보자 상체 루틴이에요)',tier:'티어표 자랑 한마디 (예: 등 골드 찍었다 🔥)',text:'자유롭게 한마디 남겨요 (최대 140자)'}[K];
-  let pv='',title={sess:'운동 기록 공유',routine:'루틴 공유',tier:'티어표 공유하기',text:'✏️ 글쓰기'}[K];
+  const K=m.kind,ph0={rkt:'경쟁전 티어 자랑 한마디 (예: 드디어 A 찍었다 ⚔️)',rkm:'이번 경쟁전 한마디 (예: 역전승 미쳤다 🔥)'},ph=ph0[K]||{sess:'오늘 운동 어땠나요? (예: 드디어 풀업 10개!)',routine:'이 루틴 소개 한마디 (예: 초보자 상체 루틴이에요)',tier:'티어표 자랑 한마디 (예: 등 골드 찍었다 🔥)',text:'자유롭게 한마디 남겨요 (최대 140자)'}[K];
+  let pv='',title=({rkt:'⚔️ 경쟁전 티어 공유',rkm:'⚔️ 경쟁전 결과 공유'})[K]||{sess:'운동 기록 공유',routine:'루틴 공유',tier:'티어표 공유하기',text:'✏️ 글쓰기'}[K];
   if(K==='sess'){const s=S.sessions.find(x=>x.id===m.ref);pv=s?`<div class="cmcpv"><b>${esc(s.title||'운동')}</b><span class="muted sm">${shortDate(s.date)} · ${s.items.length}종목</span></div>`:''}
   if(K==='routine'){const r=S.routines.find(x=>x.id===m.ref);pv=r?`<div class="cmcpv"><b>${esc(r.name||'루틴')}</b><span class="muted sm">${r.items.length}종목</span></div>`:''}
+  if(K==='rkt')pv=`<div class="cmcpv" style="display:block">${rkPostHtml(Object.assign({kind:'rkt'},rkShareSnap()))}</div>`;
+  if(K==='rkm'){const q=rkMatchSnap(m.ref);pv=q?`<div class="cmcpv" style="display:block">${rkPostHtml(Object.assign({kind:'rkm'},q))}</div>`:''}
   if(K==='tier')pv=`<div class="cmcpv" style="display:block">${tierPostHtml(tierSnap())}</div>`;
   return `<h3>${title}</h3>${pv}<textarea class="inp" id="cmtxt" maxlength="140" style="min-height:${K==='text'?120:80}px;font-size:16px;font-family:inherit;margin-top:10px" placeholder="${ph}" oninput="document.getElementById('cmcn').textContent=this.value.length">${esc(m.txt||'')}</textarea>
   <div class="row between" style="margin-top:6px"><span class="muted sm">${K==='text'?'':'한마디는 선택이에요 · '}앱을 쓰는 모든 사람에게 보여요</span><span class="muted sm"><span id="cmcn">${(m.txt||'').length}</span>/140</span></div>
@@ -3926,6 +3946,8 @@ async function cmcGo(){
   try{
     if(m.kind==='sess')await commPost(m.ref,txt);
     else if(m.kind==='routine')await shareRoutineGo(m.ref,txt);
+    else if(m.kind==='rkt'){await feedWrite(old=>[Object.assign({id:uid(),kind:'rkt',title:'',ts:Date.now()},rkShareSnap(),txt?{txt}:{}),...old.filter(p=>p.kind!=='rkt')]);closeModal();toast('경쟁전 티어를 공유했어요 ⚔️');sfx('success')}
+    else if(m.kind==='rkm'){const q=rkMatchSnap(m.ref);if(!q){toast('최근 5개 전적만 공유할 수 있어요',true);return}await feedWrite(old=>[Object.assign({id:uid(),kind:'rkm',title:'',ts:Date.now()},q,txt?{txt}:{}),...old.filter(p=>!(p.kind==='rkm'&&p.hid===q.hid))]);closeModal();toast('경쟁전 결과를 공유했어요 ⚔️');sfx('success')}
     else if(m.kind==='tier'){const t=tierSnap();await feedWrite(old=>[Object.assign({id:uid(),kind:'tier',title:`${cnick()}의 티어표`,s:t.s,parts:t.parts,ts:Date.now()},txt?{txt}:{}),...old.filter(p=>p.kind!=='tier')]);closeModal();toast('티어표를 공유했어요 🏅');sfx('success')}
     else{await feedWrite(old=>[{id:uid(),kind:'text',title:'',txt,ts:Date.now()},...old]);closeModal();toast('글을 올렸어요');sfx('success')}
     if(U.tab==='comm')renderView(false);
@@ -5073,6 +5095,33 @@ function aiSummary(){
   const lines=Object.entries(per).map(([n,v])=>`- ${n}${v.t==='time'?'(초)':'(회)'}: ${v.rows.slice(0,5).join(' / ')}`);
   return `[운동로그 기록 ${today()}]\n최근 운동 (최신순, 완료한 세트만):\n${lines.join('\n')||'(기록 없음)'}\n\n위 기록을 보고 강도가 낮거나 높은 운동을 골라 아래 JSON으로 알려줘. dir은 낮으면 "up", 높으면 "down", r은 새 횟수(또는 초).\n[{"ex":"종목이름","dir":"up","r":20,"why":"이유"}]\n운동 종류를 바꿀 땐 "swap":{"name":"새 종목","part":"부위","type":"wr","r":8} 를 추가.`;
 }
+/* 🎙️ 음성으로 버티기 시작: "시작!" 하면 바로 시작, "그만!" 하면 기록 */
+const HV={on:false,rec:null,ms:null,raf:0,mode:'',cool:0,wd:0};
+const hvSR=()=>window.SpeechRecognition||window.webkitSpeechRecognition;
+function hvArmed(){try{return localStorage.getItem('planlog.htmic')==='1'}catch(e){return false}}
+function hvSetArm(v){try{localStorage.setItem('planlog.htmic',v?'1':'0')}catch(e){}}
+function hvPaint(){const b=$('#htbtns');if(b)b.innerHTML=htBtns()}
+function hvGo(){if(Date.now()<HV.cool||HT.st!=='idle'||!$('#htc'))return;HV.cool=Date.now()+2500;
+  clearInterval(HT.iv);HT.st='run';HT.t0=Date.now();HT.acc=0;HT.lastBeep=-1;try{closeRest&&closeRest()}catch(e){}HT.iv=setInterval(htLoop,100);htWake(true);
+  try{tone(990,0,.25,'sine',.14);navigator.vibrate&&navigator.vibrate(80)}catch(e){}hvPaint();htLoop();toast('🎙️ 시작!')}
+function hvHalt(){if(Date.now()<HV.cool||HT.st!=='run')return;HV.cool=Date.now()+2500;const b=document.querySelector('[data-act="ht-stop"]');if(b)b.click()}
+function hvHear(t){t=String(t||'').replace(/\s/g,'').toLowerCase();if(/시작|스타트|start|시자/.test(t))hvGo();else if(/그만|멈춰|스톱|stop|끝/.test(t))hvHalt()}
+function hvLoud(){if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){HV.on=false;toast('이 기기에선 마이크를 쓸 수 없어요',true);hvPaint();return}
+  navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}}).then(ms=>{if(!HV.on){ms.getTracks().forEach(t=>t.stop());return}
+    HV.ms=ms;HV.mode='loud';const c=acCtx(),src=c.createMediaStreamSource(ms),an=c.createAnalyser();an.fftSize=1024;src.connect(an);const buf=new Float32Array(an.fftSize);let hot=0;
+    const loop=()=>{if(!HV.on)return;an.getFloatTimeDomainData(buf);let q=0;for(let i=0;i<buf.length;i++)q+=buf[i]*buf[i];const rms=Math.sqrt(q/buf.length);
+      if(rms>.12){hot++;if(hot>=6&&HT.st==='idle'){hot=0;hvGo()}}else hot=0;HV.raf=requestAnimationFrame(loop)};loop();hvPaint()})
+  .catch(()=>{HV.on=false;hvSetArm(0);toast('마이크 권한이 없어서 음성 시작을 쓸 수 없어요',true);hvPaint()})}
+function hvStart(){if(HV.on)return;HV.on=true;const SR=hvSR();
+  if(SR){const R=new SR();R.lang='ko-KR';R.continuous=true;R.interimResults=true;R.maxAlternatives=3;
+    R.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)for(let k=0;k<e.results[i].length;k++)hvHear(e.results[i][k].transcript)};
+    R.onerror=e=>{if(HV.rec!==R)return;if(e.error==='not-allowed'||e.error==='service-not-allowed'){HV.rec=null;if(e.error==='service-not-allowed'&&HV.on){hvLoud();return}HV.on=false;hvSetArm(0);toast('마이크 권한이 없어서 음성 시작을 쓸 수 없어요',true);hvPaint()}};
+    R.onend=()=>{if(HV.on&&HV.rec===R)setTimeout(()=>{if(HV.on&&HV.rec===R)try{R.start()}catch(e){}},250)};
+    HV.rec=R;HV.mode='sr';try{R.start()}catch(e){HV.rec=null;hvLoud()}}else hvLoud();
+  clearInterval(HV.wd);HV.wd=setInterval(()=>{if(!$('#htc'))hvStop()},1500);hvPaint()}
+function hvStop(){HV.on=false;clearInterval(HV.wd);const R=HV.rec;HV.rec=null;if(R)try{R.abort()}catch(e){}if(HV.ms){HV.ms.getTracks().forEach(t=>t.stop());HV.ms=null}cancelAnimationFrame(HV.raf);HV.mode=''}
+function hvToggle(){if(HV.on){hvStop();hvSetArm(0);toast('음성 시작을 껐어요');hvPaint();return}hvSetArm(1);hvStart();toast(hvSR()?'🎙️ "시작!"이라고 말하면 바로 시작돼요':'🎙️ 크게 "시작!" 하면 소리를 듣고 시작돼요')}
+function hvAuto(){setTimeout(()=>{if(hvArmed()&&!HV.on&&$('#htc'))hvStart()},400)}
 /* ---------- 버티기 타이머 (플랭크·핸드스탠드 같은 시간 운동) ---------- */
 const HT={st:'idle',key:'',tgt:0,t0:0,acc:0,pre:0,iv:0,lock:null,lastBeep:-1};
 const htKey=(s,i,j)=>s.id+':'+i+':'+j;
@@ -5085,12 +5134,13 @@ function htCard(s,it,j,up){
   const tgt=num(st.r)>0?num(st.r):prevR?num(prevR.r):30;
   if(HT.st==='idle'){HT.key=k;HT.tgt=tgt}
   const R=54,C=2*Math.PI*R;
+  hvAuto();
   return `<div class="htc" id="htc"><div class="htring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="${R}" class="htbg"/><circle cx="60" cy="60" r="${R}" class="htfg" id="htfg" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="0"/></svg>
    <div class="htin"><div class="htt" id="httime">${HT.up?fmtS(htEl()):fmtS(HT.tgt)}</div><div class="muted sm" id="htsub">${HT.up?'🏃 러닝 스톱워치':`${j+1}세트 · 목표 ${HT.tgt}초`}</div></div></div>
-   <div class="row" style="gap:10px;justify-content:center;margin-top:12px" id="htbtns">${htBtns()}</div></div>`;
+   <div class="row" style="gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap" id="htbtns">${htBtns()}</div></div>`;
 }
 function htBtns(){
-  if(HT.st==='idle')return `<button class="btn htgo" data-act="ht-start">▶ ${HT.up?'러닝 시작':'버티기 시작'}</button>`;
+  if(HT.st==='idle')return `<button class="btn htgo" data-act="ht-start">▶ ${HT.up?'러닝 시작':'버티기 시작'}</button><button class="btn htmic${HV.on?' on':''}" data-act="ht-mic" aria-label="음성으로 시작">🎙️</button>${HV.on?`<div class="htmh"><i></i>${HV.mode==='loud'?'크게 "시작!" 하면 바로 시작돼요':'"시작!"이라고 말하면 바로 시작돼요 · "그만!" 하면 기록'}</div>`:''}`;
   if(HT.st==='pre')return `<button class="btn" data-act="ht-cancel">취소</button>`;
   return `<button class="btn" style="min-width:96px" data-act="ht-pause">${HT.st==='run'?'⏸ 일시정지':'▶ 계속'}</button><button class="btn htstop" data-act="ht-stop">■ ${HT.up?'종료하고 기록':'여기까지 기록'}</button>`;
 }
@@ -5116,7 +5166,7 @@ function htLoop(){
 }
 async function htWake(on){try{if(on&&navigator.wakeLock&&!HT.lock)HT.lock=await navigator.wakeLock.request('screen');else if(!on&&HT.lock){await HT.lock.release();HT.lock=null}}catch(e){}}
 function htStart(){clearInterval(HT.iv);HT.st='pre';HT.pre=Date.now()+3000;HT.lastBeep=-1;closeRest&&closeRest();HT.iv=setInterval(htLoop,100);htWake(true);const b=$('#htbtns');if(b)b.innerHTML=htBtns();htLoop()}
-function htReset(){clearInterval(HT.iv);HT.st='idle';HT.acc=0;HT.key='';htWake(false)}
+function htReset(){clearInterval(HT.iv);try{if(HV.on&&!$('#htc'))hvStop()}catch(e){}HT.st='idle';HT.acc=0;HT.key='';htWake(false)}
 /* 버티기 완료: 크게 울리는 알람 (벨 3번 + 마무리 화음) */
 function htAlarm(){SFX_N++;try{const c=ac();if(!c)return;
   /* 일반 효과음보다 크게: 음량 제한(컴프레서)을 거치지 않고 바로 스피커로 */
@@ -5259,6 +5309,7 @@ document.addEventListener('click',e=>{
     case 'wk-undo':{const it=wsess().items[W.idx],j=+d.j;it.sets[j].done=false;save();snd='off';FRESH=`[data-key="s-${W.sid}-${W.idx}-${j}"]`;renderWk();break}
     case 'wk-done':if(HT.st==='run'||HT.st==='pause'){htFinish(htEl(),!HT.up&&htEl()>=HT.tgt)}else{htReset();wkComplete()}snd=null;break;
     case 'ht-start':htStart();snd=null;break;
+    case 'ht-mic':hvToggle();snd=null;break;
     case 'ht-cancel':htReset();renderWk(false);break;
     case 'ht-pause':if(HT.st==='run'){HT.acc=htEl();HT.st='pause'}else if(HT.st==='pause'){HT.t0=Date.now();HT.st='run'}{const b=$('#htbtns');if(b)b.innerHTML=htBtns()}htPaint();break;
     case 'ht-stop':{const e=htEl();if(e<1){htReset();renderWk(false);break}htFinish(e,!HT.up&&e>=HT.tgt);snd=null;break}
@@ -5438,6 +5489,7 @@ document.addEventListener('click',e=>{
     case 'du-cancel':duWrite({out:null}).then(()=>{toast('도전장을 취소했어요');renderView(false)});break;
     case 'du-close':RKF=null;duOvClose();break;
     case 'rk-find':rkFind();break;
+    case 'rk-sh':if(needJoin())break;if(d.v==='tier')openModal({type:'cmc',kind:'rkt'});else{if(!rkMatchSnap(d.v)){toast('최근 5개 전적만 공유할 수 있어요',true);break}openModal({type:'cmc',kind:'rkm',ref:d.v})}break;
     case 'rkb':if(U.rkb!==d.v){U.rkb=d.v;sfx('tap');renderView(false)}break;
     case 'rk-tog':try{sfx('whoosh')}catch(e){}openModal({type:'rkm'});break;
     case 'rk-go':if(U.tab!=='comm')U.prevTab=U.tab;U.tab='comm';U.cs='duel';U.routineId=null;closeModal();render(true);window.scrollTo(0,0);break;
