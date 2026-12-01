@@ -2174,7 +2174,7 @@ document.addEventListener('click',e=>{
 window.addEventListener('resize',()=>{if(TU)tutFrame(true)});
 }catch(e){}
 /* ---------- 업데이트 안내 (사이트 버전) ---------- */
-const APP_VER='2026.12.01d';
+const APP_VER='2026.12.01e';
 const APP_NEWS=['🛒 상점 오픈! 운동하면 🪙 근육 코인이 모여요 · 화면 오른쪽 위 🛒에서 닉네임 색·칭호·프로필 배경을 사보세요','🪙 코인 받는 방법이 늘었어요: 기술 마스터 +10 · 배지 +15 · 팀 챌린지 MVP +30 · 게시물 올리기·하트 누르기 +5 (하루 3번)','📈 하루에 모을 수 있는 코인이 200개로 늘었어요','🍙 개발자 후원은 상점 안 "개발자 후원" 탭으로 옮겼어요 · +1,000 / +5,000 / +10,000원 버튼으로 원하는 금액을 골라요'];
 /* 새 버전 자동 확인: 서버의 최신 파일과 버전 번호를 비교해요 (사이트 버전) */
 let VC_BUSY=0,VC_LAST=0,VC_SEEN='';
@@ -2472,7 +2472,6 @@ const SHOP=[
  {id:'bg_aurora',c:'bg',n:'오로라',p:400,g:'linear-gradient(160deg,#061a2b,#0f5c5c 45%,#5ac8fa 75%,#bf9dff)'},
  {id:'bg_space',c:'bg',n:'우주 ✨',gem:40,g:'radial-gradient(circle at 30% 20%,#5e5ce6 0,transparent 40%),radial-gradient(circle at 75% 70%,#bf5af2 0,transparent 45%),#07071a'}];
 const SHOP_BY=Object.fromEntries(SHOP.map(x=>[x.id,x]));
-SHOP.filter(x=>x.c==='tt').forEach(x=>{if(!TT_BY[x.id]){const e=[x.id,x.n,'상점에서 구매',x.col,c=>owns(x.id)];TT.push(e);TT_BY[x.id]=e}});
 const SHOP_CAT=[['deal','🔥 오늘의 특가'],['nc','🎨 닉네임 색'],['tt','🏷️ 칭호'],['bg','🖼️ 프로필 배경'],['coin','🪙 코인 충전'],['gem','💎 보석'],['don','🍙 개발자 후원']];
 const owns=id=>(S.inv||[]).includes(id);
 function coinAdd(key,n,why){S.coinK=S.coinK||{};if(S.coinK[key])return;const d=today();if(!S.coinDay||S.coinDay.d!==d)S.coinDay={d,n:0};
@@ -3904,6 +3903,7 @@ function spV(u){try{const fr=u===store.uid?S.frame:((C.lb.find(y=>y.id===u)||{})
 const spSty=u=>{const v=spV(u);return `--sa:${v[1]};--sb:${v[2]}`};
 const spIc=u=>`<i class="spic">${spV(u)[3]}</i>`;
 const TT_BY=Object.fromEntries(TT.map(t=>[t[0],t]));
+SHOP.filter(x=>x.c==='tt').forEach(x=>{if(!TT_BY[x.id]){const e=[x.id,x.n,'상점에서 구매',x.col,c=>owns(x.id)];TT.push(e);TT_BY[x.id]=e}});
 function duStats(){const h=S.duHist||[];let ws=0,ls=0,cw=0,cl=0,rev=false,d=0;
   [...h].reverse().forEach((x,i,arr)=>{if(x.r==='w'){cw++;cl=0;if(arr.slice(0,i).some(y=>y.opp===x.opp&&y.r==='l'))rev=true}else if(x.r==='l'){cl++;cw=0}else{d++;cw=0;cl=0}ws=Math.max(ws,cw);ls=Math.max(ls,cl)});
   return {duWS:ws,duLS:ls,duN:h.length,duD:d,duRev:rev}}
