@@ -58,6 +58,8 @@ nav button.on{color:var(--acc)}
 nav button:active{opacity:.6}
 .ov{position:fixed;inset:0;background:rgba(0,0,0,.34);display:flex;align-items:flex-end;justify-content:center;z-index:20;animation:fade .2s}
 .sheet{background:var(--glass-s);-webkit-backdrop-filter:blur(34px) saturate(190%);backdrop-filter:blur(34px) saturate(190%);border:1px solid var(--gb);border-bottom:0;width:100%;max-width:640px;max-height:84vh;overflow:auto;border-radius:26px 26px 0 0;padding:8px 18px calc(20px + var(--lift) + env(safe-area-inset-bottom));animation:up .4s cubic-bezier(.2,.9,.25,1)}
+.ov.ctr{align-items:center;background:rgba(0,0,0,.72)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:1800}.ov.ctr .sheet.nvs{width:min(340px,88vw);border-radius:26px;border-bottom:1px solid var(--gb);padding:24px 20px 20px;max-height:none;animation:nvin .45s cubic-bezier(.22,1.3,.36,1) both}
+@keyframes nvin{0%{opacity:0;transform:translateY(16px) scale(.92)}100%{opacity:1;transform:none}}
 .grab{width:38px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 12px}
 .sheet h3{margin:0 0 12px;font-size:20px;letter-spacing:-.3px;text-align:center}
 @keyframes up{from{transform:translateY(100%)}}@keyframes fade{from{opacity:0}}@keyframes fadeout{to{opacity:0}}@keyframes down{to{transform:translateY(100%)}}
@@ -1037,6 +1039,23 @@ nav [data-v="comm"]{position:relative}.navdm{position:absolute;top:4px;left:calc
 .exbn.on{background:linear-gradient(110deg,rgba(255,143,177,.16),rgba(255,214,10,.1));border-color:rgba(255,143,177,.4)}
 .exbi{font-size:24px;animation:exwig 2.4s ease-in-out infinite}.exbn b{display:block;font-size:14.5px}.exbn em{font-style:normal;color:#ffd60a;font-weight:900;margin-left:2px}.exbn span{font-size:12px;opacity:.75}
 .card.exc{padding:4px 14px 14px}.card.exc .exbn{margin-top:10px}
+#posev{position:fixed;inset:0;z-index:1720;display:flex;flex-direction:column;background:#000;animation:shcfbg .25s ease-out both}#posev.out{animation:shcfbgo .25s ease-in both}
+.pohd{display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 10px) 10px 8px}
+.poic{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#fff;font-size:17px;cursor:pointer}
+.pochips{flex:1;display:flex;gap:5px;overflow-x:auto;scrollbar-width:none}.pochips::-webkit-scrollbar{display:none}
+.pochips button{flex:none;padding:7px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap}.pochips button.on{background:#30d158;border-color:#30d158;color:#04210d}
+.postage{position:relative;flex:1;min-height:0;margin:0 10px;border-radius:22px;overflow:hidden;background:#0c0c0e}
+.postage video,.postage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.postage .mir{transform:scaleX(-1)}
+.pomsg{position:absolute;left:50%;top:12px;transform:translateX(-50%);max-width:90%;padding:9px 14px;border-radius:999px;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:14px;font-weight:700;text-align:center;transition:background .25s,color .25s;z-index:2}
+.pomsg.ok{background:rgba(48,209,88,.85);color:#03210c}.pomsg.bad{background:rgba(255,159,10,.92);color:#2a1700;animation:pomsh .35s}
+@keyframes pomsh{0%,100%{transform:translateX(-50%)}25%{transform:translateX(calc(-50% - 6px))}75%{transform:translateX(calc(-50% + 6px))}}
+.poload{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;font-size:14px;line-height:1.5;background:rgba(0,0,0,.55);z-index:3}.poload i{width:36px;height:36px;border-radius:50%;border:3px solid rgba(255,255,255,.2);border-top-color:#30d158;animation:spin .9s linear infinite}.poload.err{font-size:15px}
+.pobot{padding:12px 16px calc(env(safe-area-inset-bottom) + 14px);text-align:center}
+.pocnt{display:flex;align-items:baseline;justify-content:center;gap:6px}.pocnt b{font-size:58px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}.pocnt b.bump{animation:pobump .35s cubic-bezier(.3,1.8,.5,1)}.pocnt span{font-size:18px;opacity:.6}
+@keyframes pobump{0%{transform:scale(1.35);color:#30d158}100%{transform:none}}
+.posub{font-size:13px;opacity:.75;margin-top:2px}.potip{margin-top:8px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.06);font-size:12px;line-height:1.5}
+.pobt{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;margin-top:10px}.pobt .btn{min-height:50px;width:100%}
+.btn.pobtn{border-color:rgba(48,209,88,.45);color:#30d158}
 #exmv{position:fixed;inset:0;z-index:1660;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:shcfbg .3s ease-out both}
 #exmv.out{animation:shcfbgo .28s ease-in both}#exmv.out .exmb{animation:shcfout .26s ease-in both}
 .exmb{position:relative;width:min(330px,88vw);padding:24px 18px 16px;border-radius:26px;text-align:center;background:linear-gradient(170deg,rgba(40,36,22,.98),rgba(20,20,26,.98));border:1px solid rgba(255,214,10,.4);box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 40px rgba(255,214,10,.12);overflow:hidden;animation:shcfin .5s cubic-bezier(.22,1.25,.36,1) both}
@@ -2247,8 +2266,8 @@ document.addEventListener('click',e=>{
 window.addEventListener('resize',()=>{if(TU)tutFrame(true)});
 }catch(e){}
 /* ---------- 업데이트 안내 (사이트 버전) ---------- */
-const APP_VER='2026.12.04a';
-const APP_NEWS=['📝 계양고 시험(12/7~12/10) 응원! 시험 3일 전부터 하루 한 번 응원 창이 떠요 · 캘린더에 D-day가 보여요','🪟 들어가자마자 뜨는 창들(콕 찌르기·경쟁전·후원 선물 등)이 겹치지 않고 하나씩 순서대로 떠요'];
+const APP_VER='2026.12.04c';
+const APP_NEWS=['📷 자세 체크! 운동 중 화면에서 카메라를 켜면 푸쉬업·풀업·스쿼트·플랭크 자세를 봐 주고 정자세만 세어 줘요','📝 계양고 시험(12/7~12/10) 응원! 시험 3일 전부터 하루 한 번 응원 창이 떠요 · 캘린더에 D-day가 보여요','🪟 들어가자마자 뜨는 창들(콕 찌르기·경쟁전·후원 선물 등)이 겹치지 않고 하나씩 순서대로 떠요'];
 /* 새 버전 자동 확인: 서버의 최신 파일과 버전 번호를 비교해요 (사이트 버전) */
 let VC_BUSY=0,VC_LAST=0,VC_SEEN='';
 async function verRemote(force){
@@ -2257,7 +2276,7 @@ async function verRemote(force){
     if(m&&m[1]!==APP_VER&&m[1]!==VC_SEEN){VC_SEEN=m[1];if(!(U.modal&&U.modal.type==='newver')&&!(window.WK&&WK.open))openModal({type:'newver',v:m[1]})}}
   catch(e){}finally{VC_BUSY=0}
 }
-function newverHtml(m){return `<div class="c" style="font-size:44px">✨</div><h3 class="c" style="margin-top:4px">새 버전이 나왔어요</h3><div class="muted c" style="margin:8px 0 18px;line-height:1.6">지금 보고 있는 화면은 예전 버전이에요.<br>버튼을 누르면 바로 최신 버전으로 바뀌어요. 기록은 그대로예요.</div><div class="row" style="gap:10px"><button class="btn" style="flex:1;min-height:50px" data-act="modal-close">나중에</button><button class="btn pri" style="flex:1.4;min-height:50px" data-act="ver-go" data-v="${esc(m.v||'')}">지금 업데이트</button></div>`}
+function newverHtml(m){return `<div class="c" style="font-size:44px">✨</div><h3 class="c" style="margin-top:4px">새 버전이 나왔어요</h3><div class="muted c" style="margin:8px 0 18px;line-height:1.6">지금 보고 있는 화면은 예전 버전이에요.<br>버튼을 누르면 바로 최신 버전으로 바뀌어요. 기록은 그대로예요.</div><button class="btn pri" style="width:100%;min-height:54px;font-size:17px" data-act="ver-go" data-v="${esc(m.v||'')}">✨ 지금 업데이트</button><div class="muted sm c" style="margin-top:10px">업데이트해야 계속 쓸 수 있어요</div>`}
 try{
   if(/[?&](v|vc)=/.test(location.search)&&history.replaceState)history.replaceState(null,'',location.pathname+location.hash);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(()=>verRemote(),800)});
@@ -3400,6 +3419,7 @@ function modalHtml(){
   }else if(m.type==='import'){
     body=`<h3>백업 가져오기</h3><div class="muted sm" style="margin-bottom:8px">내보낸 내용을 붙여넣으면 현재 데이터가 교체돼요.</div><textarea class="inp" id="impta" placeholder="여기에 붙여넣기"></textarea><div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" data-act="modal-close">취소</button><button class="btn pri" data-act="import-run">불러오기</button></div>`;
   }
+  if(m.type==='newver')return `<div class="ov ctr lock"><div class="sheet nvs">${body}</div></div>`;
   return `<div class="ov" data-act="ov"><div class="sheet"><div class="grab"></div>${body}</div></div>`;
 }
 
@@ -4002,7 +4022,7 @@ function spBoxCheck(){if(!store.uid||TU)return;const n=spLeft();if(n>0&&n>SPB_SH
 /* 🪟 자동으로 뜨는 창 줄 세우기: 한 번에 하나씩, 순서대로 (겹쳐 뜨지 않게)
    순서: 📝 시험 응원 → 업데이트 안내 → 🎁 후원 선물 → ⚔️ 경쟁전 → 👉 콕 찌르기 → 🤝 팀 챌린지 */
 const PQ={q:[],idle:0};
-function popBusy(){return !!(U.modal||$('#pkov')||$('#duov')||$('#spbx')||$('#wciv')||$('#exmv')||$('#eterfx')||$('#shcf')||$('#dnty')||$('#tut')||$('#bdgv')||$('#coinhow')||(WK&&WK.open))}
+function popBusy(){return !!(U.modal||$('#pkov')||$('#duov')||$('#spbx')||$('#wciv')||$('#exmv')||$('#eterfx')||$('#shcf')||$('#dnty')||$('#tut')||$('#bdgv')||$('#coinhow')||$('#posev')||(WK&&WK.open))}
 function popQ(key,fn,pri){PQ.q=PQ.q.filter(x=>x.k!==key);PQ.q.push({k:key,fn,p:pri==null?50:pri,t:Date.now()});popPump()}
 function popPump(){if(popBusy()){PQ.idle=0;return}if(!PQ.q.length)return;if(!PQ.idle){PQ.idle=Date.now();return}if(Date.now()-PQ.idle<550)return;
   PQ.q.sort((a,b)=>a.p-b.p||a.t-b.t);const x=PQ.q.shift();PQ.idle=0;try{x.fn()}catch(e){}}
@@ -4585,8 +4605,8 @@ function renderNav(){
 }
 const renderModal=()=>{$('#modal').innerHTML=modalHtml()};
 function render(anim){renderView(anim);renderNav()}
-function openModal(m){U.modal=m;renderModal()}
-function closeModal(){const ov=$('#modal .ov');U.modal=null;if(ov){ov.classList.add('out');setTimeout(()=>{if(!U.modal)$('#modal').innerHTML=''},240)}}
+function openModal(m){if(U.modal&&U.modal.type==='newver'&&m.type!=='newver')return;U.modal=m;renderModal()}
+function closeModal(){if(U.modal&&U.modal.type==='newver')return;const ov=$('#modal .ov');U.modal=null;if(ov){ov.classList.add('out');setTimeout(()=>{if(!U.modal)$('#modal').innerHTML=''},240)}}
 function leave(el,cb){if(!el){cb();return}el.style.height=el.offsetHeight+'px';el.style.boxSizing='border-box';void el.offsetHeight;el.classList.add('leaving');setTimeout(cb,270)}
 let toastT;
 function toast(msg,err){let t=$('.toast');if(t)t.remove();t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.add('out');setTimeout(()=>t.remove(),240)},1800);if(err)sfx('err')}
@@ -5798,6 +5818,76 @@ function htFinish(sec,full){
   if(full)toast(`${st.r}초 버티기 성공! 💪`);
   wkComplete();
 }
+/* 📷 자세 체크 (MediaPipe Pose Landmarker · 영상은 폰 밖으로 나가지 않아요) · 푸쉬업 · 풀업 · 스쿼트 · 플랭크 */
+const PO={on:false,lm:null,vid:null,cv:null,raf:0,stream:null,kind:'push',face:'user',st:null,last:0,said:{},ctx:null,good:null,msg:'',tPrev:0};
+const PO_KIND={push:['💪','푸쉬업','회'],pull:['🧗','풀업','회'],squat:['🦵','스쿼트','회'],plank:['🧱','플랭크','초']};
+const PO_TIP={push:'폰을 바닥에 세워 <b>옆모습</b>이 머리부터 발끝까지 다 보이게 해 주세요',pull:'폰을 <b>앞이나 옆</b>에 두고 바와 몸 전체가 보이게 해 주세요',squat:'폰을 허리 높이에 두고 <b>옆모습</b>이 다 보이게 해 주세요',plank:'폰을 바닥에 세워 <b>옆모습</b>이 머리부터 발끝까지 다 보이게 해 주세요'};
+const PO_VER='0.10.14';
+function poseKind(n){n=String(n||'');if(/플랭크/.test(n))return /사이드/.test(n)?'':'plank';if(/풀업|친업|턱걸이/.test(n))return /스캐풀라|네거티브/.test(n)?'':'pull';if(/스쿼트/.test(n))return /점프|피스톨|쉬림프|불가리안|벽|의자/.test(n)?'':'squat';if(/푸쉬업|푸시업/.test(n))return /핸드스탠드|파이크|거꾸로|벽|스캐풀라|견갑|원암/.test(n)?'':'push';return ''}
+async function poLoad(){if(PO.lm)return PO.lm;const m=await import(`https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${PO_VER}/vision_bundle.mjs`);const fs=await m.FilesetResolver.forVisionTasks(`https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${PO_VER}/wasm`);
+  const mk=d=>m.PoseLandmarker.createFromOptions(fs,{baseOptions:{modelAssetPath:'https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task',delegate:d},runningMode:'VIDEO',numPoses:1});
+  try{PO.lm=await mk('GPU')}catch(e){PO.lm=await mk('CPU')}return PO.lm}
+function poReset(){PO.st={ph:'up',cnt:0,bad:0,fl:{},part:180,secs:0,e:null,top:false,desc:false,lastAnn:0};poUI()}
+function poUI(){const k=PO_KIND[PO.kind],c=$('#pocnt'),u=$('#pounit'),b=$('#posub');if(!c)return;const v=PO.kind==='plank'?Math.floor(PO.st.secs):PO.st.cnt;if(c.textContent!==String(v)){c.textContent=v;c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump')}u.textContent=k[2];
+  b.innerHTML=PO.kind==='plank'?'바른 자세일 때만 시간이 흘러요':`정자세 <b>${PO.st.cnt}</b>${PO.st.bad?` · 아쉬운 동작 <b style="color:#ff9f0a">${PO.st.bad}</b>`:''}`;const sv=$('#posave');if(sv)sv.textContent=`이 세트에 ${v}${k[2]} 넣기`}
+function poMsg(t,g){PO.good=g;if(PO.msg===t)return;PO.msg=t;const m=$('#pomsg');if(m){m.textContent=t;m.className='pomsg '+(g===true?'ok':g===false?'bad':'')}}
+function poSay(t,force){if(!S.sound&&S.sound!==undefined)return;const now=Date.now();if(!force&&PO.said[t]&&now-PO.said[t]<3500)return;PO.said[t]=now;try{const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';u.rate=1.15;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+async function poOpen(kind,ctx){if(PO.on)return;PO.kind=PO_KIND[kind]?kind:'push';PO.ctx=ctx||null;PO.on=true;PO.msg='';
+  const o=document.createElement('div');o.id='posev';
+  o.innerHTML=`<div class="pohd"><button class="poic" data-act="po-x" aria-label="닫기">✕</button><div class="pochips">${Object.keys(PO_KIND).map(k=>`<button class="${k===PO.kind?'on':''}" data-act="po-k" data-v="${k}">${PO_KIND[k][0]} ${PO_KIND[k][1]}</button>`).join('')}</div><button class="poic" data-act="po-flip" aria-label="카메라 전환">🔄</button></div>
+  <div class="postage"><video playsinline muted autoplay></video><canvas></canvas><div class="pomsg" id="pomsg">카메라 준비 중…</div><div class="poload" id="poload"><i></i><span>자세 인식 준비 중…<br><small>처음엔 몇 초 걸려요</small></span></div></div>
+  <div class="pobot"><div class="pocnt"><b id="pocnt">0</b><span id="pounit">회</span></div><div class="posub" id="posub"></div>
+  <div class="potip" id="potip">📱 ${PO_TIP[PO.kind]}</div>
+  <div class="pobt"><button class="btn" data-act="po-reset">↺ 다시 세기</button>${PO.ctx?`<button class="btn pri" id="posave" data-act="po-save">이 세트에 넣기</button>`:`<button class="btn pri" data-act="po-x">끝내기</button>`}</div>
+  <div class="muted sm c" style="margin-top:6px;font-size:11px">🔒 영상은 저장되지 않고 폰 밖으로 나가지 않아요</div></div>`;
+  document.body.appendChild(o);PO.vid=o.querySelector('video');PO.cv=o.querySelector('canvas');poReset();
+  try{await poCam()}catch(e){poFail(e&&e.name==='NotAllowedError'?'카메라 권한이 막혀 있어요<br><small>브라우저 설정에서 카메라를 허용해 주세요</small>':'카메라를 켤 수 없어요<br><small>다른 앱이 카메라를 쓰고 있지 않은지 확인해 주세요</small>');return}
+  try{await poLoad()}catch(e){poFail('자세 인식을 불러오지 못했어요<br><small>인터넷 연결을 확인하고 다시 열어 주세요</small>');return}
+  const l=$('#poload');if(l)l.remove();if(!PO.on)return;poMsg('몸 전체가 화면에 들어오게 서 주세요',null);PO.tPrev=performance.now();poLoop()}
+function poFail(h){const l=$('#poload');if(l){l.innerHTML=`<span>⚠️<br>${h}</span>`;l.classList.add('err')}}
+async function poCam(){if(PO.stream)PO.stream.getTracks().forEach(t=>t.stop());const s=await navigator.mediaDevices.getUserMedia({video:{facingMode:PO.face,width:{ideal:640},height:{ideal:480}},audio:false});PO.stream=s;const v=PO.vid;v.srcObject=s;
+  v.classList.toggle('mir',PO.face==='user');PO.cv.classList.toggle('mir',PO.face==='user');await new Promise(r=>{if(v.readyState>=1)r();else v.onloadedmetadata=r});try{await v.play()}catch(e){}PO.cv.width=v.videoWidth||640;PO.cv.height=v.videoHeight||480}
+function poClose(){PO.on=false;cancelAnimationFrame(PO.raf);try{PO.stream&&PO.stream.getTracks().forEach(t=>t.stop())}catch(e){}PO.stream=null;try{speechSynthesis.cancel()}catch(e){}const o=$('#posev');if(o){o.classList.add('out');setTimeout(()=>o.remove(),280)}}
+function poLoop(){if(!PO.on)return;PO.raf=requestAnimationFrame(poLoop);const v=PO.vid;if(!PO.lm||!v||v.readyState<2)return;const t=performance.now();if(t-PO.last<40)return;const dt=Math.min(.25,(t-(PO.last||t))/1000);PO.last=t;
+  let r;try{r=PO.lm.detectForVideo(v,t)}catch(e){return}const L=r&&r.landmarks&&r.landmarks[0];
+  if(!L){poMsg('사람이 안 보여요 · 몸 전체가 화면에 들어오게 해 주세요',null);poDraw(null);return}
+  try{poEval(L,dt)}catch(e){}poDraw(L)}
+const PO_LINES=[[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[24,26],[26,28]];
+function poDraw(L){const c=PO.cv,x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);if(!L)return;const W2=c.width,H2=c.height,col=PO.good===true?'#30d158':PO.good===false?'#ff9f0a':'rgba(255,255,255,.85)';
+  x.lineWidth=Math.max(3,W2/120);x.lineCap='round';x.strokeStyle=col;x.shadowColor=col;x.shadowBlur=10;
+  PO_LINES.forEach(([a,b])=>{const p=L[a],q=L[b];if(!p||!q||(p.visibility||1)<.4||(q.visibility||1)<.4)return;x.beginPath();x.moveTo(p.x*W2,p.y*H2);x.lineTo(q.x*W2,q.y*H2);x.stroke()});
+  x.shadowBlur=0;x.fillStyle='#fff';[0,11,12,13,14,15,16,23,24,25,26,27,28].forEach(i=>{const p=L[i];if(!p||(p.visibility||1)<.4)return;x.beginPath();x.arc(p.x*W2,p.y*H2,Math.max(3.5,W2/110),0,7);x.fill()})}
+function poAng(a,b,c){const v1=[a.x-b.x,a.y-b.y],v2=[c.x-b.x,c.y-b.y],d=Math.hypot(...v1)*Math.hypot(...v2);if(!d)return 180;return Math.acos(Math.max(-1,Math.min(1,(v1[0]*v2[0]+v1[1]*v2[1])/d)))*180/Math.PI}
+function poSide(L){const l=[11,13,15,23,25,27].reduce((a,i)=>a+(L[i].visibility||0),0),r=[12,14,16,24,26,28].reduce((a,i)=>a+(L[i].visibility||0),0);const s=l>=r?[11,13,15,23,25,27]:[12,14,16,24,26,28];return {sh:L[s[0]],el:L[s[1]],wr:L[s[2]],hip:L[s[3]],kn:L[s[4]],an:L[s[5]]}}
+const poVis=(...ps)=>ps.every(p=>p&&(p.visibility==null||p.visibility>.5));
+const poEma=(k,v,a)=>{const st=PO.st;st[k]=st[k]==null?v:st[k]+(v-st[k])*(a||.45);return st[k]};
+function poLine(P){const body=poAng(P.sh,P.hip,P.an);let dev='';if(body<160){const t=(P.hip.x-P.sh.x)/((P.an.x-P.sh.x)||1e-6),ly=P.sh.y+(P.an.y-P.sh.y)*Math.max(0,Math.min(1,t));dev=P.hip.y>ly?'sag':'pike'}return {body,dev}}
+function poHoriz(P){const dx=Math.abs(P.an.x-P.sh.x),dy=Math.abs(P.an.y-P.sh.y);return Math.atan2(dy,dx)*180/Math.PI<42}
+const PO_FL={sag:'엉덩이가 처졌어요 · 배에 힘 주세요',pike:'엉덩이가 너무 높아요 · 몸을 일직선으로',shallow:'조금 더 깊게 내려가요',lean:'상체를 더 세워요',ext:'팔을 끝까지 펴고 시작해요',chin:'턱이 바 위로 올라가게 당겨요',sdeep:'조금 더 깊이 앉아요'};
+function poRep(ok,why){const st=PO.st;if(ok){st.cnt++;poUI();try{sfx('on')}catch(e){}poSay(String(st.cnt),true);try{navigator.vibrate&&navigator.vibrate(25)}catch(e){}}else{st.bad++;poUI();poMsg('✋ '+PO_FL[why],false);poSay(PO_FL[why].split(' · ')[0])}}
+function poEval(L,dt){const P=poSide(L),st=PO.st,k=PO.kind;
+  if(k==='push'||k==='plank'){if(!poVis(P.sh,P.hip,P.an)||(k==='push'&&!poVis(P.el,P.wr))){poMsg('옆모습이 머리부터 발끝까지 보이게 해 주세요',null);return}
+    if(!poHoriz(P)){poMsg(k==='push'?'푸쉬업 자세를 잡아 주세요':'플랭크 자세를 잡아 주세요',null);return}
+    const ln=poLine(P);
+    if(k==='plank'){if(ln.dev){poMsg('✋ '+PO_FL[ln.dev],false);poSay(PO_FL[ln.dev].split(' · ')[0])}else{st.secs+=dt;poMsg('👍 좋아요! 몸이 일직선이에요',true);const s=Math.floor(st.secs);if(s>0&&s%10===0&&s!==st.lastAnn){st.lastAnn=s;poSay(s+'초',true)}}poUI();return}
+    const e=poEma('e',poAng(P.sh,P.el,P.wr));if(ln.dev)st.fl[ln.dev]=1;
+    if(st.ph==='up'){if(e<100){st.ph='down'}else if(e<140){st.part=Math.min(st.part,e)}else if(e>155&&st.part<140){st.part=180;st.fl={};poRep(false,'shallow');return}else if(e>155){st.fl={};st.part=180}
+      if(!ln.dev&&PO.msg.indexOf('✋')!==0)poMsg(e>150?'👍 좋아요 · 내려가요':'더 내려가요',true);else if(ln.dev)poMsg('✋ '+PO_FL[ln.dev],false)}
+    else{if(e>150){st.ph='up';st.part=180;const f=Object.keys(st.fl);st.fl={};poRep(!f.length,f[0]);if(!f.length)poMsg('👍 좋아요!',true)}else poMsg(ln.dev?'✋ '+PO_FL[ln.dev]:'👍 좋아요 · 밀어 올려요',!ln.dev)}
+    return}
+  if(k==='squat'){if(!poVis(P.sh,P.hip,P.kn,P.an)){poMsg('옆모습이 머리부터 발끝까지 보이게 해 주세요',null);return}
+    const q=poEma('e',poAng(P.hip,P.kn,P.an)),lean=Math.atan2(Math.abs(P.sh.x-P.hip.x),Math.abs(P.sh.y-P.hip.y))*180/Math.PI;if(q<150&&lean>55)st.fl.lean=1;
+    if(st.ph==='up'){if(q<100)st.ph='down';else if(q<140)st.part=Math.min(st.part,q);else if(q>160&&st.part<140){st.part=180;st.fl={};poRep(false,'sdeep');return}else if(q>160){st.fl={};st.part=180}
+      if(PO.msg.indexOf('✋')!==0||q>160)poMsg(q>160?'👍 좋아요 · 앉아요':lean>55?'✋ '+PO_FL.lean:'더 앉아요',lean>55&&q<150?false:true)}
+    else{if(q>160){st.ph='up';st.part=180;const f=Object.keys(st.fl);st.fl={};poRep(!f.length,f[0]);if(!f.length)poMsg('👍 좋아요!',true)}else poMsg(lean>55?'✋ '+PO_FL.lean:'👍 좋아요 · 일어나요',lean<=55)}
+    return}
+  if(k==='pull'){const N=L[0];if(!poVis(P.sh,P.el,P.wr,N)){poMsg('팔과 얼굴이 화면에 보이게 해 주세요',null);return}
+    if(P.wr.y>P.sh.y+.02){poMsg('바를 잡고 매달려 주세요',null);st.ph='up';return}
+    const e=poEma('e',poAng(P.sh,P.el,P.wr)),over=N.y<Math.min(L[15].y,L[16].y)+.01;
+    if(st.ph==='up'){/* 아래에서 매달린 상태 */if(over){st.ph='top';st.desc=false;poMsg('👍 좋아요 · 천천히 내려와요',true)}else if(e<125){st.part=Math.min(st.part,e);poMsg('조금 더! 턱이 바 위로',true)}else if(e>150&&st.part<125){st.part=180;poRep(false,'chin')}else if(e>150){st.part=180;poMsg('👍 팔을 다 폈어요 · 당겨요',true)}}
+    else{if(e>150){st.ph='up';st.part=180;poRep(true);poMsg('👍 좋아요! 다시 당겨요',true)}else if(!over){st.desc=true;poMsg('끝까지 내려와요',true)}else if(over&&st.desc){st.desc=false;poRep(false,'ext')}}
+    return}}
+
 function wkFocus(s){
   const it=s.items[W.idx],ex=exOf(it),isR=ex.type==='run',isT=ex.type==='time',curJ=it.sets.findIndex(x=>!x.done),prev=lastRecord(it.exId,s.date,s.id);
   const bind=(f,j,v,ph)=>`<input class="inp" type="number" inputmode="decimal" step="any" placeholder="${ph}" data-bind="set" data-f="${f}" data-k="s" data-o="${s.id}" data-i="${W.idx}" data-j="${j}" value="${v===''||v==null?'':esc(v)}">`;
@@ -5816,7 +5906,7 @@ function wkFocus(s){
   <h1 style="font-size:30px;margin:6px 0 4px">${esc(ex.name)}</h1>
   <p class="sub" style="margin-bottom:14px">${esc(ex.part)}${it.note?` · ${esc(it.note)}`:''}${prev?`<br>이전 ${shortDate(prev.date)} · ${prev.sets.map(x=>setStr(x,isR?'run':isT)).join(' · ')}`:''}</p>
   ${exArt(ex,true,'lg')?`<div class="artcard" data-act="art-view" data-ex="${ex.id}"><span class="zm">⤢</span>${exArt(ex,true,'lg')}${artInfo(ex).d?`<div class="artd">${esc(artInfo(ex).d)}</div>`:''}</div>`:''}
-  <div class="row wrap" style="justify-content:center;margin-bottom:16px"><button class="btn sm" data-act="wk-memo">메모</button><button class="btn sm" data-act="wk-ana">기록 및 분석</button><button class="btn sm" data-act="wk-swap" data-i="${W.idx}">운동 대체</button></div>
+  <div class="row wrap" style="justify-content:center;margin-bottom:16px"><button class="btn sm" data-act="wk-memo">메모</button><button class="btn sm" data-act="wk-ana">기록 및 분석</button><button class="btn sm" data-act="wk-swap" data-i="${W.idx}">운동 대체</button>${poseKind(ex.name)?`<button class="btn sm pobtn" data-act="po-open" data-v="${poseKind(ex.name)}">📷 자세 체크</button>`:''}</div>
   ${isT&&!W.edit&&curJ>=0?htCard(s,it,curJ):''}
   ${rows}
   <div class="row" style="gap:10px;margin:6px 0"><button class="btn" style="flex:1;min-height:52px" data-act="wk-edit">${W.edit?'수정 완료':'✎ 세트 수정'}</button><button class="btn" style="flex:1;min-height:52px" data-act="wk-add-set">+ 세트 추가</button></div>
@@ -6173,6 +6263,12 @@ document.addEventListener('click',e=>{
     case 'cal-prev':{U.calM--;if(U.calM<0){U.calM=11;U.calY--}render(true);break}
     case 'cal-next':{U.calM++;if(U.calM>11){U.calM=0;U.calY++}render(true);break}
     case 'cal-day':{U.date=d.d;document.querySelectorAll('.cal .d').forEach(b=>b.classList.toggle('sel',b.dataset.d===d.d));const c=$('#calsel');c.innerHTML=calSelHtml();c.classList.remove('swap');void c.offsetWidth;c.classList.add('swap');break}
+    case 'po-open':{const s0=wsess(),it0=s0&&s0.items[W.idx],j0=it0?it0.sets.findIndex(x=>!x.done):-1;poOpen(d.v,j0>=0?{sid:s0.id,i:W.idx,j:j0}:null);break}
+    case 'po-x':poClose();break;
+    case 'po-k':if(PO_KIND[d.v]){PO.kind=d.v;document.querySelectorAll('.pochips button').forEach(b=>b.classList.toggle('on',b.dataset.v===d.v));const tp=$('#potip');if(tp)tp.innerHTML='📱 '+PO_TIP[d.v];PO.st.e=null;poReset();PO.msg='';poMsg('몸 전체가 화면에 들어오게 서 주세요',null)}break;
+    case 'po-flip':PO.face=PO.face==='user'?'environment':'user';poCam().catch(()=>toast('카메라를 바꿀 수 없어요',true));break;
+    case 'po-reset':PO.st.e=null;poReset();toast('처음부터 다시 셀게요');break;
+    case 'po-save':{const c=PO.ctx,s0=c&&S.sessions.find(x=>x.id===c.sid),st0=s0&&s0.items[c.i]&&s0.items[c.i].sets[c.j];const v=PO.kind==='plank'?Math.floor(PO.st.secs):PO.st.cnt;if(!st0){poClose();break}if(!v){toast('아직 센 게 없어요',true);break}st0.r=v;save();poClose();try{renderWk(false)}catch(e){}toast(`📷 ${v}${PO_KIND[PO.kind][2]}를 ${c.j+1}세트에 넣었어요 · 세트 완료를 눌러 주세요`);break}
     case 'ex-x':exClose();try{sfx('tap');navigator.vibrate&&navigator.vibrate(30)}catch(e){}break;
     case 'cal-open':U.date=d.d;U.tab='log';render(true);window.scrollTo(0,0);break;
     case 'ana-range':U.anaRange=d.v;render(true);break;
