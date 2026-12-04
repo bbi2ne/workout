@@ -1056,6 +1056,28 @@ nav [data-v="comm"]{position:relative}.navdm{position:absolute;top:4px;left:calc
 .posub{font-size:13px;opacity:.75;margin-top:2px}.potip{margin-top:8px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.06);font-size:12px;line-height:1.5}
 .pobt{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;margin-top:10px}.pobt .btn{min-height:50px;width:100%}
 .btn.pobtn{border-color:rgba(48,209,88,.45);color:#30d158}
+#updv{position:fixed;inset:0;z-index:1680;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.66);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:shcfbg .3s ease-out both}
+#updv.out{animation:shcfbgo .28s ease-in both}#updv.out .updb{animation:shcfout .26s ease-in both}
+.updb{width:min(350px,90vw);padding:16px 14px 14px;border-radius:28px;background:rgba(22,22,26,.98);border:1px solid rgba(255,255,255,.12);box-shadow:0 26px 70px rgba(0,0,0,.6);animation:shcfin .5s cubic-bezier(.22,1.25,.36,1) both}
+.updhd{display:flex;align-items:center;justify-content:space-between;padding:0 4px 10px}.updhd b{font-size:15px}.updhd span{font-size:11px;opacity:.45;font-variant-numeric:tabular-nums}
+.updvp{overflow:hidden;border-radius:20px;touch-action:pan-y}.updtr{display:flex;transition:transform .45s cubic-bezier(.22,.9,.3,1)}
+.upds{flex:0 0 100%;text-align:center;padding:0 2px}.upds h3{margin:14px 0 6px;font-size:19px}.upds p{margin:0;font-size:13.5px;line-height:1.6;opacity:.82;min-height:64px}
+.upds h3,.upds p{opacity:0;transform:translateY(8px);transition:opacity .4s .15s,transform .4s .15s}.upds.on h3,.upds.on p{opacity:1;transform:none}.upds.on p{opacity:.82}
+.updart{position:relative;height:190px;border-radius:20px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.16),transparent 55%),linear-gradient(150deg,var(--c1),var(--c2))}
+.updart::after{content:'';position:absolute;inset:0;background:radial-gradient(1.5px 1.5px at 15% 30%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 80% 20%,#fff 50%,transparent 51%),radial-gradient(1.6px 1.6px at 70% 80%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 30% 75%,#fff 50%,transparent 51%);opacity:.5;animation:bgtw 2.6s ease-in-out infinite alternate;pointer-events:none}
+.upddots{display:flex;justify-content:center;gap:6px;margin:12px 0 10px}.upddots i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.22);transition:width .3s,background .3s}.upddots i.on{width:20px;background:#fff}
+.updbt{display:grid;grid-template-columns:1fr 1.6fr;gap:8px}.updbt .btn{min-height:50px;width:100%}
+.uatree{width:150px;height:150px}.uatree line{stroke:rgba(255,255,255,.55);stroke-width:1.6;stroke-dasharray:60;stroke-dashoffset:60}.uatree circle{fill:#0c2a1e;stroke:#9cf0b8;stroke-width:1.6;transform-box:fill-box;transform-origin:center;transform:scale(0)}.uatree circle.nw{fill:#ffd60a;stroke:#fff}
+.upds.on .uatree line{animation:uadraw .5s var(--d) ease-out forwards}.upds.on .uatree circle{animation:uapop .45s var(--d) cubic-bezier(.22,1.6,.36,1) forwards}
+@keyframes uadraw{to{stroke-dashoffset:0}}@keyframes uapop{to{transform:scale(1)}}
+.uaem{display:flex;align-items:center;gap:6px}.uaar{font-size:22px;opacity:.7}.upds.on .uaem .emb:last-child{animation:uapop2 .7s .3s cubic-bezier(.22,1.6,.36,1) both}
+@keyframes uapop2{0%{transform:scale(.4);opacity:0}100%{transform:none;opacity:1}}
+.uasteps{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:6px}.uasteps i{font-style:normal;font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.14);opacity:0}.upds.on .uasteps i{animation:shcfin .4s var(--d) both}
+.uaph{position:relative;width:170px;height:140px;border-radius:18px;border:2px solid rgba(255,255,255,.35);background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}.uaph svg{width:150px}
+.uask line{stroke:#30d158;stroke-width:2.6;stroke-linecap:round}.uask circle{fill:#fff}.upds.on .uask{animation:uapush 1.6s ease-in-out infinite}
+@keyframes uapush{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+.uaok{position:absolute;top:8px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px;background:#30d158;color:#04210d;white-space:nowrap}.uacnt{position:absolute;bottom:4px;right:10px;font-size:26px;font-weight:900}
+.uafix{display:flex;gap:14px;font-size:44px}.upds.on .uafix span{animation:uapop2 .6s both}.upds.on .uafix span:nth-child(2){animation-delay:.15s}.upds.on .uafix span:nth-child(3){animation-delay:.3s}
 #exmv{position:fixed;inset:0;z-index:1660;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:shcfbg .3s ease-out both}
 #exmv.out{animation:shcfbgo .28s ease-in both}#exmv.out .exmb{animation:shcfout .26s ease-in both}
 .exmb{position:relative;width:min(330px,88vw);padding:24px 18px 16px;border-radius:26px;text-align:center;background:linear-gradient(170deg,rgba(40,36,22,.98),rgba(20,20,26,.98));border:1px solid rgba(255,214,10,.4);box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 40px rgba(255,214,10,.12);overflow:hidden;animation:shcfin .5s cubic-bezier(.22,1.25,.36,1) both}
@@ -1119,6 +1141,7 @@ nav [data-v="comm"]{position:relative}.navdm{position:absolute;top:4px;left:calc
 .rk-t{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;gap:8px}
 .rk-t b{font-size:16px}.rk-t span{font-size:12.5px;color:var(--mute)}
 .aispin{width:46px;height:46px;margin:0 auto;border-radius:50%;border:4px solid rgba(255,255,255,.14);border-top-color:var(--acc);animation:aisp .9s linear infinite}@keyframes aisp{to{transform:rotate(360deg)}}
+.rk.mini{padding:3px 6px 3px 18px;min-height:0}.rk.mini .mst{font-size:12px;opacity:.75;width:22px;text-align:center}.rk.mini.ok{opacity:.7}.rk.mini.lock{opacity:.45}
 .tdet{border-bottom:1px solid var(--line)}.tdet summary{display:flex;align-items:center;gap:10px;padding:10px 4px;cursor:pointer;list-style:none}.tdet summary::-webkit-details-marker{display:none}.tdc{transition:transform .2s}.tdet[open] .tdc{transform:rotate(180deg)}.ovt{margin:16px 0 6px;padding:10px 0 6px;border-radius:18px;background:var(--input);cursor:pointer}.ovt:active{transform:scale(.98)}
 .rklist{max-height:44vh;overflow-y:auto}
 .rk{display:flex;align-items:center;gap:12px;padding:8px 8px;border-bottom:1px solid var(--line)}
@@ -1505,7 +1528,8 @@ const BUILTIN=[
 ['러닝','유산소','run'],['걷기','유산소','run'],
 ['벽 푸쉬업','가슴'],['무릎 푸쉬업','가슴'],['와이드 푸쉬업','가슴'],['타이프라이터 푸쉬업','가슴'],['슈도 플란체 푸쉬업','어깨'],['턱 플란체 푸쉬업','어깨'],['하프 레이 플란체','어깨',T],['플란체 푸쉬업','어깨'],['파이크 홀드','어깨',T],['월 워크','어깨'],['벽 핸드스탠드 숄더 탭','어깨'],['벽에서 발 떼기','어깨',T],['킥업 연습','어깨'],['프리스탠딩 5초','어깨',T],['핸드스탠드 워크','어깨'],['스트래들 프레스','어깨'],['벤치 딥스','가슴'],['코리안 딥스','가슴'],['러시안 딥스','가슴'],['임파서블 딥스','가슴'],['데드버그','복근'],['사이드 플랭크','복근',T],['할로우 락','복근'],['레그 레이즈','복근'],['윈드실드 와이퍼','복근'],['토스 투 바','복근'],['바닥 서포트 홀드','복근',T],['브이싯','복근',T],['드래곤 플래그 네거티브','복근'],['드래곤 플래그','복근'],['의자 스쿼트','하체'],['월 싯','하체',T],['스텝업','하체'],['점프 스쿼트','하체'],['싱글 레그 브릿지','하체'],['쉬림프 스쿼트','하체'],['피스톨 스쿼트 네거티브','하체'],['박스 피스톨','하체'],['노르딕 컬 네거티브','하체'],['높은 인버티드 로우','등'],['인버티드 로우 (무릎)','등'],['발 올린 인버티드 로우','등'],['아처 로우','등'],['원암 로우','등'],['턱 레버 래프트','등',T],['턱 프론트 레버','등',T],['어드밴스드 턱 프론트 레버','등',T],['턱 프론트 레버 로우','등'],['원 레그 프론트 레버','등',T],['스트래들 프론트 레버','등',T],['풀 프론트 레버','등',T],['스킨 더 캣','등'],['턱 백 레버','등',T],['어드밴스드 턱 백 레버','등',T],['풀 백 레버','등',T],['데드 행','등',T],['액티브 행','등',T],['점프 풀업','등'],['플렉스 행','등',T],['와이드 풀업','등'],['엘싯 풀업','등'],['아처 풀업','등'],['타이프라이터 풀업','등'],['원암 풀업 네거티브','등'],['원암 풀업','등'],
 ['프론 Y 레이즈','등'],['밴드 풀 어파트','등'],['밴드 서라터스 펀치','어깨'],['밴드 페이스 풀','어깨'],['월 슬라이드','어깨'],['버드독','복근'],['스캐풀라 푸쉬업','가슴'],
-['무릎 플랭크','복근',T],['무릎 사이드 플랭크','복근',T],['하프 스쿼트','하체'],['스탠딩 니 업','복근'],['점핑잭','유산소',T],['테이블 로우','등'],['리버스 크런치','복근'],['마운틴 클라이머','유산소',T],['네거티브 푸쉬업','가슴'],['굿모닝','하체']
+['무릎 플랭크','복근',T],['무릎 사이드 플랭크','복근',T],['하프 스쿼트','하체'],['스탠딩 니 업','복근'],['점핑잭','유산소',T],['테이블 로우','등'],['리버스 크런치','복근'],['마운틴 클라이머','유산소',T],['네거티브 푸쉬업','가슴'],['굿모닝','하체'],
+['크로우 포즈','어깨',T],['등 벽 핸드스탠드','어깨',T],['원암 플랭크','가슴',T],['시티드 레그 리프트','복근'],['스트래들 엘싯','복근',T],['킵 스윙','등'],['폴스 그립 행','등',T],['스트레이트 바 딥스','가슴'],['점프 머슬업','등']
 ].map((a,i)=>({id:'bw'+i,name:a[0],part:a[1],type:a[2]||'wr',builtin:true}));
 const SEED=[
  {name:'월 · 가슴',items:[['프로그 스탠드',3,20,'기술 · 목표 20초'],['플란체 린',5,10,'기술 · 목표 10~15초'],['딥스 네거티브',4,3,'기본기 · 목표 3~4개'],['푸쉬업 변형',3,8,'기본기 · 목표 8~12개']]},
@@ -2266,8 +2290,8 @@ document.addEventListener('click',e=>{
 window.addEventListener('resize',()=>{if(TU)tutFrame(true)});
 }catch(e){}
 /* ---------- 업데이트 안내 (사이트 버전) ---------- */
-const APP_VER='2026.12.04c';
-const APP_NEWS=['📷 자세 체크! 운동 중 화면에서 카메라를 켜면 푸쉬업·풀업·스쿼트·플랭크 자세를 봐 주고 정자세만 세어 줘요','📝 계양고 시험(12/7~12/10) 응원! 시험 3일 전부터 하루 한 번 응원 창이 떠요 · 캘린더에 D-day가 보여요','🪟 들어가자마자 뜨는 창들(콕 찌르기·경쟁전·후원 선물 등)이 겹치지 않고 하나씩 순서대로 떠요'];
+const APP_VER='2026.12.04f';
+const APP_NEWS=['🧭 기술 트리가 깔끔해졌어요 (화면을 가로지르던 긴 선 정리) · 어깨 티어는 턱 플란체보다 핸드스탠드가 더 높은 단계예요','🌳 기술 트리에 새 단계 10개! 크로우 포즈 · 등 벽 핸드스탠드 · 플란체 린 30초 · 원암 플랭크 · 시티드 레그 리프트 · 스트래들 엘싯 · 킵 스윙 · 폴스 그립 행 · 스트레이트 바 딥스 · 점프 머슬업','🪜 티어가 한 계단씩 올라가요: 어려운 조건 사이에 작은 목표(징검다리)가 생겨서 하나씩 깰 때마다 달성 점수가 올라가요','🏅 마스터·그랜드마스터도 IV~I 단계가 생겼고, 다이아몬드부터 기준이 고르게 바뀌었어요 (티어가 내려가는 일은 없어요)','📷 자세 체크: 운동 중 화면에서 푸쉬업·풀업·스쿼트·플랭크 자세를 봐 줘요'];
 /* 새 버전 자동 확인: 서버의 최신 파일과 버전 번호를 비교해요 (사이트 버전) */
 let VC_BUSY=0,VC_LAST=0,VC_SEEN='';
 async function verRemote(force){
@@ -2282,11 +2306,39 @@ try{
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(()=>verRemote(),800)});
   setInterval(()=>{if(!document.hidden)verRemote()},10*60*1000);
 }catch(e){}
+function updTest(){try{if(!window.FB_MODE&&localStorage.getItem('planlog_updtest')!=='s1'){localStorage.setItem('planlog_updtest','s1');popQ('upd',()=>updShow(),20)}}catch(e){}}
 function verCheck(){
+  /* 🧪 아티팩트: 업데이트 요약을 테스트로 한 번 띄워요 */
+  updTest();
   if(!window.FB_MODE)return;let prev=null;try{prev=localStorage.getItem('planlog_ver');localStorage.setItem('planlog_ver',APP_VER)}catch(e){}
-  if(prev&&prev!==APP_VER&&S.tutDone)popQ('upd',()=>openModal({type:'upd'}),20);
+  if(prev&&prev!==APP_VER&&S.tutDone)popQ('upd',()=>updShow(),20);
   setTimeout(()=>verRemote(true),3000);
 }
+/* 🎞️ 업데이트 요약: 가운데 창에 그림 카드 몇 장으로 넘겨 보기 */
+const APP_SLIDES=[
+ {art:'tree',c:['#1f6f4a','#0c2a1e'],t:'기술 트리에 새 단계 10개',d:'크로우 포즈 · 등 벽 핸드스탠드 · 스트레이트 바 딥스 · 점프 머슬업 · 스트래들 엘싯…<br>어려운 기술 사이 빈칸을 채웠어요'},
+ {art:'tier',c:['#5b2a8a','#1b0f2e'],t:'티어가 한 계단씩 올라가요',d:'어려운 조건 사이에 🪜 작은 목표가 생겼어요<br>마스터 · 그랜드마스터도 IV~I 단계가 있어요'},
+ {art:'cam',c:['#0f5a6b','#061f26'],t:'📷 자세 체크',d:'운동 중 화면에서 카메라를 켜면<br>푸쉬업 · 풀업 · 스쿼트 · 플랭크 자세를 봐 주고 정자세만 세어 줘요'},
+ {art:'fix',c:['#6b4a12','#241805'],t:'더 깔끔하게',d:'기술 트리의 긴 선을 정리했어요<br>어깨 티어는 턱 플란체보다 핸드스탠드가 더 높아요'}
+];
+function updArt(a){
+  if(a==='tier')return `<div class="uaem">${emblem(6,64)}<span class="uaar">→</span>${emblem(7,64)}</div><div class="uasteps">${['IV','III','II','I'].map((d,i)=>`<i style="--d:${.25+i*.18}s">${d}</i>`).join('')}</div>`;
+  if(a==='tree'){const N=[[50,86],[30,62],[70,62],[18,38],[42,38],[70,38],[30,14],[58,14]],E=[[0,1],[0,2],[1,3],[1,4],[2,5],[4,6],[5,7]];
+    return `<svg class="uatree" viewBox="0 0 100 100">${E.map(([a,b],i)=>`<line x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[b][0]}" y2="${N[b][1]}" style="--d:${i*.12}s"/>`).join('')}${N.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${i>5?6.5:5.5}" class="${i>5?'nw':''}" style="--d:${.2+i*.1}s"/>`).join('')}</svg>`}
+  if(a==='cam')return `<div class="uaph"><svg viewBox="0 0 100 70"><g class="uask"><line x1="18" y1="40" x2="45" y2="44"/><line x1="45" y1="44" x2="84" y2="48"/><line x1="22" y1="40" x2="24" y2="56"/><line x1="24" y1="56" x2="22" y2="64"/><circle cx="14" cy="38" r="5"/><circle cx="22" cy="40" r="2.4"/><circle cx="24" cy="56" r="2.4"/><circle cx="45" cy="44" r="2.4"/><circle cx="84" cy="48" r="2.4"/></g></svg><span class="uaok">👍 좋아요!</span><b class="uacnt">12</b></div>`;
+  return `<div class="uafix"><span>🧭</span><span>🤸</span><span>✨</span></div>`}
+let UPD={i:0};
+function updShow(){if($('#updv'))return;UPD={i:0};const o=document.createElement('div');o.id='updv';
+  o.innerHTML=`<div class="updb"><div class="updhd"><b>✨ 새로워진 운동로그</b><span>12월 업데이트</span></div><div class="updvp"><div class="updtr">${APP_SLIDES.map((x,i)=>`<div class="upds"><div class="updart" style="--c1:${x.c[0]};--c2:${x.c[1]}">${updArt(x.art)}</div><h3>${x.t}</h3><p>${x.d}</p></div>`).join('')}</div></div>
+  <div class="upddots">${APP_SLIDES.map((_,i)=>`<i data-i="${i}"></i>`).join('')}</div><div class="updbt"><button class="btn" data-act="upd-prev">이전</button><button class="btn pri" data-act="upd-next">다음</button></div></div>`;
+  document.body.appendChild(o);updGo(0);
+  const vp=o.querySelector('.updvp');let sx=null,sy=0;vp.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});vp.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))updGo(UPD.i+(dx<0?1:-1))},{passive:true});
+  try{sfx('success')}catch(e){}}
+function updGo(i){const o=$('#updv');if(!o)return;const n=APP_SLIDES.length;i=Math.max(0,Math.min(n-1,i));UPD.i=i;o.querySelector('.updtr').style.transform=`translateX(${-i*100}%)`;
+  o.querySelectorAll('.upds').forEach((e,k)=>e.classList.toggle('on',k===i));o.querySelectorAll('.upddots i').forEach((e,k)=>e.classList.toggle('on',k===i));
+  const pv=o.querySelector('[data-act=upd-prev]'),nx=o.querySelector('[data-act=upd-next]');pv.style.visibility=i?'visible':'hidden';nx.textContent=i===n-1?'시작하기 💪':'다음'}
+function updClose(){const o=$('#updv');if(!o||o.classList.contains('out'))return;o.classList.add('out');setTimeout(()=>o.remove(),300)}
+
 function updHtml(){
   const ios=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
   return `<div class="c" style="font-size:44px">🎉</div><h3 class="c" style="margin-top:4px">새 버전으로 업데이트됐어요</h3>
@@ -2588,7 +2640,7 @@ function gemCheck(){if(store.sync==='init'||store.sync==='loading')return;let to
   Object.keys(W).sort().forEach(k=>{if(W[k]>=5&&!(S.gemK||{})['wk:'+k]){const g=gemAdd('wk:'+k,5,'🗓️ 이번 주 5일 운동 완료!',true);if(g){tot+=g;q.push([5,'🗓️ 이번 주 5일 운동 완료!'])}}});
   if(!tot)return;if(q.length<=2)q.forEach(([n,w],i)=>setTimeout(()=>gemFx(n,w),i*1000));else gemFx(tot,`지금까지 기록으로 받은 보석 (${q.length}개 보상)`)}
 function tstGift(){try{if(!window.FB_MODE&&!S.tstGift){S.tstGift=1;S.coin=(S.coin|0)+5000;S.gem=(S.gem|0)+300;save();shopFab();coinFx(5000,'🧪 아티팩트 테스트용 코인 · 💎 300도 같이 드려요')}}catch(e){}}
-(function gemBoot(){let n=0;const t=setInterval(()=>{n++;if(n>60){clearInterval(t);return}if(store.sync&&store.sync!=='init'&&store.sync!=='loading'){clearInterval(t);setTimeout(()=>{try{exCheck()}catch(e){}try{gemCheck()}catch(e){}try{tstGift()}catch(e){}},1500)}},1000)})();
+(function gemBoot(){let n=0;const t=setInterval(()=>{n++;if(n>60){clearInterval(t);return}if(store.sync&&store.sync!=='init'&&store.sync!=='loading'){clearInterval(t);setTimeout(()=>{try{updTest()}catch(e){}try{exCheck()}catch(e){}try{gemCheck()}catch(e){}try{tstGift()}catch(e){}},1500)}},1000)})();
 function coinDaily(sess){try{if(sess&&sess.date===today())coinAdd('d:'+today(),10,'오늘 운동 완료!');const si=streakInfo(),c=si.cur|0;if(c>0&&c%7===0)coinAdd('s7:'+today(),30,`🔥 ${c}일 연속 운동!`)}catch(e){}}
 function ncStyle(id){const x=SHOP_BY[id];return x&&x.c==='nc'?`--ncg:${x.g}`:''}
 function ncCls(id){const x=SHOP_BY[id];return x&&x.c==='nc'?(x.an?'ncx an':'ncx'):''}
@@ -3451,7 +3503,7 @@ function lbDoc(){const ld=levelData(),ov=overallTier(ld),parts={},pk={};LVP.forE
   const top=SKN.filter(x=>lv[x.id].lv>=2).sort((a,c)=>lv[c.id].lv-lv[a.id].lv||SKN.indexOf(c)-SKN.indexOf(a)).slice(0,4).map(x=>({id:x.id,l:lv[x.id].lv}));
   const bw=[...S.body].sort((a,c)=>a.date.localeCompare(c.date)).pop();
   const pb={};try{LVP.forEach(p=>{const L=ACH[p],k=ld[p].k;if(k>0){const m=L[k-1],x=SKBY[m[0]];if(x){const v=ld[p].mv(m);if(v>0)pb[p]={n:String(x.ex||x.n||'').replace(' (현재 단계)','').slice(0,14),v,u:x.t==='h'?'초':'회'}}}})}catch(e){}
-  return Object.assign(pfLb(),{nick:cnick(),s:ov.s,sum:ov.sum,parts,pk,pb,streak:si.cur,best:si.best,days:si.total,d30:[...si.done].filter(d=>d>=addDays(today(),-29)).length,rec:b,sk,top,bio:String((S.comm&&S.comm.bio)||'').slice(0,60),lvm:Object.fromEntries(SKN.filter(x=>lv[x.id].lv>0).map(x=>[x.id,lv[x.id].lv])),since:(S.sessions.map(x=>x.date).sort()[0])||'',wd:[...si.done].sort().pop()||'',nopk:pkB().all?1:0,pkb:pkB().ids.slice(0,50),dmm:(S.dmMute||[]).slice(0,100),rds:Array.from({length:15},(_,i)=>addDays(today(),i-1)).filter(isRestDay),upd:Date.now()})}
+  return Object.assign(pfLb(),{nick:cnick(),s:stOld(ov.s),s2:ov.s,sum:Math.round(ov.sum*10)/10,parts,pk,pb,streak:si.cur,best:si.best,days:si.total,d30:[...si.done].filter(d=>d>=addDays(today(),-29)).length,rec:b,sk,top,bio:String((S.comm&&S.comm.bio)||'').slice(0,60),lvm:Object.fromEntries(SKN.filter(x=>lv[x.id].lv>0).map(x=>[x.id,lv[x.id].lv])),since:(S.sessions.map(x=>x.date).sort()[0])||'',wd:[...si.done].sort().pop()||'',nopk:pkB().all?1:0,pkb:pkB().ids.slice(0,50),dmm:(S.dmMute||[]).slice(0,100),rds:Array.from({length:15},(_,i)=>addDays(today(),i-1)).filter(isRestDay),upd:Date.now()})}
 function pfLb(){let o={};try{const c=pfCtx(),h=hmLocal();o={hm:h.hm,hs:h.hs,bd:earnedBadges(c),pin:myPin(c),fr:myFrame(c),dr:S.duRec||{w:0,l:0,d:0},tt:myTitle(),nc:S.nc||'',pbg:S.pbg||'',...(C.admin?{adm:1,spbox:Object.fromEntries(Object.entries(S.spbox||{}).filter(([k,v])=>v>0).slice(0,300)),spons:Object.keys(S.spbox||{}).filter(k=>(S.spbox[k]|0)>0).slice(0,300)}:{}),rp:rkMe().p,rkn:rkMe().n,rkw:rkMe().w,rkl:rkMe().l,rkv:2}}catch(e){}try{const w=wcWeek();o.wc={w:w.mon,id:w.ch.id,v:wcProg()}}catch(e){}return o}
 function pfSync(){if(S.comm&&S.comm.on){try{commSync(true)}catch(e){}}}
 const PROF_EX=['푸쉬업','풀업','딥스','스쿼트','핸드스탠드 푸쉬업 (현재 단계)','플란체 린','프로그 스탠드','턱 플란체','풀 엘싯','머슬업','벽 핸드스탠드 홀드','피스톨 스쿼트'];
@@ -3459,15 +3511,15 @@ let LBT=null,LBSIG='';
 function commSync(force){
   if(!S.comm||!S.comm.on||!commAvail())return;
   clearTimeout(LBT);
-  LBT=setTimeout(async()=>{try{const d=lbDoc(),sig=JSON.stringify([d.nick,d.s,d.sum,d.parts,d.pk,d.streak,d.days,d.rec,d.sk,d.top,d.bio,d.lvm,d.wd,d.rds,today(),d.nopk,d.pkb,d.dmm]);if(!force&&sig===LBSIG)return;LBSIG=sig;await store.db.collection('lb').doc(store.uid).set(d)}catch(e){LBSIG='';commErr(e)}},force?0:2500);
+  LBT=setTimeout(async()=>{try{const d=lbDoc(),sig=JSON.stringify([d.nick,d.s,d.s2,d.sum,d.parts,d.pk,d.streak,d.days,d.rec,d.sk,d.top,d.bio,d.lvm,d.wd,d.rds,today(),d.nopk,d.pkb,d.dmm]);if(!force&&sig===LBSIG)return;LBSIG=sig;await store.db.collection('lb').doc(store.uid).set(d)}catch(e){LBSIG='';commErr(e)}},force?0:2500);
 }
 function commErr(e){toast(e&&e.code==='invalid_argument'?'공유 권한이 없어요. 앱을 만든 사람에게 참여자(Contributor) 초대를 요청해 주세요.':'커뮤니티에 저장하지 못했어요. 잠시 뒤 다시 시도해 주세요.',true)}
 const lbSorted=part=>{
   let mine=null;if(store.uid&&S.comm&&S.comm.on){try{mine=Object.assign({},C.lb.find(x=>x.id===store.uid)||{},lbDoc(),{id:store.uid})}catch(e){}}
   const src=mine?[...C.lb.filter(x=>x.id!==store.uid),mine]:C.lb;
   const a=src.filter(x=>x&&x.nick&&typeof x.s==='number');
-  if(part==='종합')a.sort((x,y)=>y.s-x.s||y.sum-x.sum||(x.upd||0)-(y.upd||0));
-  else a.sort((x,y)=>((y.parts||{})[part]||0)-((x.parts||{})[part]||0)||y.s-x.s);
+  if(part==='종합')a.sort((x,y)=>lbSt(y)-lbSt(x)||y.sum-x.sum||(x.upd||0)-(y.upd||0));
+  else a.sort((x,y)=>((y.parts||{})[part]||0)-((x.parts||{})[part]||0)||lbSt(y)-lbSt(x));
   return a;
 };
 /* 랭킹 상태: 접속 중 / 오늘 운동 / 휴식일 */
@@ -3502,12 +3554,12 @@ function podiumHtml(items,key){if(!items.length)return '';const an=podAnimOn(key
     <b class="pdn${x.sp?' spname':''}"${x.sp?` style="${spSty(x.id)}"`:''}>${pdStat(x.id).dot}${x.sp?spIc(x.id):''}${esc(String(x.nick).slice(0,8))}${x.me?' <span class="chip">나</span>':''}</b><span class="pdt" style="color:${x.tc}">${x.tn}</span>${pdStat(x.id).pill}</div>
     <div class="pdblk"><i class="pdcap"></i><span class="pdnum">${n+1}</span>${x.val?`<span class="pdv">${x.val}</span>`:''}${x.val2?`<span class="pdv2">${x.val2}</span>`:''}</div></div>`};
   return `<div class="podium${an?' pdin':''}">${O.map(col).join('')}${an?'<div class="pdcf">'+Array.from({length:18},(_,i)=>`<i style="--x:${(i*37)%100}%;--d:${(i%6)*.12+1.1}s;--r:${(i*53)%360}deg;--c:${['#ffd60a','#ff375f','#64d2ff','#30d158','#bf5af2','#fff'][i%6]}"></i>`).join('')+'</div>':''}</div>`}
-function lbPodItem(x,part){const et=part==='종합'&&isEter(x.id),tk=et?{i:10}:part==='종합'?stTier(Math.max(0,Math.min(37,x.s|0))):{i:Math.min(9,((x.parts||{})[part]||0))};
+function lbPodItem(x,part){const et=part==='종합'&&isEter(x.id),tk=et?{i:10}:part==='종합'?stTier(lbSt(x)):{i:Math.min(9,((x.parts||{})[part]||0))};
   const pb=x.pb||{};let r=null;if(part==='종합'){r=x.pin&&x.pin.n?{n:String(x.pin.n),v:x.pin.v,u:x.pin.u||''}:null;if(!r){let bk=-1;LVP.forEach(p=>{const q=pb[p];if(q&&(x.parts||{})[p]>bk){bk=(x.parts||{})[p];r=q}})}}else r=pb[part]||null;
-  return {id:x.id,nick:x.nick,me:x.id===store.uid,sp:isSponsor(x.id),emb:emblem(tk.i,58),tc:TIERS[tk.i].c,col:TIERS[tk.i].c,tn:et?'<span class="etn">이터널</span>':part==='종합'?stName(Math.max(0,Math.min(37,x.s|0))):TIERS[tk.i].n,val:r?esc(String(r.n).replace(' (현재 단계)','').slice(0,10)):'',val2:r?`${r.v}${esc(r.u||'')}`:(part==='종합'?`달성 ${x.sum|0}`:'')}}
+  return {id:x.id,nick:x.nick,me:x.id===store.uid,sp:isSponsor(x.id),emb:emblem(tk.i,58),tc:TIERS[tk.i].c,col:TIERS[tk.i].c,tn:et?'<span class="etn">이터널</span>':part==='종합'?stName(lbSt(x)):TIERS[tk.i].n,val:r?esc(String(r.n).replace(' (현재 단계)','').slice(0,10)):'',val2:r?`${r.v}${esc(r.u||'')}`:(part==='종합'?`달성 ${x.sum|0}`:'')}}
 function lbRow(x,n,part){
-  const me=x.id===store.uid,et=part==='종합'&&isEter(x.id),medal=n<3?medalSvg(n):n+1,tk=et?{i:10,div:''}:part==='종합'?stTier(Math.max(0,Math.min(37,x.s|0))):{i:Math.min(9,((x.parts||{})[part]||0)),div:''},
-    nm=et?'<span class="etn">이터널</span>':part==='종합'?stName(Math.max(0,Math.min(37,x.s|0))):TIERS[tk.i].n,sub=(x.pk?'':'<span class="chip" style="font-size:10px;padding:1px 6px;margin-right:4px">구버전</span>')+(part==='종합'?`달성 ${x.sum|0}/${ACH_N} · 🔥 ${x.streak|0}일`:`${part} ${x.pk?((x.pk[part]|0)+'/'+ACH_P+'개'):TIERS[Math.min(9,(x.parts||{})[part]|0)].n} · ${stName(Math.max(0,Math.min(37,x.s|0)))}`);
+  const me=x.id===store.uid,et=part==='종합'&&isEter(x.id),medal=n<3?medalSvg(n):n+1,tk=et?{i:10,div:''}:part==='종합'?stTier(lbSt(x)):{i:Math.min(9,((x.parts||{})[part]||0)),div:''},
+    nm=et?'<span class="etn">이터널</span>':part==='종합'?stName(lbSt(x)):TIERS[tk.i].n,sub=(x.pk?'':'<span class="chip" style="font-size:10px;padding:1px 6px;margin-right:4px">구버전</span>')+(part==='종합'?`달성 ${x.sum|0}/${ACH_N} · 🔥 ${x.streak|0}일`:`${part} ${x.pk?((x.pk[part]|0)+'/'+ACH_P+'개'):TIERS[Math.min(9,(x.parts||{})[part]|0)].n} · ${stName(lbSt(x))}`);
   const act=Date.now()-(x.upd||0)<864e5*3;
   const sp=isSponsor(x.id)&&!isAdmDoc(x),ad=isAdmDoc(x);
   return `<div class="lbr ${me?'me':''}${et?' eter':''}${ad&&!et?' admr':''}${sp&&!et&&!ad?' spn':''}"${sp?` style="${spSty(x.id)}"`:''} data-act="cm-prof" data-u="${esc(x.id)}"><span class="lbn">${medal}</span><span class="lbe">${emblem(tk.i,34)}${lbOnline(x)?`<i class="lbdot ${lbOnline(x)}"></i>`:''}</span><span class="lbm"><b${ad?' class="admname"':x.nc&&SHOP_BY[x.nc]?` class="${ncCls(x.nc)}" style="${ncStyle(x.nc)}"`:sp?' class="spname"':''}>${ttTag(x.tt)}${ad?'<span class="admchip">🛠 제작자</span>':sp?spIc(x.id):''}${esc(String(x.nick).slice(0,12))}${me?' <span class="chip">나</span>':''}</b><span class="muted sm">${sub}</span>${lbStat(x)}</span><span class="lbp" style="color:${TIERS[tk.i].c}">${nm}</span>${C.admin&&!me?`<button class="x" data-act="cm-kick" data-u="${esc(x.id)}" data-n="${esc(String(x.nick).slice(0,12))}">✕</button>`:''}</div>`;
@@ -3537,7 +3589,7 @@ function pkCardSet(){
   ${b.all?'':`<div style="margin-top:12px"><div class="row between"><b style="font-size:14px">🚫 차단한 친구 <span class="muted sm">${b.ids.length}명</span></b><button class="btn sm" data-act="pk-blkpick">+ 차단하기</button></div>${L||'<div class="muted sm" style="margin-top:8px">차단한 친구가 없어요</div>'}</div>`}</div>`;
 }
 function pkPickHtml(){const b=pkB(),ppl=C.lb.filter(x=>x.id!==store.uid);
-  return `<h3>콕 찌르기 차단</h3><div class="muted sm" style="margin:-4px 0 10px">차단한 친구는 나를 찌를 수 없어요. 상대에게 차단했다고 알리지는 않아요.</div>${ppl.length?ppl.map(x=>{const on=b.ids.includes(x.id);return `<div class="li" data-act="pk-blktog" data-u="${esc(x.id)}"><span class="row" style="gap:10px">${emblem(stTier(Math.max(0,Math.min(37,x.s|0))).i,30)}<b>${esc(String(x.nick).slice(0,12))}</b></span><span class="btn sm ${on?'':'pri'}">${on?'차단됨':'차단'}</span></div>`}).join(''):'<div class="empty">랭킹에 참여한 친구가 없어요</div>'}<button class="btn big" style="margin-top:12px" data-act="modal-close">완료</button>`}
+  return `<h3>콕 찌르기 차단</h3><div class="muted sm" style="margin:-4px 0 10px">차단한 친구는 나를 찌를 수 없어요. 상대에게 차단했다고 알리지는 않아요.</div>${ppl.length?ppl.map(x=>{const on=b.ids.includes(x.id);return `<div class="li" data-act="pk-blktog" data-u="${esc(x.id)}"><span class="row" style="gap:10px">${emblem(stTier(lbSt(x)).i,30)}<b>${esc(String(x.nick).slice(0,12))}</b></span><span class="btn sm ${on?'':'pri'}">${on?'차단됨':'차단'}</span></div>`}).join(''):'<div class="empty">랭킹에 참여한 친구가 없어요</div>'}<button class="btn big" style="margin-top:12px" data-act="modal-close">완료</button>`}
 function pkSnap(a){PK.all=a;const me=store.uid;if(!me)return;let seen=0;try{seen=+localStorage.getItem(pkKey())||0}catch(e){}
   if(!seen)seen=Date.now()-864e5;
   const news=[];a.forEach(d=>{if(d.id===me)return;(Array.isArray(d.items)?d.items:[]).forEach(it=>{if(it&&it.to===me&&+it.ts>seen)news.push({from:d.id,nick:String(d.nick||'친구').slice(0,12),ts:+it.ts,m:String(it.m||'').slice(0,40)})})});
@@ -3668,7 +3720,7 @@ function dmUnread(){if(!DM.sub)return 0;const c=dmConvs();return Object.keys(c.c
 function dmNick(p){if(p===store.uid)return cnick()||'나';if(p===COACH)return COACH_NM;const x=C.lb.find(y=>y.id===p);if(x&&x.nick)return String(x.nick).slice(0,12);const d=DM.docs.find(d=>(d.s||d.id)===p&&d.nick);return d?String(d.nick).slice(0,12):'친구'}
 function dmTitle(k){if(!isG(k))return dmNick(k);const g=dmGroup(k);return g?g.n:'단체방'}
 function dmAvatar(p,sz){if(p===COACH){const ci=coachImg();return `<span class="dmav coachav" style="width:${sz}px;height:${sz}px">${ci?`<img src="${ci}" alt="">`:COACH_AV}<i class="lbdot on"></i></span>`}if(isG(p)){const g=dmGroup(p),ms=g?g.m.filter(u=>u!==store.uid).slice(0,2):[];const h=Math.round(sz*.66);return `<span class="dmav grp" style="width:${sz}px;height:${sz}px">${ms.map((u,i)=>`<span class="dmgi${i}" style="width:${h}px;height:${h}px">${dmAvatar(u,h)}</span>`).join('')}</span>`}
-  const x=C.lb.find(y=>y.id===p),i=x&&typeof x.s==='number'?stTier(Math.max(0,Math.min(37,x.s|0))).i:0,on=lbOnline({id:p});return `<span class="dmav" style="width:${sz}px;height:${sz}px">${emblem(i,sz-6)}${on?`<i class="lbdot ${on}"></i>`:''}</span>`}
+  const x=C.lb.find(y=>y.id===p),i=x&&typeof x.s==='number'?stTier(lbSt(x)).i:0,on=lbOnline({id:p});return `<span class="dmav" style="width:${sz}px;height:${sz}px">${emblem(i,sz-6)}${on?`<i class="lbdot ${on}"></i>`:''}</span>`}
 function dmAgo(ts){const d=(Date.now()-ts)/1000;if(d<60)return '방금';if(d<3600)return Math.floor(d/60)+'분';if(d<86400)return Math.floor(d/3600)+'시간';if(d<604800)return Math.floor(d/86400)+'일';const t=new Date(ts);return (t.getMonth()+1)+'/'+t.getDate()}
 function dmStatus(p){if(p===COACH)return DM.typing===COACH?'입력 중…':'AI 운동 코치 · 보통 바로 답해요';if(isG(p)){const g=dmGroup(p);if(!g)return '';const on=g.m.filter(u=>u!==store.uid&&lbOnline({id:u})).length;return `${g.m.length}명${on?` · ${on}명 활동 중`:''}`}
   const on=lbOnline({id:p});if(on==='wk')return '🏋️ 지금 운동 중';if(on)return '지금 활동 중';const o=PRES.on.find(y=>y.id===p);return o?`${dmAgo(+o.ts)} 전 활동`:''}
@@ -3719,7 +3771,7 @@ function dmInbox(){
   if(DM.err&&!DM.docs.length)return `<div class="dmempty"><b>메시지를 불러오지 못했어요</b><span>잠시 뒤 다시 열어주세요</span></div>`;
   const me=store.uid;
   if(DM.pick){const ppl=C.lb.filter(x=>x.id!==me),n=DM.sel.length;
-    return `<div class="dmsub">새 메시지 <span class="muted sm" style="font-weight:500">· 2명 이상 고르면 단체방</span></div>${ppl.length?ppl.map(x=>{const i=DM.sel.indexOf(x.id);return `<div class="dmrow" data-dm="psel" data-u="${esc(x.id)}">${dmAvatar(x.id,48)}<div class="dmrt"><b>${esc(String(x.nick).slice(0,12))}</b><span>${esc(dmStatus(x.id)||stName(Math.max(0,Math.min(37,x.s|0))))}</span></div><span class="dmck ${i>=0?'on':''}">${i>=0?'✓':''}</span></div>`}).join(''):'<div class="dmempty">랭킹에 참여한 친구가 아직 없어요</div>'}
+    return `<div class="dmsub">새 메시지 <span class="muted sm" style="font-weight:500">· 2명 이상 고르면 단체방</span></div>${ppl.length?ppl.map(x=>{const i=DM.sel.indexOf(x.id);return `<div class="dmrow" data-dm="psel" data-u="${esc(x.id)}">${dmAvatar(x.id,48)}<div class="dmrt"><b>${esc(String(x.nick).slice(0,12))}</b><span>${esc(dmStatus(x.id)||stName(lbSt(x)))}</span></div><span class="dmck ${i>=0?'on':''}">${i>=0?'✓':''}</span></div>`}).join(''):'<div class="dmempty">랭킹에 참여한 친구가 아직 없어요</div>'}
     ${n?`<div class="dmpickbar">${n>=2?`<input id="dmgname" maxlength="30" placeholder="단체방 이름 (선택)">`:''}<button class="btn pri" data-dm="pgo">${n>=2?`👥 ${n+1}명 단체방 만들기`:'채팅하기'}</button></div>`:''}`}
   const c=dmConvs(),rows=Object.entries(c.cv).map(([k,L])=>({k,L,last:L[L.length-1]})).filter(r=>r.last||isG(r.k)).sort((a,b)=>(b.k===COACH)-(a.k===COACH)||((b.last&&b.last.ts)||0)-((a.last&&a.last.ts)||0));
   if(!rows.length)return `<div class="dmempty"><div style="font-size:54px">💬</div><b>메시지를 보내보세요</b><span>친구와 운동 얘기를 나눠보세요</span><button class="btn pri" data-dm="new">메시지 보내기</button></div>`;
@@ -3744,13 +3796,13 @@ function dmSessLoad(mid){const m=dmFindMsg(mid);if(!m||!m.d)return;const dt=toda
 function dmAttOpen(tab){const v=$('#dmv');if(!v)return;let sh=$('#dmatt');if(!sh){sh=document.createElement('div');sh.id='dmatt';v.appendChild(sh)}
   const ss=[...S.sessions].filter(s=>s.items.length).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,15),rs=S.routines.slice(0,30);
   sh.innerHTML=`<div class="dmabg" data-dm="aclose"></div><div class="dmash"><div class="dmagrip"></div><div class="dmatabs"><button class="${tab==='sess'?'on':''}" data-dm="atab" data-v="sess">🏋️ 운동 기록</button><button class="${tab==='rt'?'on':''}" data-dm="atab" data-v="rt">📋 루틴</button><button class="${tab==='tier'?'on':''}" data-dm="atab" data-v="tier">🏅 티어표</button></div><div class="dmalist">${tab==='tier'?dmTierList():tab==='sess'?(ss.length?ss.map(s=>`<div class="dmarow" data-dm="asend" data-v="sess" data-id="${s.id}"><div><b>${esc(s.title||'운동')}</b><span>${shortDate(s.date)} · ${s.items.length}종목</span></div><i>보내기</i></div>`).join(''):'<div class="dmempty" style="padding:30px">운동 기록이 없어요</div>'):(rs.length?rs.map(r=>`<div class="dmarow" data-dm="asend" data-v="rt" data-id="${r.id}"><div><b>${esc(r.name||'루틴')}</b><span>${r.items.length}종목</span></div><i>보내기</i></div>`).join(''):'<div class="dmempty" style="padding:30px">저장된 루틴이 없어요</div>')}</div></div>`}
-function dmTierList(){const t=tierSnap(),oi=stTier(t.s).i;
-  return `<div class="dmarow" data-dm="asend" data-v="tier" data-id="all">${emblem(oi,34)}<div><b>전체 티어표</b><span>종합 ${esc(stName(t.s))} · 부위 ${t.parts.length}개</span></div><i>보내기</i></div>`+
+function dmTierList(){const t=tierSnap(),oi=stTier(t.s2).i;
+  return `<div class="dmarow" data-dm="asend" data-v="tier" data-id="all">${emblem(oi,34)}<div><b>전체 티어표</b><span>종합 ${esc(stName(t.s2))} · 부위 ${t.parts.length}개</span></div><i>보내기</i></div>`+
    t.parts.map(x=>`<div class="dmarow" data-dm="asend" data-v="tier" data-id="${esc(x.p)}">${emblem(x.i,34)}<div><b>${esc(pname(x.p))} 티어</b><span style="color:${TIERS[x.i].c}">${TIERS[x.i].n} · 달성 ${x.k|0}/${ACH_P}</span></div><i>보내기</i></div>`).join('')}
 function dmAttClose(){const sh=$('#dmatt');if(sh){sh.classList.add('out');setTimeout(()=>sh.remove(),220)}document.querySelectorAll('.dmb.held,.dmrow.held').forEach(x=>x.classList.remove('held'))}
 function dmAttSend(k,id){const p=DM.peer;if(!p)return;
   if(k==='sess'){const s=S.sessions.find(x=>x.id===id);if(!s)return;dmSend(p,'🏋️ 운동 기록: '+(s.title||'운동'),{k:'sess',d:dmPackSess(s)})}
-  else if(k==='tier'){const t=tierSnap();if(id==='all')dmSend(p,'🏅 티어표: 종합 '+stName(t.s),{k:'tier',d:{s:t.s,parts:t.parts}});else{const x=t.parts.find(y=>y.p===id);if(!x)return;dmSend(p,`🏅 ${pname(x.p)} 티어: ${TIERS[x.i].n}`,{k:'tier',d:{one:x.p,i:x.i,kk:x.k|0}})}}
+  else if(k==='tier'){const t=tierSnap();if(id==='all')dmSend(p,'🏅 티어표: 종합 '+stName(t.s2),{k:'tier',d:{s:t.s,s2:t.s2,parts:t.parts}});else{const x=t.parts.find(y=>y.p===id);if(!x)return;dmSend(p,`🏅 ${pname(x.p)} 티어: ${TIERS[x.i].n}`,{k:'tier',d:{one:x.p,i:x.i,kk:x.k|0}})}}
   else{const r=S.routines.find(x=>x.id===id);if(!r)return;dmSend(p,'📋 루틴: '+(r.name||'루틴'),{k:'rt',d:dmPackRt(r)})}
   dmAttClose()}
 /* 하트 */
@@ -3945,7 +3997,7 @@ function profHtml(m){
   if(m.self){try{x=Object.assign({},C.lb.find(y=>y.id===store.uid)||{},lbDoc(),{id:store.uid||'me'})}catch(e){}}
   if(m.u&&m.u===store.uid&&S.comm&&S.comm.on){try{x=Object.assign({},x||{},lbDoc(),{id:store.uid})}catch(e){}}
   if(!x)return `<h3 class="c">프로필</h3><div class="muted c" style="padding:16px 0">${m.u===store.uid?'커뮤니티에 참여하면 프로필이 생겨요.':'랭킹에 참여하지 않은 사람이에요.'}</div><div class="row" style="justify-content:center"><button class="btn" data-act="modal-close">닫기</button></div>`;
-  const me=!!m.self||x.id===store.uid,s=Math.max(0,Math.min(37,x.s|0)),et=isEter(x.id),tk=et?{i:10,div:''}:stTier(s),list=lbSorted('종합'),rank=list.findIndex(y=>y.id===x.id)+1;
+  const me=!!m.self||x.id===store.uid,s=lbSt(x),et=isEter(x.id),tk=et?{i:10,div:''}:stTier(s),list=lbSorted('종합'),rank=list.findIndex(y=>y.id===x.id)+1;
   const parts=LVP.map(p=>{const k=Math.max(0,Math.min(9,(x.parts||{})[p]|0));return `<div class="pfp"><span class="pfe">${emblem(k,26)}</span><span class="muted sm">${p}</span><b style="color:${TIERS[k].c}">${TIERS[k].n}</b></div>`}).join('');
   const rec=Object.entries(x.rec||{}).filter(([n,v])=>+v>0).slice(0,8).map(([n,v])=>{const e=S.exercises.find(y=>y.name===n);return `<div class="pfr"><span>${esc(String(n).replace(' (현재 단계)','').slice(0,20))}</span><b>${+v}${e&&uT(e.type)}</b></div>`}).join('');
   const sk=Array.isArray(x.sk)?x.sk:[0,0,0,0],top=(Array.isArray(x.top)?x.top:[]).map(t=>Array.isArray(t)?t:[t&&t.id,t&&t.l|0]).filter(t=>SKBY[t[0]]&&SKLV[t[1]]).map(t=>`<span class="chip" style="border:1px solid ${SKLV[t[1]][1]}66"><i class="skdot" style="background:${SKLV[t[1]][1]}"></i>${esc(SKBY[t[0]].n)}</span>`).join('');
@@ -4022,7 +4074,7 @@ function spBoxCheck(){if(!store.uid||TU)return;const n=spLeft();if(n>0&&n>SPB_SH
 /* 🪟 자동으로 뜨는 창 줄 세우기: 한 번에 하나씩, 순서대로 (겹쳐 뜨지 않게)
    순서: 📝 시험 응원 → 업데이트 안내 → 🎁 후원 선물 → ⚔️ 경쟁전 → 👉 콕 찌르기 → 🤝 팀 챌린지 */
 const PQ={q:[],idle:0};
-function popBusy(){return !!(U.modal||$('#pkov')||$('#duov')||$('#spbx')||$('#wciv')||$('#exmv')||$('#eterfx')||$('#shcf')||$('#dnty')||$('#tut')||$('#bdgv')||$('#coinhow')||$('#posev')||(WK&&WK.open))}
+function popBusy(){return !!(U.modal||$('#pkov')||$('#duov')||$('#spbx')||$('#wciv')||$('#exmv')||$('#eterfx')||$('#shcf')||$('#dnty')||$('#tut')||$('#bdgv')||$('#coinhow')||$('#posev')||$('#updv')||(WK&&WK.open))}
 function popQ(key,fn,pri){PQ.q=PQ.q.filter(x=>x.k!==key);PQ.q.push({k:key,fn,p:pri==null?50:pri,t:Date.now()});popPump()}
 function popPump(){if(popBusy()){PQ.idle=0;return}if(!PQ.q.length)return;if(!PQ.idle){PQ.idle=Date.now();return}if(Date.now()-PQ.idle<550)return;
   PQ.q.sort((a,b)=>a.p-b.p||a.t-b.t);const x=PQ.q.shift();PQ.idle=0;try{x.fn()}catch(e){}}
@@ -4090,7 +4142,7 @@ const duBase=ex=>{const t=today();return duAmt(ex,addDays(t,-14),addDays(t,-1))/
 function duGoal(exId,dk){const ex=duEx(exId),pd=Math.max(ex.min,duBase(ex)*1.1);const mn=String(dk)[0]==='m'?+String(dk).slice(1)||1:0;let g=mn?Math.max(Math.ceil(ex.min/3),pd*Math.min(1,.15+mn*.035)):pd*duDays(dk);return ex.u==='초'?Math.max(10,Math.round(g/10)*10):Math.max(1,Math.round(g))}
 const duDoc=u=>DU.docs[u]||{};
 const duNick=u=>{const x=C.lb.find(y=>y.id===u)||{},d=duDoc(u);return String(x.nick||d.nick||'친구').slice(0,12)};
-const duTi=u=>{if(isEter(u))return 10;if(u===store.uid){try{return stTier(overallTier(levelData()).s).i}catch(e){return 0}}const x=C.lb.find(y=>y.id===u);return x&&typeof x.s==='number'?stTier(Math.max(0,Math.min(37,x.s|0))).i:0};
+const duTi=u=>{if(isEter(u))return 10;if(u===store.uid){try{return stTier(overallTier(levelData()).s).i}catch(e){return 0}}const x=C.lb.find(y=>y.id===u);return x&&typeof x.s==='number'?stTier(lbSt(x)).i:0};
 function duOn(o,a){return a&&a.ok&&Date.now()<duEnd(o.dk,+a.ts)}
 function duBusy(u){const d=duDoc(u),now=Date.now();
   if(d.out&&d.out.id){const op=duDoc(d.out.to),a=op.ans&&op.ans.id===d.out.id?op.ans:null;if(a?duOn(d.out,a):now-(+d.out.ts)<864e5)return true}
@@ -4404,9 +4456,9 @@ function wcIntro(ch,goal,myQ,myTi,mon,sun,n){if($('#wciv'))return;const g=docume
   <button class="btn pri wcigo" data-act="wci-close">💪 다 같이 해보자!</button></div>`;document.body.appendChild(v);try{sfx('success')}catch(e){}}
 function wcIntroClose(){const v=$('#wciv'),g=$('#wcibg');if(v){v.classList.add('out');setTimeout(()=>v.remove(),320)}if(g){g.classList.add('out');setTimeout(()=>g.remove(),330)}}
 function wcCard(joined){const {mon,sun,ch}=wcWeek(),v=wcProg(),left=Math.round((parseD(sun)-parseD(today()))/864e5)+1;
-  let myTi=0;try{myTi=stTier(overallTier(levelData()).s).i}catch(e){}const tiOf=x=>x.id===store.uid?myTi:typeof x.s==='number'?stTier(Math.max(0,Math.min(37,x.s|0))).i:0;
-  const rows=C.lb.filter(x=>x.wc&&x.wc.w===mon&&x.wc.id===ch.id&&+x.wc.v>0&&x.id!==store.uid).map(x=>({id:x.id,nick:x.nick,s:x.s,tt:x.tt,v:+x.wc.v}));
-  if(joined&&v>0)rows.push({id:store.uid,nick:cnick(),s:(C.lb.find(x=>x.id===store.uid)||{}).s,tt:myTitle(),v});
+  let myTi=0;try{myTi=stTier(overallTier(levelData()).s).i}catch(e){}const tiOf=x=>x.id===store.uid?myTi:typeof x.s==='number'?stTier(lbSt(x)).i:0;
+  const rows=C.lb.filter(x=>x.wc&&x.wc.w===mon&&x.wc.id===ch.id&&+x.wc.v>0&&x.id!==store.uid).map(x=>({id:x.id,nick:x.nick,s:x.s,s2:x.s2,tt:x.tt,v:+x.wc.v}));
+  if(joined&&v>0)rows.push({id:store.uid,nick:cnick(),s:(C.lb.find(x=>x.id===store.uid)||{}).s,s2:(C.lb.find(x=>x.id===store.uid)||{}).s2,tt:myTitle(),v});
   rows.sort((a,b)=>b.v-a.v);
   const mem=C.lb.filter(x=>x.id!==store.uid&&((x.wc&&x.wc.w===mon)||(+x.upd||0)>Date.now()-14*864e5));
   const goal=wcRound(ch,Math.max(ch.b*3,mem.reduce((a,x)=>a+wcQuota(ch,tiOf(x)),0)+(joined?wcQuota(ch,myTi):0)));
@@ -4443,7 +4495,7 @@ function commView(){
   const posts=[];(botOn()?C.feed.concat(botFeed().filter(b=>!C.feed.some(x=>x.id===b.id))):C.feed).forEach(d=>(Array.isArray(d.posts)?d.posts:[]).forEach(p=>{if(p&&p.id)posts.push({uid:d.id,nick:d.nick||'?',p})}));
   posts.sort((a,b)=>(b.p.ts||0)-(a.p.ts||0));
   const feed=posts.slice(0,40).map(({uid,nick,p})=>{
-    const lbx=C.lb.find(x=>x.id===uid),tkn=lbx&&typeof lbx.s==='number'?stTier(Math.max(0,Math.min(37,lbx.s|0))).i:null,key=uid+':'+p.id,
+    const lbx=C.lb.find(x=>x.id===uid),tkn=lbx&&typeof lbx.s==='number'?stTier(lbSt(lbx)).i:null,key=uid+':'+p.id,
       likes=Object.values(C.likes).filter(a=>a.includes(key)).length,liked=(C.likes[store.uid]||[]).includes(key);
     const rt=p.kind==='routine';
     const its=(Array.isArray(p.items)?p.items:[]).slice(0,14).map(it=>{const rr=(Array.isArray(it.r)?it.r:[]).slice(0,12);return `<div class="cmit"><span>${esc(String(it.n||'').replace('스캠풀라','스캐풀라').slice(0,30))}</span><span class="muted">${rt?`${rr.length}세트 × ${(+rr[0]||0)}${it.t?'초':'회'}`:rr.map(v=>(+v||0)+(it.t?'초':'')).join(' · ')}</span></div>`}).join('');
@@ -4489,8 +4541,8 @@ function rkPostHtml(p){if(p.kind==='rkt'){const c=rkCol(p.rp,p.rkn),pl=rkPl(p.rk
   const ex=duEx(p.ex),r=p.r,lab=r==='w'?'승리':r==='d'?'무승부':'패배',pa=Math.round(p.me/p.mg*100),pb=Math.round(p.op/p.og*100);
   return `<div class="rkpost m ${r}"><div class="rkpr">${r==='w'?'🏆':r==='d'?'🤝':'💀'}<b>${lab}</b></div><div class="rkpi"><span class="muted sm">${p.rk?'🏅 랭크전':'🤝 친선전'} · ${ex.e} ${ex.n}</span><b>vs ${esc(p.on)}</b><span><b class="rkpa">${pa}%</b> : ${pb}%${p.rk&&p.rp!=null?` · <b class="${p.rp>=0?'rkup':'rkdn'}">${p.rp>=0?'+':''}${p.rp}점</b>`:''}</span></div>${p.rk&&p.rpp!=null?`<div class="rkpb sm">${rkB(p.rpp,p.pl==null?9:p.pl,40)}</div>`:''}</div>`}
 /* ---------- 공유 글쓰기 (한마디 + 부위별 티어) ---------- */
-function tierSnap(){const ld=levelData(),ov=overallTier(ld);return {s:ov.s,parts:LVP.map(p=>({p,i:ld[p].t.i,k:ld[p].k}))}}
-function tierPostHtml(p){const parts=(Array.isArray(p.parts)?p.parts:[]).filter(x=>LVP.includes(x.p)).slice(0,8),s=Math.max(0,Math.min(30,+p.s||0)),oi=stTier(s).i;
+function tierSnap(){const ld=levelData(),ov=overallTier(ld);return {s:stOld(ov.s),s2:ov.s,parts:LVP.map(p=>({p,i:ld[p].t.i,k:ld[p].k}))}}
+function tierPostHtml(p){const parts=(Array.isArray(p.parts)?p.parts:[]).filter(x=>LVP.includes(x.p)).slice(0,8),s=lbSt(p),oi=stTier(s).i;
   return `<div class="tpost"><div class="tpov">${emblem(oi,46)}<div><div class="muted sm">종합</div><b style="color:${TIERS[oi].c}">${esc(stName(s))}</b></div></div><div class="tpgrid">${parts.map(x=>{const i=Math.max(0,Math.min(TIERS.length-1,+x.i||0));return `<div class="tpc">${emblem(i,30)}<span>${esc(pname(x.p))}</span><b style="color:${TIERS[i].c}">${TIERS[i].n}</b></div>`}).join('')}</div></div>`}
 function cmcHtml(m){
   const K=m.kind,ph0={rkt:'경쟁전 티어 자랑 한마디 (예: 드디어 A 찍었다 ⚔️)',rkm:'이번 경쟁전 한마디 (예: 역전승 미쳤다 🔥)'},ph=ph0[K]||{sess:'오늘 운동 어땠나요? (예: 드디어 풀업 10개!)',routine:'이 루틴 소개 한마디 (예: 초보자 상체 루틴이에요)',tier:'티어표 자랑 한마디 (예: 등 골드 찍었다 🔥)',text:'자유롭게 한마디 남겨요 (최대 140자)'}[K];
@@ -4545,7 +4597,7 @@ async function cmtDel(u,id){
 function cmtHtml(key){
   const l=cmtsFor(key),open=!!C.open[key];
   if(!open)return '';
-  const rows=l.map(({u,nick,c})=>{const lbx=C.lb.find(x=>x.id===u),ti=lbx&&typeof lbx.s==='number'?stTier(Math.max(0,Math.min(37,lbx.s|0))).i:null;
+  const rows=l.map(({u,nick,c})=>{const lbx=C.lb.find(x=>x.id===u),ti=lbx&&typeof lbx.s==='number'?stTier(lbSt(lbx)).i:null;
     const d=new Date(c.ts||0),tm=`${d.getMonth()+1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
     return `<div class="cmc">${ti!=null?`<span class="lbe" style="width:22px;height:22px">${emblem(ti,22)}</span>`:''}<div style="flex:1;min-width:0"><b>${esc(String(nick).slice(0,12))}</b> <span class="muted sm">${tm}</span><div class="cmct">${esc(String(c.t||'').slice(0,200))}</div></div>${u===store.uid||C.admin?`<button class="x" data-act="cmt-del" data-u="${esc(u)}" data-i="${esc(c.id)}">✕</button>`:''}</div>`}).join('');
   const inp=S.comm&&S.comm.on?`<div class="row cmin"><input class="inp" maxlength="200" placeholder="댓글 달기…" data-bind="cmt" data-k="${esc(key)}" value="${esc(C.txt[key]||'')}"><button class="btn pri sm" data-act="cmt-add" data-k="${esc(key)}">등록</button></div>`:`<div class="muted sm" style="padding:6px 2px">참여하면 댓글을 달 수 있어요</div>`;
@@ -4815,7 +4867,7 @@ const SKN=[
  ['hp12b','하프 레이 플란체','strad',['hp12'],'h','한쪽 다리를 펴거나 무릎만 살짝 편 중간 단계','어드밴스드 턱에서 다리를 조금씩 펴요','','hp'],
  ['hp14','스트래들 플란체','strad',['hp12b'],'h','다리를 벌린 채 몸을 수평으로','다리를 넓게 벌릴수록 쉬워요','스트래들 플란체','hp'],
  ['hp15','풀 플란체','full',['hp14'],'h','몸 전체를 일직선으로 띄워요','골반을 말고 다리를 모아요','풀 플란체','hp',1],
- ['hp16','플란체 푸쉬업','ppu',['hp15','hp13'],'r','풀 플란체 자세로 푸쉬업','최정상급 기술, 부상에 주의','','hp',1],
+ ['hp16','플란체 푸쉬업','ppu',['hp15'],'r','풀 플란체 자세로 푸쉬업','최정상급 기술, 부상에 주의','','hp',1],
 
  ['vph1','파이크 홀드','pike',[],'h','엉덩이를 높이 든 ㅅ자 자세로 버텨요','어깨로 바닥을 밀어 귀 옆에 팔을','','vp'],
  ['vp1','파이크 푸쉬업','pike',['vph1'],'r','엉덩이를 들어 어깨로 미는 푸쉬업','머리가 손 앞쪽 삼각형 꼭짓점으로','파이크 푸쉬업','vp'],
@@ -4911,7 +4963,18 @@ const SKN=[
  ['vl9','머슬업 네거티브','mu',['vl7'],'r','봉 위에서 천천히 내려와요','전환 구간을 느리게','머슬업 네거티브','vl'],
  ['vl10','머슬업','mu',['vl9'],'r','당긴 뒤 봉 위로 넘어가요','손목을 봉 위로 빠르게 돌려요','머슬업','vl',1],
  ['vl11','원암 풀업 네거티브','pull',['vlt'],'r','한 팔로 천천히 내려와요','반대 손으로 손목을 보조해도 OK','','vl'],
- ['vl12','원암 풀업','pull',['vl11'],'r','한 팔로 끌어 올려요','몸통 회전을 최소로','','vl',1]
+ ['vl12','원암 풀업','pull',['vl11'],'r','한 팔로 끌어 올려요','몸통 회전을 최소로','','vl',1],
+ /* ➕ 튜토리얼에서 많이 쓰는 중간 단계 (핸드스탠드 · 플란체 · 엘싯 · 원암 푸쉬업 · 머슬업) */
+ ['vph0','크로우 포즈','frog',['vph1'],'h','무릎을 팔꿈치 바깥에 얹고 몸을 앞으로 기울여 발을 띄워요','시선은 손보다 앞, 손가락으로 바닥을 눌러요','','vp'],
+ ['vpbw','등 벽 핸드스탠드','hsw',['vp3'],'h','벽을 등지고 차올라 발뒤꿈치만 벽에 대고 버텨요','배꼽을 당겨 허리가 꺾이지 않게, 발을 하나씩 떼 봐요','','vp'],
+ ['hp9b','플란체 린 30초','lean',['hp9'],'h','어깨를 손보다 앞에 둔 채 30초 이상 버텨요','팔꿈치를 잠그고 날개뼈를 벌려요(프로트랙션)','플란체 린','hp'],
+ ['hp6a','원암 플랭크','plank',['hp5'],'h','푸쉬업 자세에서 한 손을 떼고 버텨요','다리를 넓게, 골반이 돌아가지 않게','','hp'],
+ ['csl','시티드 레그 리프트','tuckl',['c6'],'r','앉아서 손을 엉덩이 옆에 짚고 편 다리를 들어 올려요','엘싯에 꼭 필요한 압축(컴프레션) 힘을 길러요','','core'],
+ ['c8s','스트래들 엘싯','onel',['c7'],'h','다리를 벌린 채 편 다리로 버텨요','다리를 벌릴수록 쉬워요, 무릎을 펴요','','core'],
+ ['vlsw','킵 스윙','hang',['vl1'],'r','매달린 채 몸을 할로우↔아치로 앞뒤 흔들어요','어깨로 봉을 눌렀다 당기며 리듬을 타요','','vl'],
+ ['vlfg','폴스 그립 행','hang',['vl4'],'h','손목을 봉 위로 걸친 폴스 그립으로 매달려요','손바닥 아랫부분을 봉 위에 올려요','','vl'],
+ ['vlsd','스트레이트 바 딥스','dip',['vl7'],'r','봉 위에서 몸을 앞으로 기울이며 딥스','머슬업 마지막 구간을 미리 연습해요','','vl'],
+ ['vljm','점프 머슬업','mu',['vlsd'],'r','낮은 봉에서 점프로 반동을 받아 봉 위로 넘어가요','전환 구간 감각을 익혀요','','vl']
 
 ].map(a=>({id:a[0],n:a[1],k:a[2],rq:a[3],t:a[4],d:a[5],tip:a[6],ex:a[7]||a[1],c:a[8],fin:!!a[9]}));
 const SKBY={};SKN.forEach(x=>SKBY[x.id]=x);
@@ -4985,7 +5048,7 @@ const SKG=skLayout(SKN,SKCAT,['hp','vp','hl','vl'],['core','legs']),SKGE=skLayou
 const skTree=m=>(m||skMode())==='easy'?{N:SKE,G:SKGE,C:SKCAT_E,e:1}:{N:SKN,G:SKG,C:SKCAT,e:0};
 function skSvg(mode){
   const T=skTree(mode),SKN=T.N,SKCAT=T.C,lv=skLevels(),{P,lab,W,H}=T.G,R=22;let e='',n='',t='';
-  SKN.forEach(x=>x.rq.forEach(r=>{const a=P[r],b=P[x.id],dx=b.x-a.x,dy=b.y-a.y,L=Math.hypot(dx,dy)||1,ux=dx/L,uy=dy/L;
+  SKN.forEach(x=>x.rq.forEach(r=>{if(!SKBY[r]||SKBY[r].c!==x.c)return;const a=P[r],b=P[x.id],dx=b.x-a.x,dy=b.y-a.y,L=Math.hypot(dx,dy)||1,ux=dx/L,uy=dy/L;
     const x1=a.x+ux*(R+3),y1=a.y+uy*(R+3),x2=b.x-ux*(R+3),y2=b.y-uy*(R+3),mx=(x1+x2)/2,my=(y1+y2)/2,on=lv[r].lv>=2;
     e+=`<line class="ske ${on?'on':''}" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/><path class="ska ${on?'on':''}" d="M${(mx+ux*4).toFixed(1)} ${(my+uy*4).toFixed(1)}L${(mx-ux*3-uy*3).toFixed(1)} ${(my-uy*3+ux*3).toFixed(1)}L${(mx-ux*3+uy*3).toFixed(1)} ${(my-uy*3-ux*3).toFixed(1)}Z"/>`}));
   SKN.forEach(x=>{const p=P[x.id],s=lv[x.id],col=SKLV[s.lv][1];
@@ -5058,12 +5121,23 @@ const lvFromXP=xp=>Math.max(1,Math.floor((1+Math.sqrt(1+.08*xp))/2));
 const ACH={
  '가슴':[['hp0',15],['hp00',10],['hp1',12],['hp2',5],['hp2',10],['hpw',10],['hp2',20],['vp11',3],['hp3',10],['hp4',12],['vp11',8],['hp5',5],['hp2',35],['vp11',15],['hpt',5],['hp6',6],['hp6b',3],['hp7',5]],
  '등':[['vl1',20],['hl0',12],['hl1',10],['vla',15],['hl2',8],['vl2',10],['vlb',6],['vl3',3],['vlc',10],['vl4',3],['hl2',15],['vl4',8],['hlf',10],['vl5',10],['vlw',6],['vl4',15],['vl7',5],['vl10',3]],
- '어깨':[['vph1',20],['vp1',5],['vph2',3],['vp1',10],['vp3',20],['vp2',8],['vp3',45],['vph3',10],['hp10',15],['vph4',10],['hp9',20],['vp4',5],['vph6',5],['vp5',5],['vp7',10],['hp11',10],['vp6',5],['vp8',3]],
+ '어깨':[['vph1',20],['vp1',5],['vph2',3],['vp1',10],['vp3',20],['vp2',8],['vp3',45],['vph3',10],['hp10',15],['vph4',10],['hp9',20],['vp4',5],['hp11',10],['vph6',5],['vp5',5],['vp7',10],['vp6',5],['vp8',3]],
  '하체':[['l0',15],['l1',15],['l3',15],['l5',20],['lw',45],['l1',30],['l2',10],['lsu',12],['lj',10],['lsl',10],['l4',8],['l4',15],['l9',3],['l7b',5],['l6',3],['l7',5],['l8',3],['l10',3]],
  '팔':[['vpd0',10],['hp00',15],['hp3',3],['vp10',3],['hl2',10],['vp11',5],['hp3',8],['vl5',5],['hp3',15],['vp11',12],['vl5',10],['hl3',5],['vp12',3],['vl8',3],['vp13',3],['vlt',3],['vl11',3],['vl12',1]],
  '복근':[['c0',20],['c00',20],['c1',30],['cs',30],['c2',20],['c3b',10],['c1',60],['ca',15],['c6a',15],['c3',10],['c2',45],['c6',10],['c4',6],['cw',6],['c7',10],['c8',10],['c10',5],['c9',3]]
 };
 const ACH_N=Object.values(ACH).reduce((a,L)=>a+L.length,0),ACH_P=18;
+/* 🪜 징검다리: 다음 조건이 너무 멀 때 사이에 작은 목표를 둬요. 하나씩 깰 때마다 달성 점수가 조금씩 올라가요
+   ACHB[부위][k] = k번째 조건(0부터) 바로 전 작은 목표들 */
+const ACHB={
+ '가슴':{7:[['vp9',20],['vp10',3]],10:[['vp11',5]],11:[['hp3',15],['hp5',2]],12:[['hp2',25],['hp2',30]],13:[['vp11',12]],14:[['hp5',8],['hpt',2]],15:[['hp6a',15],['hp6',3]],16:[['hp6',10],['hp6b',1]],17:[['hp7',1],['hp7',3]]},
+ '등':{9:[['vl3',5],['vl4',1]],11:[['vl4',5]],13:[['vl5',6]],15:[['vl4',10],['vl4',12]],16:[['vlsw',10],['vl7',2]],17:[['vlsd',5],['vlfg',15],['vljm',3],['vl9',3],['vl10',1]]},
+ '어깨':{4:[['vp3',10]],6:[['vp3',30]],8:[['vph0',10],['hp10',5]],9:[['vph4',5]],10:[['hp9',10]],12:[['hp9b',30],['hp11',3],['hp11',6]],13:[['vpbw',20],['vph5',5],['vph6',2]],15:[['vp7',5]],16:[['vp6',2]],17:[['vp7',20],['vp8',1]]},
+ '하체':{12:[['l9',1]],13:[['l7',3],['l7b',2]],14:[['l6',1]],16:[['l8',1]],17:[['l10',1]]},
+ '팔':{12:[['vp11',15],['vp12',1]],13:[['vlw',8],['vl8',1]],14:[['vp13',1]],15:[['vlt',1]],16:[['vl11',1]],17:[['vl11',5]]},
+ '복근':{11:[['c6',5]],12:[['c4',3]],14:[['csl',10],['c7',5]],15:[['c8s',5],['c8',5]],16:[['c10',2]],17:[['c8',20],['c9',1]]}
+};
+const fmtN=v=>{v=Math.round(v*10)/10;return Number.isInteger(v)?String(v):v.toFixed(1)};
 /* 부위 티어: 조건 2개마다 한 티어 (18개 = 챌린저) */
 const partTier=k=>Math.min(9,Math.floor(k*9/ACH_P));
 const goalUnit=m=>{const x=SKBY[m[0]];return x&&x.t==='h'?'초':'회'};
@@ -5077,19 +5151,27 @@ function levelData(excl){
   const mv=m=>{const x=SKBY[m[0]];if(!x)return 0;const man=(x.t==='h'?[0,2,6,12]:[0,1,3,6])[sl[x.id].lv]||0;return Math.max(man,x.ex?(best[x.ex]||0):0)},o={};
   /* 위쪽 단계를 해냈으면 그 아래 단계는 모두 달성으로 쳐요 */
   LVP.forEach(p=>{const L=ACH[p];let k=0;for(let j=L.length-1;j>=0;j--)if(mv(L[j])>=L[j][1]){k=j+1;break}
-    const g=k<L.length?L[k]:null,cur=g?mv(g):0;
-    const ti=partTier(k);o[p]={t:{i:ti,t:TIERS[ti],div:''},goal:g,cur,p:g?Math.min(1,cur/g[1]):1,k,mv}});
+    const B=(ACHB[p]||{})[k]||[],bd=B.filter(m=>mv(m)>=m[1]).length,nb=B.find(m=>mv(m)<m[1]),sub=B.length?bd/(B.length+1):0;
+    const gm=k<L.length?L[k]:null,g=nb||gm,cur=g?mv(g):0;
+    const ti=partTier(k);o[p]={t:{i:ti,t:TIERS[ti],div:''},goal:g,gmain:gm,cur,p:g?Math.min(1,cur/g[1]):1,k,sub,bd,bn:B.length,mini:!!nb,mv}});
   return o;
 }
 /* 내 티어: 달성한 조건 개수(최대 ACH_N개)로 정해져요. 아이언~다이아몬드는 IV~I 구간이 있어요 */
-const OVT=(()=>{const a=[];for(let i=0;i<=30;i++){let v=Math.round(ACH_N*Math.pow(i/30,1.35));if(i&&v<=a[i-1])v=a[i-1]+1;a.push(v)}a[30]=ACH_N;return a})();
-const stTier=st=>st<28?{i:Math.floor(st/4),div:DIVN[st%4]}:{i:st-21,div:''};
+/* 종합 티어 37단계: 아이언~그랜드마스터는 IV~I, 챌린저는 하나 · 다이아몬드부터는 한 계단씩 고르게 (예전보다 기준이 낮아지기만 해요) */
+const OVT0=(()=>{const a=[];for(let i=0;i<=30;i++){let v=Math.round(ACH_N*Math.pow(i/30,1.35));if(i&&v<=a[i-1])v=a[i-1]+1;a.push(v)}a[30]=ACH_N;return a})();
+const OVX=36;
+const OVT=(()=>{const a=OVT0.slice(0,24),lo=OVT0[24],hi=ACH_N;for(let i=24;i<=OVX;i++)a.push(Math.round((lo+(hi-lo)*(i-24)/(OVX-24))*10)/10);return a})();
+const stTier=st=>st<28?{i:Math.floor(st/4),div:DIVN[st%4]}:st<OVX?{i:7+Math.floor((st-28)/4),div:DIVN[(st-28)%4]}:{i:9,div:''};
+/* 다른 사람 기기(예전 버전)와 맞추기: lb의 s는 예전 31단계, s2가 새 37단계 */
+const stOld=st=>st<28?st:st<32?28:st<OVX?29:30;
+const stFromOld=st=>st<28?st:st===28?28:st===29?32:OVX;
+const lbSt=x=>x?(x.s2!=null?Math.max(0,Math.min(OVX,x.s2|0)):stFromOld(Math.max(0,Math.min(30,x.s|0)))):0;
 const stName=st=>{const o=stTier(st);return TIERS[o.i].n+(o.div?' '+o.div:'')};
 function overallTier(ld){
-  ld=ld||levelData();const sum=LVP.reduce((a,p)=>a+ld[p].k,0);
-  let st=0;OVT.forEach((v,k)=>{if(sum>=v)st=k});
+  ld=ld||levelData();const sum=Math.round(LVP.reduce((a,p)=>a+ld[p].k+(ld[p].sub||0),0)*100)/100;
+  let st=0;OVT.forEach((v,k)=>{if(sum>=v-1e-9)st=k});
   const o=stTier(st),lo=OVT[st],nx=OVT[st+1];
-  return {i:o.i,t:TIERS[o.i],div:o.div,s:st,sum,p:st>=30?1:(sum-lo)/(nx-lo),left:st>=30?0:nx-sum,nl:st>=30?'':stName(st+1)};
+  return {i:o.i,t:TIERS[o.i],div:o.div,s:st,sum,p:st>=OVX?1:(sum-lo)/(nx-lo),left:st>=OVX?0:Math.round((nx-sum)*10)/10,nl:st>=OVX?'':stName(st+1)};
 }
 const lvColor=l=>l>=20?'#ffd60a':l>=15?'#bf5af2':l>=10?'#0a84ff':l>=5?'#30d158':'#8e8e93';
 function lvBadges(ld){
@@ -5108,21 +5190,21 @@ function forecastData(){
   let gain=ov.sum-base,span=Math.max(7,win);
   if(gain<=0&&age>28){const b2=sumAt(ymd(new Date(dOf(first)-864e5)));gain=ov.sum-b2;span=Math.max(7,age)}
   const rate=gain/span;
-  const eta=st=>{if(st>30)return null;const need=OVT[st]-ov.sum;if(need<=0)return {st,d:0};if(rate<=0)return {st,d:Infinity};return {st,d:Math.ceil(need/rate)}};
-  const tg=[];if(ov.s<30){tg.push(eta(ov.s+1));const cur=stTier(ov.s).i;let k=ov.s+1;while(k<=30&&stTier(k).i===cur)k++;if(k<=30&&k!==ov.s+1)tg.push(eta(k));
-    let k2=k+1;while(k2<=30&&stTier(k2).i===stTier(k).i)k2++;if(k2<=30)tg.push(eta(k2));if(!tg.some(x=>x.st===30))tg.push(eta(30))}
+  const eta=st=>{if(st>OVX)return null;const need=OVT[st]-ov.sum;if(need<=0)return {st,d:0};if(rate<=0)return {st,d:Infinity};return {st,d:Math.ceil(need/rate)}};
+  const tg=[];if(ov.s<OVX){tg.push(eta(ov.s+1));const cur=stTier(ov.s).i;let k=ov.s+1;while(k<=OVX&&stTier(k).i===cur)k++;if(k<=OVX&&k!==ov.s+1)tg.push(eta(k));
+    let k2=k+1;while(k2<=OVX&&stTier(k2).i===stTier(k).i)k2++;if(k2<=OVX)tg.push(eta(k2));if(!tg.some(x=>x.st===OVX))tg.push(eta(OVX))}
   return {ov,rate,hist,tg:tg.filter(Boolean),win,age,gain};
 }
 const fcWhen=d=>{if(d===Infinity)return '지금 속도로는 어려워요';if(d===0)return '이미 달성!';if(d>365*3)return '3년 이상';const t=new Date(Date.now()+d*864e5);
   const rel=d<14?`${d}일 후`:d<70?`약 ${Math.round(d/7)}주 후`:d<730?`약 ${Math.round(d/30)}개월 후`:`약 ${(d/365).toFixed(1)}년 후`;return `${rel} · ${t.getFullYear()!==new Date().getFullYear()?t.getFullYear()+'년 ':''}${t.getMonth()+1}월${d<70?' '+t.getDate()+'일':''}`};
 function fcChart(F){
   const H=F.hist,W=300,Ht=130,pl=8,pr=8,pt=10,pb=18;if(H.length<2)return '';
-  const fin=F.tg.filter(x=>x.d!==Infinity&&x.d>0),goal=fin.filter(x=>x.d<=365&&x.st<30)[1]||fin.filter(x=>x.d<=365)[0]||fin[0];
+  const fin=F.tg.filter(x=>x.d!==Infinity&&x.d>0),goal=fin.filter(x=>x.d<=365&&x.st<OVX)[1]||fin.filter(x=>x.d<=365)[0]||fin[0];
   const dEnd=goal?Math.min(goal.d,365):0,t0=dOf(H[0].t).getTime(),tN=Date.now()+dEnd*864e5;
   const vMax=Math.max(goal?OVT[goal.st]:F.ov.sum,F.ov.sum)+1,vMin=Math.max(0,Math.min(...H.map(h=>h.v))-1);
   const X=t=>pl+(t-t0)/(tN-t0||1)*(W-pl-pr),Y=v=>pt+(1-(v-vMin)/(vMax-vMin||1))*(Ht-pt-pb);
   const pts=H.map(h=>[X(dOf(h.t).getTime()),Y(h.v)]);
-  let g='',ly=1e9;const seen=new Set();for(let st=0;st<=30;st++){const v=OVT[st];if(v<vMin||v>vMax)continue;const ti=stTier(st).i;if(seen.has(ti)&&!(goal&&st===goal.st))continue;if(Math.abs(ly-Y(v))<11)continue;ly=Y(v);seen.add(ti);
+  let g='',ly=1e9;const seen=new Set();for(let st=0;st<=OVX;st++){const v=OVT[st];if(v<vMin||v>vMax)continue;const ti=stTier(st).i;if(seen.has(ti)&&!(goal&&st===goal.st))continue;if(Math.abs(ly-Y(v))<11)continue;ly=Y(v);seen.add(ti);
     g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${TIERS[ti].c}" stroke-opacity=".35" stroke-dasharray="2 4"/><text x="${W-pr}" y="${Y(v)-3}" text-anchor="end" fill="${TIERS[ti].c}" style="font-size:9px">${stName(st)}</text>`}
   const last=pts[pts.length-1];
   const proj=goal?`<path d="M${last[0]} ${last[1]}L${X(tN)} ${Y(F.ov.sum+F.rate*dEnd)}" stroke="${TIERS[stTier(goal.st).i].c}" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/><circle cx="${X(tN)}" cy="${Y(F.ov.sum+F.rate*dEnd)}" r="4" fill="${TIERS[stTier(goal.st).i].c}"/>`:'';
@@ -5133,9 +5215,9 @@ function forecastCard(){
   const head=`<div class="ctitle">이 속도라면 언제<br>어떤 티어가 될까?</div>`;
   if(!F)return `<div class="card">${head}<div class="empty">운동을 기록하면 티어 도달 시점을 예측해 드려요</div></div>`;
   const wk=F.rate*7,rateTx=F.rate>0?`최근 ${F.win<28?F.age+'일':'4주'} 동안 조건 <b>${F.gain}개</b> 달성 · 주당 약 <b>${wk>=1?wk.toFixed(1):wk.toFixed(2)}개</b>`:'최근 4주 동안 새로 달성한 조건이 없어요';
-  const rows=F.tg.map(x=>{const ti=stTier(x.st).i,big=ti!==F.ov.i;return `<div class="fcr${big?' big':''}"><span>${emblem(ti,big?30:24)}</span><div style="flex:1;min-width:0"><b style="color:${TIERS[ti].c}">${stName(x.st)}</b><div class="muted sm">달성 ${OVT[x.st]}개 · 앞으로 ${Math.max(0,OVT[x.st]-F.ov.sum)}개</div></div><div class="fcw">${fcWhen(x.d)}</div></div>`}).join('');
+  const rows=F.tg.map(x=>{const ti=stTier(x.st).i,big=ti!==F.ov.i;return `<div class="fcr${big?' big':''}"><span>${emblem(ti,big?30:24)}</span><div style="flex:1;min-width:0"><b style="color:${TIERS[ti].c}">${stName(x.st)}</b><div class="muted sm">달성 ${fmtN(OVT[x.st])}개 · 앞으로 ${fmtN(Math.max(0,OVT[x.st]-F.ov.sum))}개</div></div><div class="fcw">${fcWhen(x.d)}</div></div>`}).join('');
   const first=F.tg.find(x=>x.d!==Infinity&&x.d>0&&stTier(x.st).i!==F.ov.i);
-  const hl=F.ov.s>=30?'이미 최고 티어예요! 👑':first?`지금 속도라면 <b style="color:${TIERS[stTier(first.st).i].c}">${fcWhen(first.d).split(' · ')[0]}</b> <b style="color:${TIERS[stTier(first.st).i].c}">${TIERS[stTier(first.st).i].n}</b>가 돼요`:F.rate>0?'곧 다음 단계예요':'조건을 하나씩 달성하면 예측이 시작돼요';
+  const hl=F.ov.s>=OVX?'이미 최고 티어예요! 👑':first?`지금 속도라면 <b style="color:${TIERS[stTier(first.st).i].c}">${fcWhen(first.d).split(' · ')[0]}</b> <b style="color:${TIERS[stTier(first.st).i].c}">${TIERS[stTier(first.st).i].n}</b>가 돼요`:F.rate>0?'곧 다음 단계예요':'조건을 하나씩 달성하면 예측이 시작돼요';
   return `<div class="card">${head}<div class="fchl">${hl}</div><div class="muted sm c">${rateTx}</div>${fcChart(F)}<div>${rows}</div><div class="muted sm c" style="margin-top:8px;line-height:1.5">최근 달성 속도가 그대로 이어진다고 보고 계산했어요.<br>위 티어일수록 조건이 어려워져서 실제로는 더 걸릴 수 있어요.</div></div>`;
 }
 function muscleCard(){
@@ -5145,7 +5227,7 @@ function muscleCard(){
     return `<div style="padding:10px 0;border-top:1px solid var(--line)"><div class="row" style="gap:10px;align-items:center"><span style="flex-shrink:0">${emblem(t.i,30)}</span><div style="flex:1;min-width:0"><div class="row between sm" style="gap:8px"><span style="white-space:nowrap"><b style="color:${t.t.c}">${tierName(t)}</b> ${pname(p)}</span><span class="muted" style="text-align:right">${d.goal?`다음 · ${esc(goalLabel(d.goal))}`:'최고 티어!'}</span></div><div class="bar" style="margin-top:5px"><div style="width:${Math.max(3,d.p*100)}%;background:linear-gradient(90deg,${t.t.c2},${t.t.c})"></div></div>${d.goal?`<div class="muted sm" style="margin-top:3px">내 최고 ${d.cur}${goalUnit(d.goal)} / ${d.goal[1]}${goalUnit(d.goal)}</div>`:''}</div></div>
     <div style="margin:8px 0 0 48px"><div class="muted sm">${r.none?'🔥 회복도 · 기록 없음':`🔥 회복도 ${r.pct}% · ${r.days===0?'오늘':r.days+'일 전'} ${r.n}세트`}</div>${r.none?'':`<div class="bar" style="margin-top:4px"><div style="width:${Math.max(3,r.pct)}%;background:${recColor(r.pct).replace(/,[\d.]+\)$/,',1)')}"></div></div>`}</div></div>`}).join('');
   return `<div class="card"><div class="ctitle">내 근육은 어느 티어고<br>지금 얼마나 불타고 있을까?</div><div class="muted sm c" style="margin:-8px 0 6px">색은 회복도, 배지는 부위별 티어예요</div>${bodySvg(rd,ld)}<div style="margin:6px 14px 0"><div class="grad"></div><div class="row between sm muted" style="margin-top:6px"><span>회복도 ${mn}%</span><span>100%</span></div></div>
-  <div class="ovt" data-act="rank-open"><div class="c" style="display:flex;justify-content:center">${emblem(ov.i,64)}</div><div class="c" style="font-weight:800;font-size:19px;color:${ov.t.c}">${tierName(ov)}</div><div class="muted sm c">${ov.s>=30?'최고 티어!':`${ov.nl}까지 달성 ${ov.left}개`} · 조건 보기 ›</div></div>
+  <div class="ovt" data-act="rank-open"><div class="c" style="display:flex;justify-content:center">${emblem(ov.i,64)}</div><div class="c" style="font-weight:800;font-size:19px;color:${ov.t.c}">${tierName(ov)}</div><div class="muted sm c">${ov.s>=OVX?'최고 티어!':`${ov.nl}까지 달성 ${fmtN(ov.left)}개`} · 조건 보기 ›</div></div>
   <div>${rows}</div><button class="btn big tshare" data-act="cm-tier">📤 티어표 공유하기</button><div class="muted sm c" style="margin-top:8px;line-height:1.5">기술 트리의 기술을 목표 횟수·시간만큼 한 세트에 해내면 부위 티어가 올라가요. 기록이 없는 기술은 기술 트리에서 단계를 직접 정하면 반영돼요. 회복도는 마지막 운동일과 세트 수로 계산한 추정치예요.</div></div>`;
 }
 
@@ -5185,7 +5267,7 @@ function emblem(i,sz){
 }
 function halo(i,st,sz){
   if(i===10)return eterHalo(sz);
-  const t=TIERS[i],lv=Math.min(1,(st||0)/30),ho=(.22+i*.075+lv*.08).toFixed(2);
+  const t=TIERS[i],lv=Math.min(1,(st||0)/OVX),ho=(.22+i*.075+lv*.08).toFixed(2);
   let h=`<div class="hg"></div>`;
   if(i>=2)h+=`<div class="hg2"></div>`;
   if(i>=4)h+=`<div class="hg2 b"></div>`;
@@ -5219,7 +5301,7 @@ function eterHalo(sz){let st='';for(let i=0;i<22;i++){const a=i*2.4+.3,r=58+((i*
   return `<div class="ehalo"><div class="eglow"></div><div class="erays"></div><div class="eaur"></div><div class="ering"><i></i><i></i></div><div class="ering b"><i></i></div><div class="estars">${st}</div>${eterEmb(sz)}</div>`}
 const ETC={lb:null,u:-1,d:'',id:null};
 function eterList(){const me=store.uid,s7=addDays(today(),-6),s30=addDays(today(),-29);let L=C.lb.filter(x=>x&&x.nick);
-  if(me&&S.comm&&S.comm.on){try{const ov=overallTier(),si=streakInfo(),dn=[...si.done];L=L.filter(x=>x.id!==me).concat([{id:me,nick:cnick(),s:ov.s,sum:ov.sum,wd:dn.sort().pop()||'',d30:dn.filter(d=>d>=s30).length,days:si.total}])}catch(e){}}
+  if(me&&S.comm&&S.comm.on){try{const ov=overallTier(),si=streakInfo(),dn=[...si.done];L=L.filter(x=>x.id!==me).concat([{id:me,nick:cnick(),s:stOld(ov.s),s2:ov.s,sum:ov.sum,wd:dn.sort().pop()||'',d30:dn.filter(d=>d>=s30).length,days:si.total}])}catch(e){}}
   return L.filter(x=>(x.s|0)>=30&&x.wd&&x.wd>=s7&&!(window.FB_MODE&&String(x.id).startsWith('bot_'))).sort((a,b)=>(b.sum|0)-(a.sum|0)||(b.d30|0)-(a.d30|0)||(b.days|0)-(a.days|0)||String(a.id).localeCompare(String(b.id)))}
 function eterId(){if(ETC.lb===C.lb&&ETC.u===S.updated&&ETC.d===today())return ETC.id;let id=null;try{const L=eterList();id=L.length?L[0].id:null}catch(e){}Object.assign(ETC,{lb:C.lb,u:S.updated,d:today(),id});return id}
 const isEter=u=>!!u&&eterId()===u;
@@ -5245,11 +5327,11 @@ function mysEmb(sz){const id='my'+(++EMB_E),W='M6 14C-2 8-9 11-13 20C-8 19-5 21-
   <text x="24" y="37" text-anchor="middle" font-family="'Arial Black',system-ui,sans-serif" font-weight="900" style="font-size:24px;fill:#d9d0ff" stroke="rgba(0,0,0,.6)" stroke-width="1" paint-order="stroke">?</text></svg>`}
 function rankBar(){
   const ov=overallTier(),et=isEter(store.uid);
-  return `<div class="rank" data-act="rank-open"><span class="rk-e">${emblem(et?10:ov.i,36)}</span><div class="rk-m"><div class="rk-t"><b style="color:${ov.t.c}">${et?'<span class="etn">이터널</span>':tierName(ov)}</b><span>${ov.s>=30?'최고 티어!':`${ov.nl}까지 달성 ${ov.left}개`}</span></div><div class="bar"><div style="width:${Math.max(4,Math.min(100,ov.p*100))}%;background:linear-gradient(90deg,${ov.t.c2},${ov.t.c})"></div></div></div><span class="muted">›</span></div>`+rkHomeHtml();
+  return `<div class="rank" data-act="rank-open"><span class="rk-e">${emblem(et?10:ov.i,36)}</span><div class="rk-m"><div class="rk-t"><b style="color:${ov.t.c}">${et?'<span class="etn">이터널</span>':tierName(ov)}</b><span>${ov.s>=OVX?'최고 티어!':`${ov.nl}까지 달성 ${fmtN(ov.left)}개`}</span></div><div class="bar"><div style="width:${Math.max(4,Math.min(100,ov.p*100))}%;background:linear-gradient(90deg,${ov.t.c2},${ov.t.c})"></div></div></div><span class="muted">›</span></div>`+rkHomeHtml();
 }
 /* 랭크업 도전: 다음 티어까지 남은 개수만큼, 가장 가까운 승급 조건 운동으로 일지를 만들어요 */
 function rankPlan(){
-  const ld=levelData(),ov=overallTier(ld);if(ov.s>=30)return {ov,items:[]};
+  const ld=levelData(),ov=overallTier(ld);if(ov.s>=OVX)return {ov,items:[]};
   const c=LVP.map(p=>{const d=ld[p];if(!d.goal)return null;const x=SKBY[d.goal[0]];if(!x)return null;return {p,x,v:d.goal[1],cur:d.cur,r:d.goal[1]?Math.min(1,d.cur/d.goal[1]):0,k:d.k}}).filter(Boolean)
     .sort((a,b)=>b.r-a.r||a.k-b.k);
   const pick=c.slice(0,Math.max(1,Math.min(ov.left,c.length))),m={};
@@ -5258,7 +5340,7 @@ function rankPlan(){
 }
 function rankChallenge(){
   const P=rankPlan(),ov=P.ov;
-  if(!P.items.length){toast(ov.s>=30?'이미 최고 티어예요!':'도전할 조건이 없어요');return}
+  if(!P.items.length){toast(ov.s>=OVX?'이미 최고 티어예요!':'도전할 조건이 없어요');return}
   const title=`<${ov.nl} 승급 심사>`,dt=today();
   let s=S.sessions.find(x=>x.date===dt&&x.title===title);
   if(s){toast('오늘 만든 승급 심사 일지가 있어요')}
@@ -5280,14 +5362,16 @@ function rankChBtn(){
 function rankModal(){
   const ld=levelData(),ov=overallTier(ld);
   const det=LVP.map(p=>{const d=ld[p],L=ACH[p];
-    const rows=L.map((m,k)=>{const ok=k<d.k,cur=k===d.k,ti=partTier(k+1),up=ti>partTier(k);return `<div class="rk ${ok?'ok':cur?'now':'lock'}" style="padding:6px 6px"><span>${emblem(ti,24)}</span><div style="flex:1;min-width:0"><b style="color:${TIERS[ti].c};font-size:14px">${k+1}단계${up?` · ${TIERS[ti].n} 승급`:''}</b><div class="muted sm">${esc(goalLabel(m))}${cur?` · 내 최고 ${d.cur}${goalUnit(m)}`:''}</div></div>${ok?'<span class="ok">✓</span>':cur?'<span class="chip">도전 중</span>':'<span class="muted">🔒</span>'}</div>`}).join('');
-    return `<details class="tdet"><summary><span>${emblem(d.t.i,28)}</span><div style="flex:1;min-width:0"><div><b>${pname(p)}</b> <b style="color:${d.t.t.c}">${tierName(d.t)}</b></div><div class="muted sm">${d.goal?`다음 · ${esc(goalLabel(d.goal))}`:'최고 티어 달성!'}</div></div><span class="muted tdc">⌄</span></summary><div style="padding:2px 0 8px">${rows}</div></details>`}).join('');
-  const tbl=TIERS.slice(0,10).map((t,i)=>{const dv=i<7,sts=dv?[0,1,2,3].map(d=>i*4+d):[i+21];return `<div class="rk" style="padding:6px 6px"><span>${emblem(i,22)}</span><div style="flex:1;min-width:0"><b style="color:${t.c};font-size:14px">${t.n}</b><div class="muted sm">${sts.map(x=>`${dv?DIVN[x%4]+' ':''}${OVT[x]}개`).join(' · ')}</div></div></div>`}).join('')+(isEter(store.uid)?`<div class="rk" style="padding:6px 6px"><span>${emblem(10,22)}</span><div style="flex:1;min-width:0"><b class="etn" style="font-size:14px">이터널</b><div class="muted sm">챌린저 중 단 한 명 · 지금은 당신이에요 👑</div></div></div>`:`<div class="rk rkmys" style="padding:6px 6px" data-act="mys-tap"><span>${mysEmb(28)}</span><div style="flex:1;min-width:0"><b style="font-size:14px;color:#b9b3d6;letter-spacing:2px">? ? ?</b><div class="muted sm">챌린저를 달성 시…</div></div></div>`);
+    const rows=L.map((m,k)=>{const ok=k<d.k,cur=k===d.k,ti=partTier(k+1),up=ti>partTier(k),B=(ACHB[p]||{})[k]||[];
+      const mini=B.map(b=>{const dn=ok||d.mv(b)>=b[1],nw=!dn&&cur&&d.goal===b;return `<div class="rk mini ${dn?'ok':nw?'now':'lock'}"><span class="mst">🪜</span><div style="flex:1;min-width:0"><span class="muted sm">${esc(goalLabel(b))}${nw?` · 내 최고 ${d.mv(b)}${goalUnit(b)}`:''}</span></div>${dn?'<span class="ok">✓</span>':nw?'<span class="chip">지금 여기</span>':''}</div>`}).join('');
+      return mini+`<div class="rk ${ok?'ok':cur?'now':'lock'}" style="padding:6px 6px"><span>${emblem(ti,24)}</span><div style="flex:1;min-width:0"><b style="color:${TIERS[ti].c};font-size:14px">${k+1}단계${up?` · ${TIERS[ti].n} 승급`:''}</b><div class="muted sm">${esc(goalLabel(m))}${cur?` · 내 최고 ${d.mv(m)}${goalUnit(m)}`:''}</div></div>${ok?'<span class="ok">✓</span>':cur?'<span class="chip">도전 중</span>':'<span class="muted">🔒</span>'}</div>`}).join('');
+    return `<details class="tdet"><summary><span>${emblem(d.t.i,28)}</span><div style="flex:1;min-width:0"><div><b>${pname(p)}</b> <b style="color:${d.t.t.c}">${tierName(d.t)}</b></div><div class="muted sm">${d.goal?`${d.mini?'🪜 작은 목표':'다음'} · ${esc(goalLabel(d.goal))}`:'최고 티어 달성!'}</div></div><span class="muted tdc">⌄</span></summary><div style="padding:2px 0 8px">${rows}</div></details>`}).join('');
+  const tbl=TIERS.slice(0,10).map((t,i)=>{const dv=i<9,sts=i<7?[0,1,2,3].map(d=>i*4+d):i<9?[0,1,2,3].map(d=>28+(i-7)*4+d):[OVX];return `<div class="rk" style="padding:6px 6px"><span>${emblem(i,22)}</span><div style="flex:1;min-width:0"><b style="color:${t.c};font-size:14px">${t.n}</b><div class="muted sm">${sts.map(x=>`${dv?stTier(x).div+' ':''}${fmtN(OVT[x])}개`).join(' · ')}</div></div></div>`}).join('')+(isEter(store.uid)?`<div class="rk" style="padding:6px 6px"><span>${emblem(10,22)}</span><div style="flex:1;min-width:0"><b class="etn" style="font-size:14px">이터널</b><div class="muted sm">챌린저 중 단 한 명 · 지금은 당신이에요 👑</div></div></div>`:`<div class="rk rkmys" style="padding:6px 6px" data-act="mys-tap"><span>${mysEmb(28)}</span><div style="flex:1;min-width:0"><b style="font-size:14px;color:#b9b3d6;letter-spacing:2px">? ? ?</b><div class="muted sm">챌린저를 달성 시…</div></div></div>`);
   const et=isEter(store.uid);
   return `<h3 class="c">내 티어</h3>${halo(et?10:ov.i,ov.s,92)}<div class="c" style="font-size:22px;font-weight:800;color:${ov.t.c}">${et?'<span class="etn">ETERNAL · 이터널</span><div><span class="etchip">👑 앱 전체에 단 한 명</span></div>':tierName(ov)}</div>
-  <div class="muted sm c" style="margin:4px 0 8px;line-height:1.6">아래 조건을 한 세트에 달성할 때마다<br>달성 개수가 올라가고, 개수에 따라 티어가 정해져요.<br><b style="color:var(--ink)">달성 ${ov.sum} / ${ACH_N}개</b></div>
+  <div class="muted sm c" style="margin:4px 0 8px;line-height:1.6">아래 조건을 한 세트에 달성할 때마다<br>달성 개수가 올라가고, 개수에 따라 티어가 정해져요.<br><b style="color:var(--ink)">달성 ${fmtN(ov.sum)} / ${ACH_N}개</b></div>
   <div class="bar" style="margin:0 6px"><div style="width:${Math.max(4,ov.p*100)}%;background:linear-gradient(90deg,${ov.t.c2},${ov.t.c})"></div></div>
-  <div class="muted sm c" style="margin:6px 0 10px">${ov.s>=30?'최고 티어예요!':`${ov.nl}까지 달성 ${ov.left}개`}</div>
+  <div class="muted sm c" style="margin:6px 0 10px">${ov.s>=OVX?'최고 티어예요!':`${ov.nl}까지 달성 ${fmtN(ov.left)}개`}</div>
   ${rankChBtn()}
   <div class="rklist" style="max-height:46vh"><details class="tdet"><summary><span style="font-size:22px">🏅</span><div style="flex:1"><b>티어별 필요 달성 개수</b></div><span class="muted tdc">⌄</span></summary><div style="padding:2px 0 8px">${tbl}</div></details>${det}</div>
   <div class="row" style="justify-content:center;margin-top:14px"><button class="btn pri" data-act="modal-close">닫기</button></div>`;
@@ -5318,7 +5402,7 @@ function showCelebrate(s,sec,pre){
   const burst=Array.from({length:28},(_,i)=>{const a=i/28*Math.PI*2+Math.random()*.2,d=110+Math.random()*130;return `<b style="--bx:${(Math.cos(a)*d).toFixed(0)}px;--by:${(Math.sin(a)*d).toFixed(0)}px;--bd:${(Math.random()*.15).toFixed(2)}s"></b>`}).join('');
   const rows=parts.map((p,i)=>{const a=after[p],b=before[p],up=a.k>b.k,from=up?0:b.p*100;
     return `<div class="cp" style="--i:${i}"><div class="row between sm" style="gap:8px"><span style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap">${emblem(a.t.i,20)}<b style="color:${a.t.t.c}">${tierName(a.t)}</b> ${pname(p)} ${up?'<em class="lvup">TIER UP!</em>':''}</span><b style="color:${up?'var(--ok)':'var(--mute)'};font-size:12.5px;text-align:right">${up?`🎯 ${esc(goalLabel(b.goal))} 달성!`:(a.goal?`${esc(goalLabel(a.goal))} · ${a.cur}/${a.goal[1]}`:'최고 티어!')}</b></div><div class="bar"><div data-w="${Math.max(3,a.p*100)}" style="width:${from}%;background:linear-gradient(90deg,${a.t.t.c2},${a.t.t.c})"></div></div></div>`}).join('');
-  const nxLine=tNow.s>=30?'최고 티어!':`${tNow.nl}까지 달성 ${tNow.left}개`;
+  const nxLine=tNow.s>=OVX?'최고 티어!':`${tNow.nl}까지 달성 ${fmtN(tNow.left)}개`;
   fx.innerHTML=`<div class="cel"><div class="rays"></div><div class="cglow"></div><div class="confetti">${conf}</div><div class="burst">${burst}</div>
   <div class="cscroll"><div class="cbox">
    <div class="medal"><svg viewBox="0 0 120 120"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3a8"/><stop offset=".45" stop-color="#ffd60a"/><stop offset="1" stop-color="#ff9500"/></linearGradient></defs><circle cx="60" cy="60" r="52" fill="url(#mg)" stroke="rgba(255,255,255,.8)" stroke-width="3"/><circle cx="60" cy="60" r="41" fill="none" stroke="rgba(160,90,0,.45)" stroke-width="2.5"/><path d="M60 28l9.5 20 22 3-16 15.2 4 21.8L60 77.5 40.5 88l4-21.8L28.5 51l22-3z" fill="#fff" opacity=".95"/></svg><span class="shine"></span></div>
@@ -5382,7 +5466,7 @@ function showRankUp(from,to){
     <div class="rings"><i></i><i></i><i></i></div>
     <div class="rparts">${parts}</div><div class="rembers">${embers}</div>
     <div class="rstage"><div class="remb old">${emblem(from.i,150)}</div><div class="remb new">${emblem(to.i,200)}</div></div>
-    <div class="rtxt"><div class="rlab">${tierUp?'TIER UP':'RANK UP'}</div><div class="rname">${esc(tierName(to))}</div><div class="rdiv">${esc(tierName(from))} <span>→</span> ${esc(tierName(to))}</div><div class="rsub">달성 ${to.sum} / ${ACH_N}개</div></div>
+    <div class="rtxt"><div class="rlab">${tierUp?'TIER UP':'RANK UP'}</div><div class="rname">${esc(tierName(to))}</div><div class="rdiv">${esc(tierName(from))} <span>→</span> ${esc(tierName(to))}</div><div class="rsub">달성 ${fmtN(to.sum)} / ${ACH_N}개</div></div>
     <div class="ruflash"></div>
     <button class="btn pri big rbtn" data-cel="close">계속하기</button></div></div>`;
   fx.classList.add('show');
@@ -6243,7 +6327,7 @@ document.addEventListener('click',e=>{
     case 'pk-blkpick':openModal({type:'pkblk'});break;
     case 'pk-blktog':{const on=!pkB().ids.includes(d.u);pkBlock(d.u,on);renderModal();break}
     case 'pk-send':if(d.u)pkSend(d.u,d.v);break;
-    case 'cm-prof':if(d.u){const x=C.lb.find(y=>y.id===d.u);if(isEter(d.u))sfx('eterOpen');else if(x)rankSfx(stTier(Math.max(0,Math.min(37,x.s|0))).i);openModal({type:'prof',u:d.u})}break;
+    case 'cm-prof':if(d.u){const x=C.lb.find(y=>y.id===d.u);if(isEter(d.u))sfx('eterOpen');else if(x)rankSfx(stTier(lbSt(x)).i);openModal({type:'prof',u:d.u})}break;
     case 'cm-biosave':{S.comm=Object.assign({},S.comm||{},{bio:String(U.cmBio!=null?U.cmBio:(S.comm&&S.comm.bio)||'').trim().slice(0,60)});save();commSync(true);const x=C.lb.find(y=>y.id===store.uid);if(x)x.bio=S.comm.bio;if(U.modal)renderModal();else renderView(false);toast('소개를 저장했어요');break}
     case 'tut-replay':tutStart();break;
     case 'pres-refresh':presPull().then(presAdmin);break;
@@ -6264,6 +6348,8 @@ document.addEventListener('click',e=>{
     case 'cal-next':{U.calM++;if(U.calM>11){U.calM=0;U.calY++}render(true);break}
     case 'cal-day':{U.date=d.d;document.querySelectorAll('.cal .d').forEach(b=>b.classList.toggle('sel',b.dataset.d===d.d));const c=$('#calsel');c.innerHTML=calSelHtml();c.classList.remove('swap');void c.offsetWidth;c.classList.add('swap');break}
     case 'po-open':{const s0=wsess(),it0=s0&&s0.items[W.idx],j0=it0?it0.sets.findIndex(x=>!x.done):-1;poOpen(d.v,j0>=0?{sid:s0.id,i:W.idx,j:j0}:null);break}
+    case 'upd-next':if(UPD.i>=APP_SLIDES.length-1)updClose();else updGo(UPD.i+1);break;
+    case 'upd-prev':updGo(UPD.i-1);break;
     case 'po-x':poClose();break;
     case 'po-k':if(PO_KIND[d.v]){PO.kind=d.v;document.querySelectorAll('.pochips button').forEach(b=>b.classList.toggle('on',b.dataset.v===d.v));const tp=$('#potip');if(tp)tp.innerHTML='📱 '+PO_TIP[d.v];PO.st.e=null;poReset();PO.msg='';poMsg('몸 전체가 화면에 들어오게 서 주세요',null)}break;
     case 'po-flip':PO.face=PO.face==='user'?'environment':'user';poCam().catch(()=>toast('카메라를 바꿀 수 없어요',true));break;
