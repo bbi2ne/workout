@@ -1031,6 +1031,25 @@ nav [data-v="comm"]{position:relative}.navdm{position:absolute;top:4px;left:calc
 .stk-s{font-size:13px;color:var(--mute);margin-top:3px}
 .stk-btn{margin-left:auto;flex-shrink:0}
 .wk7{display:flex;justify-content:space-between;margin-top:12px}
+.wd.ex:not(.done) i{border-color:rgba(255,214,10,.65);background:rgba(255,214,10,.1);font-size:14px}
+.cal .d.ex::before{content:'📝';position:absolute;right:-4px;top:-5px;font-size:12px;z-index:2;transform:rotate(12deg)}.cal .d.ex:not(.sel):not(.fire){box-shadow:inset 0 0 0 1.5px rgba(255,214,10,.55)}
+.exbn{display:flex;align-items:center;gap:10px;margin-top:12px;padding:10px 12px;border-radius:14px;background:linear-gradient(110deg,rgba(255,214,10,.13),rgba(100,210,255,.08));border:1px solid rgba(255,214,10,.28)}
+.exbn.on{background:linear-gradient(110deg,rgba(255,143,177,.16),rgba(255,214,10,.1));border-color:rgba(255,143,177,.4)}
+.exbi{font-size:24px;animation:exwig 2.4s ease-in-out infinite}.exbn b{display:block;font-size:14.5px}.exbn em{font-style:normal;color:#ffd60a;font-weight:900;margin-left:2px}.exbn span{font-size:12px;opacity:.75}
+.card.exc{padding:4px 14px 14px}.card.exc .exbn{margin-top:10px}
+#exmv{position:fixed;inset:0;z-index:1660;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:shcfbg .3s ease-out both}
+#exmv.out{animation:shcfbgo .28s ease-in both}#exmv.out .exmb{animation:shcfout .26s ease-in both}
+.exmb{position:relative;width:min(330px,88vw);padding:24px 18px 16px;border-radius:26px;text-align:center;background:linear-gradient(170deg,rgba(40,36,22,.98),rgba(20,20,26,.98));border:1px solid rgba(255,214,10,.4);box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 40px rgba(255,214,10,.12);overflow:hidden;animation:shcfin .5s cubic-bezier(.22,1.25,.36,1) both}
+.exic{font-size:64px;line-height:1;display:inline-block;animation:expop .7s .1s cubic-bezier(.22,1.7,.36,1) both,exwig 2.4s .8s ease-in-out infinite}
+.exsch{margin-top:8px;font-size:12.5px;font-weight:700;letter-spacing:1px;opacity:.6}
+.exbig{font-size:44px;font-weight:900;line-height:1.1;margin:2px 0 6px;background:linear-gradient(90deg,#ffd60a,#ff9f0a,#ffd60a);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shcfin .5s .2s cubic-bezier(.22,1.4,.36,1) both,exshine 3s 1s linear infinite}
+.exmsg{font-size:14.5px;line-height:1.6;opacity:.9}
+.exds{display:flex;justify-content:center;gap:6px;margin-top:14px}.exds span{display:flex;flex-direction:column;align-items:center;gap:1px;width:52px;padding:6px 0;border-radius:12px;background:rgba(255,255,255,.05);font-size:11px;opacity:.75}.exds span b{font-size:13.5px}
+.exds span.on{background:rgba(255,214,10,.2);color:#ffd60a;opacity:1;box-shadow:0 0 0 1.5px rgba(255,214,10,.6)}.exds span.done{opacity:.4;text-decoration:line-through}
+.exfx{position:absolute;left:50%;top:60px;width:0;height:0;pointer-events:none}.exfx i{position:absolute;width:7px;height:7px;border-radius:2px;background:var(--c);opacity:0;animation:shburst 1s var(--d) cubic-bezier(.15,.8,.3,1) both}
+@keyframes expop{0%{transform:scale(.2) rotate(-25deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes exwig{0%,100%{transform:rotate(0)}8%{transform:rotate(-10deg)}16%{transform:rotate(8deg)}24%{transform:rotate(0)}}
+@keyframes exshine{to{background-position:-200% 0}}
 .wd{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11.5px;color:var(--mute);flex:1}
 .wd i{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;font-weight:700;border:1.5px solid var(--line);transition:background .3s,border-color .3s}
 .wd.done i{background:linear-gradient(160deg,#ff9f0a,#ff453a);border-color:transparent;color:#fff}
@@ -1978,7 +1997,7 @@ function norm(o){
    if(Object.keys(map).length){const fix=id=>{let k=0;while(map[id]&&k++<5)id=map[id];return id};
      b.exercises=b.exercises.filter(x=>!map[x.id]);[...routines,...sessions].forEach(r=>(r.items||[]).forEach(i=>{i.exId=fix(i.exId)}))}}
   b.routines=routines;b.sessions=sessions;b.body=Array.isArray(o.body)?o.body:[];
-  b.eterMe=o.eterMe?1:0;b.abSeen=Array.isArray(o.abSeen)?o.abSeen.slice(-80):[];b.abAdm=+o.abAdm||0;b.spons=Array.isArray(o.spons)?o.spons.filter(x=>typeof x==='string').slice(0,200):[];b.spbox=o.spbox&&typeof o.spbox==='object'?Object.fromEntries(Object.entries(o.spbox).filter(([k,v])=>typeof k==='string'&&(v|0)>0).map(([k,v])=>[k,Math.min(99,v|0)])):{};b.spons.forEach(u=>{if(!(b.spbox[u]>0))b.spbox[u]=1});b.spGot=Array.isArray(o.spGot)?[...new Set(o.spGot.map(x=>x|0).filter(x=>x>=0&&x<10))]:[];b.spOpen=Math.max(0,o.spOpen|0);b.botRk=o.botRk&&typeof o.botRk==='object'?o.botRk:{};b.coin=Math.max(0,o.coin|0);if(Array.isArray(o.bdSeen))b.bdSeen=o.bdSeen.filter(x=>typeof x==='string');if(typeof o.memPaid==='string')b.memPaid=o.memPaid;if(Array.isArray(o.donLog))b.donLog=o.donLog.slice(-50);if(Array.isArray(o.skSeen))b.skSeen=o.skSeen.filter(x=>typeof x==='string');b.gem=Math.max(0,o.gem|0);b.inv=Array.isArray(o.inv)?[...new Set(o.inv.filter(x=>typeof x==='string'))]:[];b.coinK=o.coinK&&typeof o.coinK==='object'?o.coinK:{};if(o.gemK&&typeof o.gemK==='object')b.gemK=o.gemK;if(o.tstGift)b.tstGift=1;b.coinDay=o.coinDay&&o.coinDay.d?o.coinDay:null;b.nc=typeof o.nc==='string'?o.nc:'';b.pbg=typeof o.pbg==='string'?o.pbg:'';b.rk=o.rk&&typeof o.rk==='object'?o.rk:{p:0,w:0,l:0,d:0,n:0,st:0,v2:1};if(!b.rk.v2){b.rk.p=rkConv(b.rk.p);b.rk.v2=1;(Array.isArray(o.duHist)?o.duHist:[]).forEach(h=>{if(h&&h.rk&&h.rpp!=null){h.rpp=rkConv(h.rpp);h.ra=Math.floor(rkConv(h.ra*100)/100);h.rb=Math.floor(rkConv(h.rb*100)/100)}})}b.updated=o.updated||0;b.rest=o.rest>0?Math.round(o.rest):60;b.vol=typeof o.vol==='number'&&o.vol>=0&&o.vol<=100?Math.round(o.vol):50;b.restDays=Array.isArray(o.restDays)?o.restDays:[];b.restDates=Array.isArray(o.restDates)?o.restDates:[];b.skillDone=o.skillDone&&typeof o.skillDone==='object'?o.skillDone:{};b.tutDone=o.tutDone?1:0;b.brk={pl:o.brk&&(o.brk.pl==='f'||o.brk.pl==='c')?o.brk.pl:'s'};b.skMode=o.skMode==='easy'?'easy':'basic';b.bm=Array.isArray(o.bm)?o.bm.filter(x=>typeof x==='string').slice(0,200):[];b.pin=typeof o.pin==='string'?o.pin.slice(0,40):'';b.wcDone=typeof o.wcDone==='string'?o.wcDone:'';b.wcSeen=typeof o.wcSeen==='string'?o.wcSeen:'';b.wcWinSeen=typeof o.wcWinSeen==='string'?o.wcWinSeen:'';b.titles=o.titles&&typeof o.titles==='object'&&!Array.isArray(o.titles)?o.titles:{};b.title=typeof o.title==='string'?o.title:'';b.wcAt=o.wcAt&&o.wcAt.w?o.wcAt:null;b.duRec=o.duRec&&typeof o.duRec==='object'?{w:o.duRec.w|0,l:o.duRec.l|0,d:o.duRec.d|0}:{w:0,l:0,d:0};b.duHist=Array.isArray(o.duHist)?o.duHist.slice(0,30):[];b.duCur=o.duCur&&o.duCur.id?o.duCur:null;b.wcN=Math.max(0,o.wcN|0);b.frame=typeof o.frame==='string'?o.frame.slice(0,12):'none';b.dmMute=Array.isArray(o.dmMute)?o.dmMute.filter(x=>typeof x==='string').slice(-100):[];b.dmHide=Array.isArray(o.dmHide)?o.dmHide.filter(x=>typeof x==='string').slice(-100):[];b.pkBlock={all:!!(o.pkBlock&&o.pkBlock.all),ids:o.pkBlock&&Array.isArray(o.pkBlock.ids)?o.pkBlock.ids.filter(x=>typeof x==='string').slice(0,50):[]};b.asym=o.asym&&typeof o.asym==='object'?{side:['L','R'].includes(o.asym.side)?o.asym.side:'',c:Array.isArray(o.asym.c)?o.asym.c.filter(x=>typeof x==='string').slice(0,8):[],m:o.asym.m==='s'?'s':'f'}:{};b.prof=o.prof&&typeof o.prof==='object'&&!Array.isArray(o.prof)?{exp:String(o.prof.exp||''),age:+o.prof.age||'',h:+o.prof.h||''}:{};b.skLv=o.skLv&&typeof o.skLv==='object'&&!Array.isArray(o.skLv)?o.skLv:{};b.goal=o.goal||'planche';b.sound=o.sound!==false;b.seeded=!!o.seeded;b.bgm=o.bgm!==false;b.bgmv=typeof o.bgmv==='number'&&o.bgmv>=0&&o.bgmv<=100?Math.round(o.bgmv):45;b.comm=o.comm&&typeof o.comm==='object'?{on:!!o.comm.on,nick:String(o.comm.nick||'').slice(0,12),bio:String(o.comm.bio||'').slice(0,60)}:{on:false,nick:'',bio:''};b.cmdDone=Array.isArray(o.cmdDone)?o.cmdDone.slice(-200):[];b.sugDone=Array.isArray(o.sugDone)?o.sugDone.slice(-300):[];b.sugg=(Array.isArray(o.sugg)?o.sugg:[]).filter(x=>x&&x.id&&x.ex&&!b.sugDone.includes(x.id));
+  b.eterMe=o.eterMe?1:0;b.abSeen=Array.isArray(o.abSeen)?o.abSeen.slice(-80):[];b.abAdm=+o.abAdm||0;b.spons=Array.isArray(o.spons)?o.spons.filter(x=>typeof x==='string').slice(0,200):[];b.spbox=o.spbox&&typeof o.spbox==='object'?Object.fromEntries(Object.entries(o.spbox).filter(([k,v])=>typeof k==='string'&&(v|0)>0).map(([k,v])=>[k,Math.min(99,v|0)])):{};b.spons.forEach(u=>{if(!(b.spbox[u]>0))b.spbox[u]=1});b.spGot=Array.isArray(o.spGot)?[...new Set(o.spGot.map(x=>x|0).filter(x=>x>=0&&x<10))]:[];b.spOpen=Math.max(0,o.spOpen|0);b.botRk=o.botRk&&typeof o.botRk==='object'?o.botRk:{};b.coin=Math.max(0,o.coin|0);if(Array.isArray(o.bdSeen))b.bdSeen=o.bdSeen.filter(x=>typeof x==='string');if(typeof o.exSeen==='string')b.exSeen=o.exSeen;if(typeof o.memPaid==='string')b.memPaid=o.memPaid;if(Array.isArray(o.donLog))b.donLog=o.donLog.slice(-50);if(Array.isArray(o.skSeen))b.skSeen=o.skSeen.filter(x=>typeof x==='string');b.gem=Math.max(0,o.gem|0);b.inv=Array.isArray(o.inv)?[...new Set(o.inv.filter(x=>typeof x==='string'))]:[];b.coinK=o.coinK&&typeof o.coinK==='object'?o.coinK:{};if(o.gemK&&typeof o.gemK==='object')b.gemK=o.gemK;if(o.tstGift)b.tstGift=1;b.coinDay=o.coinDay&&o.coinDay.d?o.coinDay:null;b.nc=typeof o.nc==='string'?o.nc:'';b.pbg=typeof o.pbg==='string'?o.pbg:'';b.rk=o.rk&&typeof o.rk==='object'?o.rk:{p:0,w:0,l:0,d:0,n:0,st:0,v2:1};if(!b.rk.v2){b.rk.p=rkConv(b.rk.p);b.rk.v2=1;(Array.isArray(o.duHist)?o.duHist:[]).forEach(h=>{if(h&&h.rk&&h.rpp!=null){h.rpp=rkConv(h.rpp);h.ra=Math.floor(rkConv(h.ra*100)/100);h.rb=Math.floor(rkConv(h.rb*100)/100)}})}b.updated=o.updated||0;b.rest=o.rest>0?Math.round(o.rest):60;b.vol=typeof o.vol==='number'&&o.vol>=0&&o.vol<=100?Math.round(o.vol):50;b.restDays=Array.isArray(o.restDays)?o.restDays:[];b.restDates=Array.isArray(o.restDates)?o.restDates:[];b.skillDone=o.skillDone&&typeof o.skillDone==='object'?o.skillDone:{};b.tutDone=o.tutDone?1:0;b.brk={pl:o.brk&&(o.brk.pl==='f'||o.brk.pl==='c')?o.brk.pl:'s'};b.skMode=o.skMode==='easy'?'easy':'basic';b.bm=Array.isArray(o.bm)?o.bm.filter(x=>typeof x==='string').slice(0,200):[];b.pin=typeof o.pin==='string'?o.pin.slice(0,40):'';b.wcDone=typeof o.wcDone==='string'?o.wcDone:'';b.wcSeen=typeof o.wcSeen==='string'?o.wcSeen:'';b.wcWinSeen=typeof o.wcWinSeen==='string'?o.wcWinSeen:'';b.titles=o.titles&&typeof o.titles==='object'&&!Array.isArray(o.titles)?o.titles:{};b.title=typeof o.title==='string'?o.title:'';b.wcAt=o.wcAt&&o.wcAt.w?o.wcAt:null;b.duRec=o.duRec&&typeof o.duRec==='object'?{w:o.duRec.w|0,l:o.duRec.l|0,d:o.duRec.d|0}:{w:0,l:0,d:0};b.duHist=Array.isArray(o.duHist)?o.duHist.slice(0,30):[];b.duCur=o.duCur&&o.duCur.id?o.duCur:null;b.wcN=Math.max(0,o.wcN|0);b.frame=typeof o.frame==='string'?o.frame.slice(0,12):'none';b.dmMute=Array.isArray(o.dmMute)?o.dmMute.filter(x=>typeof x==='string').slice(-100):[];b.dmHide=Array.isArray(o.dmHide)?o.dmHide.filter(x=>typeof x==='string').slice(-100):[];b.pkBlock={all:!!(o.pkBlock&&o.pkBlock.all),ids:o.pkBlock&&Array.isArray(o.pkBlock.ids)?o.pkBlock.ids.filter(x=>typeof x==='string').slice(0,50):[]};b.asym=o.asym&&typeof o.asym==='object'?{side:['L','R'].includes(o.asym.side)?o.asym.side:'',c:Array.isArray(o.asym.c)?o.asym.c.filter(x=>typeof x==='string').slice(0,8):[],m:o.asym.m==='s'?'s':'f'}:{};b.prof=o.prof&&typeof o.prof==='object'&&!Array.isArray(o.prof)?{exp:String(o.prof.exp||''),age:+o.prof.age||'',h:+o.prof.h||''}:{};b.skLv=o.skLv&&typeof o.skLv==='object'&&!Array.isArray(o.skLv)?o.skLv:{};b.goal=o.goal||'planche';b.sound=o.sound!==false;b.seeded=!!o.seeded;b.bgm=o.bgm!==false;b.bgmv=typeof o.bgmv==='number'&&o.bgmv>=0&&o.bgmv<=100?Math.round(o.bgmv):45;b.comm=o.comm&&typeof o.comm==='object'?{on:!!o.comm.on,nick:String(o.comm.nick||'').slice(0,12),bio:String(o.comm.bio||'').slice(0,60)}:{on:false,nick:'',bio:''};b.cmdDone=Array.isArray(o.cmdDone)?o.cmdDone.slice(-200):[];b.sugDone=Array.isArray(o.sugDone)?o.sugDone.slice(-300):[];b.sugg=(Array.isArray(o.sugg)?o.sugg:[]).filter(x=>x&&x.id&&x.ex&&!b.sugDone.includes(x.id));
   return b;
 }
 let S=blank();
@@ -2034,7 +2053,7 @@ function mergeState(L,R){
   o.exercises=uni(L.exercises,R.exercises,x=>x.id);
   o.body=uni(L.body,R.body,x=>x.date);
   o.tutDone=(L.tutDone||R.tutDone)?1:0;
-  if(lw){['rest','vol','restDays','restDates','skillDone','skLv','goal','sound','bgm','bgmv','comm','prof','asym','brk','skMode','pkBlock','dmMute','dmHide','pin','frame','wcDone','wcN','wcSeen','duRec','duHist','duCur','titles','title','wcAt','wcWinSeen','bm','rk','eterMe','spons','abSeen','abAdm','spbox','spGot','spOpen','botRk','coin','gem','inv','coinK','coinDay','nc','pbg','bdSeen','skSeen','donLog','gemK','tstGift','memPaid'].forEach(k=>{o[k]=L[k]})}
+  if(lw){['rest','vol','restDays','restDates','skillDone','skLv','goal','sound','bgm','bgmv','comm','prof','asym','brk','skMode','pkBlock','dmMute','dmHide','pin','frame','wcDone','wcN','wcSeen','duRec','duHist','duCur','titles','title','wcAt','wcWinSeen','bm','rk','eterMe','spons','abSeen','abAdm','spbox','spGot','spOpen','botRk','coin','gem','inv','coinK','coinDay','nc','pbg','bdSeen','skSeen','donLog','gemK','tstGift','memPaid','exSeen'].forEach(k=>{o[k]=L[k]})}
   o.sugDone=[...new Set([...(L.sugDone||[]),...(R.sugDone||[])])].slice(-300);o.sugg=uni(L.sugg||[],R.sugg||[],x=>x.id).filter(x=>!o.sugDone.includes(x.id));
   o.cmdDone=[...new Set([...(L.cmdDone||[]),...(R.cmdDone||[])])].slice(-200);
   o.seeded=!!(L.seeded||R.seeded);o.updated=Math.max(L.updated||0,R.updated||0)+1;
@@ -2228,8 +2247,8 @@ document.addEventListener('click',e=>{
 window.addEventListener('resize',()=>{if(TU)tutFrame(true)});
 }catch(e){}
 /* ---------- 업데이트 안내 (사이트 버전) ---------- */
-const APP_VER='2026.12.02a';
-const APP_NEWS=['🍙 매점 사주기가 매달 3,300원 "매점 멤버십"으로 바뀌었어요 · 후원자 칭호 + 매달 랜덤 박스','🖼️ 내 프로필에 "배경 바꾸기" 버튼이 생겼어요 · 티어 효과 목록은 한 줄에 5개씩 보여요','🖼️ 산 프로필 배경이 천천히 흐르고 반짝여요 · 랭킹 1·2·3등 단상도 내 배경으로 바뀌어요','💎 이제 무료로도 보석을 받아요! 경쟁전 티어가 올라갈 때마다 💎10 · 일주일에 5일 운동하면 💎5 · 지난 기록도 한 번에 챙겨 드려요','🛒 상점에서 살 때 "정말 구매하시겠어요?" 확인 창이 떠요 · 사고 나면 구매 완료 창도 보여요','🏆 랭킹 1·2·3등도 접속 중인지(● 초록 점), 오늘 운동을 했는지 보여요','⚔️ 경쟁전에서 진 쪽도 배치 경기가 제대로 인정돼요 · 상대가 먼저 끝내도, 늦게 들어와도 결과가 반영돼요'];
+const APP_VER='2026.12.04a';
+const APP_NEWS=['📝 계양고 시험(12/7~12/10) 응원! 시험 3일 전부터 하루 한 번 응원 창이 떠요 · 캘린더에 D-day가 보여요','🪟 들어가자마자 뜨는 창들(콕 찌르기·경쟁전·후원 선물 등)이 겹치지 않고 하나씩 순서대로 떠요'];
 /* 새 버전 자동 확인: 서버의 최신 파일과 버전 번호를 비교해요 (사이트 버전) */
 let VC_BUSY=0,VC_LAST=0,VC_SEEN='';
 async function verRemote(force){
@@ -2246,7 +2265,7 @@ try{
 }catch(e){}
 function verCheck(){
   if(!window.FB_MODE)return;let prev=null;try{prev=localStorage.getItem('planlog_ver');localStorage.setItem('planlog_ver',APP_VER)}catch(e){}
-  if(prev&&prev!==APP_VER&&S.tutDone&&!U.modal)openModal({type:'upd'});
+  if(prev&&prev!==APP_VER&&S.tutDone)popQ('upd',()=>openModal({type:'upd'}),20);
   setTimeout(()=>verRemote(true),3000);
 }
 function updHtml(){
@@ -2550,7 +2569,7 @@ function gemCheck(){if(store.sync==='init'||store.sync==='loading')return;let to
   Object.keys(W).sort().forEach(k=>{if(W[k]>=5&&!(S.gemK||{})['wk:'+k]){const g=gemAdd('wk:'+k,5,'🗓️ 이번 주 5일 운동 완료!',true);if(g){tot+=g;q.push([5,'🗓️ 이번 주 5일 운동 완료!'])}}});
   if(!tot)return;if(q.length<=2)q.forEach(([n,w],i)=>setTimeout(()=>gemFx(n,w),i*1000));else gemFx(tot,`지금까지 기록으로 받은 보석 (${q.length}개 보상)`)}
 function tstGift(){try{if(!window.FB_MODE&&!S.tstGift){S.tstGift=1;S.coin=(S.coin|0)+5000;S.gem=(S.gem|0)+300;save();shopFab();coinFx(5000,'🧪 아티팩트 테스트용 코인 · 💎 300도 같이 드려요')}}catch(e){}}
-(function gemBoot(){let n=0;const t=setInterval(()=>{n++;if(n>60){clearInterval(t);return}if(store.sync&&store.sync!=='init'&&store.sync!=='loading'){clearInterval(t);setTimeout(()=>{try{gemCheck()}catch(e){}try{tstGift()}catch(e){}},1500)}},1000)})();
+(function gemBoot(){let n=0;const t=setInterval(()=>{n++;if(n>60){clearInterval(t);return}if(store.sync&&store.sync!=='init'&&store.sync!=='loading'){clearInterval(t);setTimeout(()=>{try{exCheck()}catch(e){}try{gemCheck()}catch(e){}try{tstGift()}catch(e){}},1500)}},1000)})();
 function coinDaily(sess){try{if(sess&&sess.date===today())coinAdd('d:'+today(),10,'오늘 운동 완료!');const si=streakInfo(),c=si.cur|0;if(c>0&&c%7===0)coinAdd('s7:'+today(),30,`🔥 ${c}일 연속 운동!`)}catch(e){}}
 function ncStyle(id){const x=SHOP_BY[id];return x&&x.c==='nc'?`--ncg:${x.g}`:''}
 function ncCls(id){const x=SHOP_BY[id];return x&&x.c==='nc'?(x.an?'ncx an':'ncx'):''}
@@ -2932,13 +2951,13 @@ function calView(){
   let cells=DOW.map(d=>`<div class="h">${d}</div>`).join('')+'<div></div>'.repeat(first);
   for(let d=1;d<=dim;d++){
     const ds=`${y}-${pad(m+1)}-${pad(d)}`,ss=map[ds],k=kind[ds]||'';
-    cells+=`<button class="d ${ss&&!k?'has':''} ${k} ${ds===td?'today':''} ${ds===U.date?'sel':''}" data-act="cal-day" data-d="${ds}">${k==='fire'?FIRE_RING:''}${d}${ss&&!k?'<i></i>':''}</button>`;
+    cells+=`<button class="d ${ss&&!k?'has':''} ${k} ${ds===td?'today':''} ${ds===U.date?'sel':''}${isExam(ds)?' ex':''}" data-act="cal-day" data-d="${ds}">${k==='fire'?FIRE_RING:''}${d}${ss&&!k?'<i></i>':''}</button>`;
   }
   const mm=Object.keys(map).filter(k=>k.startsWith(`${y}-${pad(m+1)}`)).length;
   return `<h1>캘린더</h1><p class="sub">${mm}일 운동했어요</p>
   <div class="card"><div class="row between" style="margin-bottom:10px"><button class="btn ic" data-act="cal-prev">‹</button><b style="font-size:17px">${y}년 ${m+1}월</b><button class="btn ic" data-act="cal-next">›</button></div>
   <div class="cal">${cells}</div></div>
-  <div class="card" id="calsel">${calSelHtml()}</div>`;
+  ${exBanner()?`<div class="card exc">${exBanner()}</div>`:''}<div class="card" id="calsel">${calSelHtml()}</div>`;
 }
 const APARTS=['가슴','어깨','팔','복근','하체','등'];
 const GORDER=['등','가슴','어깨','하체','팔','복근'];
@@ -3507,7 +3526,7 @@ function pkSnap(a){PK.all=a;const me=store.uid;if(!me)return;let seen=0;try{seen
   const B=pkB();if(B.all)return;const ok=news.filter(n=>!B.ids.includes(n.from));if(!ok.length)return;news.length=0;news.push(...ok);
   pkShow(news);
 }
-function pkShow(news){
+function pkShow(news){if(!PQ.pk){const nn=news.slice();popQ('pk',()=>{PQ.pk=1;try{pkShow(nn)}finally{PQ.pk=0}},50);return}
   const n=news[news.length-1],more=news.length-1;
   if(document.hidden&&!puOn()){try{if('Notification' in window&&Notification.permission==='granted')new Notification(pkIsCheer(n.m)?`💛 ${n.nick}님이 응원을 보냈어요`:`👉 ${n.nick}님이 콕 찔렀어요`,{body:n.m||'운동할 시간이에요!',icon:'icon-192.png',tag:'pk'})}catch(e){}}
   const old=$('#pkov');if(old)old.remove();
@@ -3979,7 +3998,15 @@ function spBoxes(u){if(!u)return 0;let n=0;try{if(C.admin&&u===store.uid)n=Math.
 const spLeft=()=>Math.max(0,spBoxes(store.uid)-(S.spOpen|0));
 const spGot=()=>Array.isArray(S.spGot)?S.spGot:[];
 let SPB_SHOWN=0;
-function spBoxCheck(){if(!store.uid||TU)return;const n=spLeft();if(n>0&&n>SPB_SHOWN){SPB_SHOWN=n;setTimeout(()=>spBoxPop(n),900)}else if(n<SPB_SHOWN)SPB_SHOWN=n}
+function spBoxCheck(){if(!store.uid||TU)return;const n=spLeft();if(n>0&&n>SPB_SHOWN){SPB_SHOWN=n;popQ('spbx',()=>{if(spLeft()>0)spBoxPop(spLeft())},30)}else if(n<SPB_SHOWN)SPB_SHOWN=n}
+/* 🪟 자동으로 뜨는 창 줄 세우기: 한 번에 하나씩, 순서대로 (겹쳐 뜨지 않게)
+   순서: 📝 시험 응원 → 업데이트 안내 → 🎁 후원 선물 → ⚔️ 경쟁전 → 👉 콕 찌르기 → 🤝 팀 챌린지 */
+const PQ={q:[],idle:0};
+function popBusy(){return !!(U.modal||$('#pkov')||$('#duov')||$('#spbx')||$('#wciv')||$('#exmv')||$('#eterfx')||$('#shcf')||$('#dnty')||$('#tut')||$('#bdgv')||$('#coinhow')||(WK&&WK.open))}
+function popQ(key,fn,pri){PQ.q=PQ.q.filter(x=>x.k!==key);PQ.q.push({k:key,fn,p:pri==null?50:pri,t:Date.now()});popPump()}
+function popPump(){if(popBusy()){PQ.idle=0;return}if(!PQ.q.length)return;if(!PQ.idle){PQ.idle=Date.now();return}if(Date.now()-PQ.idle<550)return;
+  PQ.q.sort((a,b)=>a.p-b.p||a.t-b.t);const x=PQ.q.shift();PQ.idle=0;try{x.fn()}catch(e){}}
+setInterval(popPump,300);setInterval(()=>{try{if(!document.hidden&&store.sync&&store.sync!=='init'&&store.sync!=='loading')exCheck()}catch(e){}},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(()=>{try{exCheck()}catch(e){}},800)});
 function spBoxPop(n){if($('#spbx'))return;const o=document.createElement('div');o.id='spbx';o.className='spbx';
   o.innerHTML=`<div class="spbxin"><div class="spgift">🎁</div><h3 class="c" style="margin:8px 0 4px">후원해 주셔서 고마워요!</h3><div class="muted c" style="line-height:1.6">랜덤 박스 <b style="color:#fff">${n}개</b>가 도착했어요<br>후원자 전용 효과 10가지 중 하나가 나와요</div><div class="row" style="gap:8px;margin-top:16px;width:100%"><button class="btn" style="flex:1" data-act="spbx-close">나중에</button><button class="btn pri" style="flex:1.4" data-act="spbx-open">🎁 지금 열기</button></div></div>`;
   document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));try{sfx('pop')}catch(e){}}
@@ -4066,14 +4093,14 @@ function duMyV(c){const ex=duEx(c.ex),sd=ymd(new Date(c.t0)),ed=ymd(new Date(Mat
 function duTick(){if(!store.uid||!DU.sub)return;const s=duState();
   if(s&&s.st==='on'&&S.duCur&&S.duCur.id===s.id&&s.rk&&!S.duCur.rk){S.duCur.rk=1;save()}
   if(s&&s.st==='on'&&(!S.duCur||S.duCur.id!==s.id)){const ex=duEx(s.ex),sd=ymd(new Date(s.t0));S.duCur={id:s.id,rk:s.rk||0,role:s.role,opp:s.opp,nick:duNick(s.opp),ex:s.ex,dk:s.dk,t0:s.t0,end:s.end,myG:s.myG,opG:s.opG,v0:duAmt(ex,sd,sd),opV:0,oti:duTi(s.opp),mti:duTi(store.uid),def:0};save();
-    if(!DU.intro[s.id]&&Date.now()<s.end){DU.intro[s.id]=1;duVs(S.duCur)}}
+    if(!DU.intro[s.id]&&Date.now()<s.end){DU.intro[s.id]=1;const cc=S.duCur;popQ('vs'+s.id,()=>{if(S.duCur&&S.duCur.id===cc.id)duVs(S.duCur)},41)}}
   const c=S.duCur;
   if(c){const v=duMyV(c),my=duDoc(store.uid);if(Date.now()<c.end&&(!my.p||my.p.id!==c.id||+my.p.v!==v))duWrite({p:{id:c.id,v}});
     duBotStep(c);const od=duDoc(c.opp),ov=od.p&&od.p.id===c.id?+od.p.v:od.last&&od.last.id===c.id?+od.last.v:c.opV;c.def=Math.max(+c.def||0,(c.opG?ov/c.opG:0)-(c.myG?v/c.myG:0));
     if(ov>c.opV){const add=ov-c.opV;c.opV=ov;save();if(Date.now()<c.end)duToast(`⚔️ ${c.nick}님이 ${duEx(c.ex).n} +${duFmt(duEx(c.ex),add)}! (${Math.round(ov/c.opG*100)}%)`)}
     if(Date.now()>=c.end+2500)duFinish(c,v)}
   if(s&&s.st==='no'&&!DU.shown['x'+s.id]){DU.shown['x'+s.id]=1;toast(`${duNick(s.opp)}님이 이번엔 경쟁전을 거절했어요`);duWrite({out:null})}
-  if(!c&&!s){const inc=duIncoming()[0];if(inc&&!DU.shown[inc.id]&&!U.modal&&!$('#duov')){DU.shown[inc.id]=1;duReqPop(inc)}}
+  if(!c&&!s){const inc=duIncoming()[0];if(inc&&!DU.shown[inc.id]){DU.shown[inc.id]=1;popQ('du'+inc.id,()=>{const x=duIncoming().find(y=>y.id===inc.id);if(x&&!duState()&&!S.duCur)duReqPop(x)},40)}}
   duPaint()}
 function duToast(t){toast(t);try{sfx('dmrecv')}catch(e){}}
 function duFinish(c,v){if((S.duHist||[]).some(h=>h.id===c.id)){S.duCur=null;save();return}
@@ -4082,7 +4109,7 @@ function duFinish(c,v){if((S.duHist||[]).some(h=>h.id===c.id)){S.duCur=null;save
   S.duHist=[h].concat(S.duHist||[]).slice(0,30);S.duRec=Object.assign({w:0,l:0,d:0},S.duRec);S.duRec[r]++;S.duCur=null;save();
   if(r==='w'){if((+c.oti||0)>(+c.mti||0))ttAward('giant');if(c.myG&&v/c.myG>=2)ttAward('overkill');if((+c.def||0)>=.3)ttAward('comeback')}ttCheck();
   duWrite({p:{id:c.id,v},last:{id:c.id,v}});try{commSync(true)}catch(e){}
-  duResult(h);if(U.tab==='comm'||U.tab==='more')renderView(false)}
+  popQ('dr'+h.id,()=>duResult(h),42);if(U.tab==='comm'||U.tab==='more')renderView(false)}
 /* 🤖 아티팩트 테스트용: 봇이 경쟁전을 받아주고 조금씩 기록해요 */
 function duBotStep(c){if(!String(c.opp).startsWith('bot_')||Date.now()>=c.end)return;const d=DU.docs[c.opp]||(DU.docs[c.opp]={nick:duNick(c.opp)});
   const p=d.p&&d.p.id===c.id?+d.p.v:0;if(Math.random()<.45){const tgt=c.opG*(.7+Math.random()*.6),step=Math.max(1,Math.round(c.opG*(.06+Math.random()*.12)));d.p={id:c.id,v:Math.min(Math.round(tgt),p+step)}}}
@@ -4365,10 +4392,10 @@ function wcCard(joined){const {mon,sun,ch}=wcWeek(),v=wcProg(),left=Math.round((
   const goal=wcRound(ch,Math.max(ch.b*3,mem.reduce((a,x)=>a+wcQuota(ch,tiOf(x)),0)+(joined?wcQuota(ch,myTi):0)));
   const myQ=wcRound(ch,wcQuota(ch,myTi));
   const team=rows.reduce((a,x)=>a+x.v,0),pct=Math.min(1,team/goal),done=team>=goal,mine=joined?v:0,share=team?Math.round(mine/team*100):0,myP=Math.min(1,mine/myQ);
-  if(!done&&S.wcSeen!==mon&&C.got.lb&&U.tab==='comm'&&!U.modal){S.wcSeen=mon;save();setTimeout(()=>wcIntro(ch,goal,joined?myQ:0,myTi,mon,sun,mem.length+(joined?1:0)),450)}
+  if(!done&&S.wcSeen!==mon&&C.got.lb&&U.tab==='comm'){S.wcSeen=mon;save();popQ('wci',()=>{if(U.tab==='comm')wcIntro(ch,goal,joined?myQ:0,myTi,mon,sun,mem.length+(joined?1:0));else S.wcSeen=null},60)}
   if(joined){if(!S.wcAt||S.wcAt.w!==mon){S.wcAt={w:mon,v};save()}else if(v>S.wcAt.v){const pw=S.wcAt.v;if(team-v+pw<goal&&team>=goal)ttAward('lasthit');S.wcAt={w:mon,v};save()}}
   if(done&&mine>0&&S.wcDone!==mon){S.wcDone=mon;if(rows[0]&&rows[0].id===store.uid){ttAward('mvp');try{setTimeout(()=>coinAdd('mvp:'+mon,30,'👑 팀 챌린지 MVP!'),1500)}catch(e){}}try{coinAdd('wc:'+mon,50,'🤝 팀 챌린지 성공!')}catch(e){}S.wcN=(S.wcN||0)+1;save();try{commSync(true)}catch(e){}}
-  if(done&&S.wcWinSeen!==mon&&C.got.lb&&U.tab==='comm'&&!U.modal&&!$('#duov')){S.wcWinSeen=mon;S.wcSeen=mon;save();const rk=mine>0?rows.findIndex(x=>x.id===store.uid)+1:0;setTimeout(()=>{try{wcIntroClose()}catch(e){}wcWinFx(ch,goal,team,mine,rk,rows.length)},500)}
+  if(done&&S.wcWinSeen!==mon&&C.got.lb&&U.tab==='comm'){S.wcWinSeen=mon;S.wcSeen=mon;save();const rk=mine>0?rows.findIndex(x=>x.id===store.uid)+1:0;popQ('wcwin',()=>{try{wcIntroClose()}catch(e){}wcWinFx(ch,goal,team,mine,rk,rows.length)},45)}
   const lb=rows.slice(0,6).map((x,i)=>{const tk=tiOf(x);return `<div class="wcr${x.id===store.uid?' me':''}" data-act="cm-prof" data-u="${esc(x.id)}"><span class="wcn">${i===0?'⭐':i+1}</span><span class="lbe">${emblem(tk,22)}</span><b>${ttTag(x.tt)}${esc(String(x.nick||'?').slice(0,12))}${i===0?' <span class="wcmvp">MVP</span>':''}</b><span class="wcv">+${wcFmt(ch,x.v)}</span></div>`}).join('');
   const av=rows.slice(0,7).map((x,i)=>`<span class="wcav" style="z-index:${9-i}">${emblem(tiOf(x),20)}</span>`).join('');
   return `<div class="card wcc${done?' done':''}"><div class="row between"><span class="wctag">🤝 팀 챌린지</span><span class="muted sm">${left>1?`${left}일 남음`:'오늘 마감'}</span></div>
@@ -4569,6 +4596,21 @@ const newSession=(date,items,title)=>{const s={id:uid(),date,title:title||'',mem
 
 /* ---------- streak ---------- */
 const WDN=['일','월','화','수','목','금','토'];
+/* 📝 계양고 시험 (2026-12-07 ~ 12-10) · 3일 전부터 하루 한 번 응원 창 + 캘린더 D-day */
+const EXAM={nm:'계양고',days:['2026-12-07','2026-12-08','2026-12-09','2026-12-10'],pre:3};
+const isExam=d=>EXAM.days.includes(d);
+function exInfo(d){d=d||today();const a=EXAM.days[0],z=EXAM.days[EXAM.days.length-1];if(d>z)return null;if(d<a){const n=diffDays(a,d);return {pre:true,n,dd:'D-'+n}}if(isExam(d)){const k=EXAM.days.indexOf(d)+1;return {pre:false,k,last:d===z,dd:k===EXAM.days.length?'마지막 날':`${k}일차`}}const nx=EXAM.days.find(x=>x>d);return {pre:true,n:diffDays(nx,d),dd:'D-'+diffDays(nx,d),mid:true}}
+function exBanner(){const x=exInfo();if(!x)return '';return `<div class="exbn${x.pre?'':' on'}"><span class="exbi">📝</span><div><b>${EXAM.nm} 시험 ${x.pre?(x.mid?'다음 시험 ':'')+`<em>${x.dd}</em>`:`<em>${x.dd}</em>`}</b><span>${x.pre?(x.n===1?'내일이 시험이에요 · 푹 자고 화이팅! 💪':'12/7 ~ 12/10 · 조금만 더 힘내요!'):x.last?'마지막 시험! 끝나면 같이 운동해요 🎉':'오늘 시험도 화이팅! 끝까지 힘내요 💪'}</span></div></div>`}
+function exCheck(){const x=exInfo();if(!x)return;const t=today();if(x.pre&&x.n>EXAM.pre)return;if(S.exSeen===t)return;
+  popQ('exam',()=>{if(S.exSeen===today())return;S.exSeen=today();save();exPop()},10)}
+function exPop(){const x=exInfo();if(!x||$('#exmv'))return;try{sfx('success')}catch(e){}
+  const big=x.pre?x.dd:x.last?'LAST':x.k+'일차',msg=x.pre?(x.n===1?'내일부터 시험이에요!<br>오늘은 일찍 자고 컨디션 챙겨요 🌙':`시험까지 ${x.n}일 남았어요!<br>지금까지 한 만큼 충분히 할 수 있어요 💪`):x.last?'드디어 마지막 시험!<br>끝나면 시원하게 같이 운동해요 🎉':`오늘은 시험 ${x.k}일차!<br>아는 문제는 꼭 맞히고 오기 ✍️`;
+  const conf=Array.from({length:16},(_,i)=>`<i style="--a:${i*22.5}deg;--d:${(i%4)*.05}s;--c:${['#ffd60a','#64d2ff','#ff8fb1','#30d158'][i%4]}"></i>`).join('');
+  const o=document.createElement('div');o.id='exmv';o.innerHTML=`<div class="exmb"><div class="exfx">${conf}</div><div class="exic">📝</div><div class="exsch">${EXAM.nm} 시험 응원</div><div class="exbig">${big}</div><div class="exmsg">${msg}</div>
+    <div class="exds">${EXAM.days.map(d=>{const dd=parseD(d);return `<span class="${d===today()?'on':d<today()?'done':''}"><b>${dd.getMonth()+1}/${dd.getDate()}</b>${DOW[dd.getDay()]}</span>`}).join('')}</div>
+    <button class="btn pri" style="width:100%;margin-top:16px;min-height:50px;font-size:16px" data-act="ex-x">화이팅! 💪</button></div>`;
+  o.onclick=e=>{if(e.target===o)exClose()};document.body.appendChild(o)}
+function exClose(){const o=$('#exmv');if(!o||o.classList.contains('out'))return;o.classList.add('out');setTimeout(()=>o.remove(),300)}
 const isRestDay=d=>(S.restDays||[]).includes(parseD(d).getDay())||(S.restDates||[]).includes(d);
 /* 운동을 끝낸 일지만 스트릭에 반영: '운동 완료'를 눌렀거나, (진행 중이 아닌) 일지의 모든 세트를 완료한 경우 */
 const sessCounts=s=>{if(s.finished)return true;if(W&&W.sid===s.id)return false;const n=s.items.reduce((a,it)=>a+it.sets.length,0);return n>0&&s.items.every(it=>it.sets.every(x=>x.done))};
@@ -4596,7 +4638,7 @@ function streakInner(){
   const sub=!st.cur?(doneToday?'':'오늘 운동하고 스트릭을 시작해요'):doneToday?`최고 ${st.best}일`:risk?`오늘 운동하면 ${st.cur+1}일째!`:`쉬는 날이라 스트릭이 이어져요 · 최고 ${st.best}일`;
   const days=[0,1,2,3,4,5,6].map(i=>{const d=addDays(mon,i),dn=st.done.has(d),rs=isRestDay(d);
     const cl=dn?'done':d>t?'fut'+(rs?' rest':''):d===t?'today'+(rs?' rest':''):rs?'rest':'';
-    return `<div class="wd ${cl}"><i>${dn?'✓':rs?'🌿':''}</i>${WDN[(i+1)%7]}</div>`}).join('');
+    return `<div class="wd ${cl}${isExam(d)?' ex':''}"><i>${dn?'✓':isExam(d)?'📝':rs?'🌿':''}</i>${WDN[(i+1)%7]}</div>`}).join('');
   const restToday=isRestDay(t)&&!doneToday;
   const head=restToday?`<span class="restic">❇️</span><div><div class="stk-n rs">휴식일</div><div class="stk-s" style="color:var(--ok)">편히 쉬세요${st.cur>0?` · 스트릭 ${st.cur}일 유지 중`:''}</div></div>`:`${FLAME(st.cur>0)}<div><div class="stk-n">${st.cur}<small>일 연속</small></div><div class="stk-s">${sub}</div></div>`;
   return `<div class="stk-top">${head}<button class="btn sm stk-btn" data-act="streak-set">쉬는 날</button></div><div class="wk7">${days}</div>${rankBar()}`;
@@ -6131,6 +6173,7 @@ document.addEventListener('click',e=>{
     case 'cal-prev':{U.calM--;if(U.calM<0){U.calM=11;U.calY--}render(true);break}
     case 'cal-next':{U.calM++;if(U.calM>11){U.calM=0;U.calY++}render(true);break}
     case 'cal-day':{U.date=d.d;document.querySelectorAll('.cal .d').forEach(b=>b.classList.toggle('sel',b.dataset.d===d.d));const c=$('#calsel');c.innerHTML=calSelHtml();c.classList.remove('swap');void c.offsetWidth;c.classList.add('swap');break}
+    case 'ex-x':exClose();try{sfx('tap');navigator.vibrate&&navigator.vibrate(30)}catch(e){}break;
     case 'cal-open':U.date=d.d;U.tab='log';render(true);window.scrollTo(0,0);break;
     case 'ana-range':U.anaRange=d.v;render(true);break;
     case 'ana-metric':U.anaMetric=d.v;render(true);break;
